@@ -1,0 +1,71 @@
+{
+  "absolute_id": 94,
+  "language": "en",
+  "persona": "Backend Developer",
+  "task": "Integrate the contents of four files to compile a complete and unified company `department_responsibility_management_manual.doc`, while also organizing a cross-department coordination checklist that defines handoff items and responsibility boundaries with other departments. Provide institutional support for future work and cross-department collaboration. The expected deliverable is the formally approved `department_responsibility_management_manual.doc`.",
+  "task_diff": "medium",
+  "output_files": [
+    "department_responsibility_management_manual.doc"
+  ],
+  "rubrics": [
+    "Does `department_responsibility_management_manual.doc` clearly identify the chapters to which the Procurement Department and Quality Department belong, together with the exact number of corresponding responsibility items?",
+    "In `department_responsibility_management_manual.doc`, is the centralized management responsibility content for the General Administration Department / Administrative Office stated in a standardized and complete manner?",
+    "In `department_responsibility_management_manual.doc`, are the cross-department coordination contents involving the Finance Department and Sales Department stated in a unified format and expressed clearly without ambiguity?",
+    "In `department_responsibility_management_manual.doc`, are the cross-department coordination contents involving the Technical Department and Production Department logically clear and easy to understand?",
+    "In `department_responsibility_management_manual.doc`, are the responsibility items for the Procurement Department and Quality Department organized with a clear structure and logic?",
+    "In `department_responsibility_management_manual.doc`, do all responsibility-related contents conform to the document's intended structure, with standardized chapter order and clearly defined hierarchy?",
+    "Does `department_responsibility_management_manual.doc` completely cover the handoff scenarios and responsibility boundaries between the Procurement Department, the Quality Department, and all related cooperating departments?",
+    "Is all content in `department_responsibility_management_manual.doc` stated in a standardized and accurate way, fully consistent with the core requirements of the formally issued manual, and phrased so that every evaluation criterion can be matched to the actual document content?"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "department_responsibility_management_manual.doc",
+      "to": "department_responsibility_management_2.txt"
+    },
+    {
+      "from": "department_responsibility_management_manual.doc",
+      "to": "department_responsibility_management_5.txt"
+    },
+    {
+      "from": "department_responsibility_management_manual.doc",
+      "to": "department_responsibility_management_8.txt"
+    },
+    {
+      "from": "department_responsibility_management_manual.doc",
+      "to": "department_responsibility_management_10.txt"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "department_responsibility_management_2.txt",
+      "stored_relpath": "data/affc7b1023b22c6b_department_responsibility_management_2.txt"
+    },
+    {
+      "filename": "department_responsibility_management_5.txt",
+      "stored_relpath": "data/2ad3c172e4583527_department_responsibility_management_5.txt"
+    },
+    {
+      "filename": "department_responsibility_management_8.txt",
+      "stored_relpath": "data/c6dc69f9d42e770b_department_responsibility_management_8.txt"
+    },
+    {
+      "filename": "department_responsibility_management_10.txt",
+      "stored_relpath": "data/5c2111625af994ec_department_responsibility_management_10.txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization"
+  ]
+}

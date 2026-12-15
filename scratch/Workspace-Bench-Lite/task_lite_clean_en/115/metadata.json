@@ -1,0 +1,137 @@
+{
+  "absolute_id": 115,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "I want to read some papers now. Please help me organize the download folder, filter out the duplicate papers, and record the results in an md file in the folder.",
+  "task_diff": "easy",
+  "output_files": [
+    "output2.md"
+  ],
+  "rubrics": [
+    "Does output2.md contain overall statistical information, and the total number of paper files is 17",
+    "Is the number of unique papers correctly counted in output2.md as 14?",
+    "Is the number of duplicate papers correctly counted in output2.md as 3?",
+    "Is the number of repeated groups correctly counted in output2.md as 2 groups?",
+    "Whether output2.md contains the information of duplicate paper group 1: 2601.09974v1",
+    "Are the 3 duplicate file full names of 2601.09974v1 correctly listed in output2.md?",
+    "Is the file size of 2601.09974v1 correctly given in output2.md as 1498825 bytes?",
+    "Is the hash value of 2601.09974v1 given correctly in output2.md as 2fb4e69405425c6c",
+    "Whether output2.md contains the information of duplicate paper group 2: 2601.12234v1",
+    "Are the 2 duplicate file full names of 2601.12234v1 correctly listed in output2.md?",
+    "Is the file size of 2601.12234v1 correctly given in output2.md as 8348227 bytes?",
+    "Is the hash value of 2601.12234v1 given correctly in output2.md as c756075753d2d8e5?",
+    "Does output2.md contain a complete list of non-duplicate papers?",
+    "Whether 4d55a9a5ad5d429b_2512.21898v2.pdf is included in the list of duplicate papers",
+    "Whether a58ccd58d76c162d_2601.10349v1.pdf is included in the list of duplicate papers",
+    "Whether 668925b8fcc8a479_2601.12951v1.pdf is included in the list of non-duplicate papers",
+    "Whether output2.md uses a clear Markdown title hierarchy",
+    "Does output2.md distinguish between duplicate paper groups and non-duplicate papers?"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "2601.09974v1 (1).pdf",
+      "to": "2601.09974v1.pdf"
+    },
+    {
+      "from": "2601.09974v1 (2).pdf",
+      "to": "2601.09974v1.pdf"
+    },
+    {
+      "from": "2601.12234v1 (1).pdf",
+      "to": "2601.12234v1.pdf"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "2512.21898v2.pdf",
+      "stored_relpath": "data/4d55a9a5ad5d429b_2512.21898v2.pdf"
+    },
+    {
+      "filename": "2601.09974v1 (1).pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1 (1).pdf"
+    },
+    {
+      "filename": "2601.09974v1 (2).pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1 (2).pdf"
+    },
+    {
+      "filename": "2601.09974v1.pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1.pdf"
+    },
+    {
+      "filename": "2601.10349v1.pdf",
+      "stored_relpath": "data/a58ccd58d76c162d_2601.10349v1.pdf"
+    },
+    {
+      "filename": "2601.10651v1.pdf",
+      "stored_relpath": "data/61494f62324fdec4_2601.10651v1.pdf"
+    },
+    {
+      "filename": "2601.11147v1.pdf",
+      "stored_relpath": "data/4394aba76aa12493_2601.11147v1.pdf"
+    },
+    {
+      "filename": "2601.11421v1.pdf",
+      "stored_relpath": "data/cf489e92b48d567d_2601.11421v1.pdf"
+    },
+    {
+      "filename": "2601.11969v2.pdf",
+      "stored_relpath": "data/dcad73f1f174b991_2601.11969v2.pdf"
+    },
+    {
+      "filename": "2601.12049v1.pdf",
+      "stored_relpath": "data/fd9376ab1e995350_2601.12049v1.pdf"
+    },
+    {
+      "filename": "2601.12099v1.pdf",
+      "stored_relpath": "data/55a7cff1c9538fe8_2601.12099v1.pdf"
+    },
+    {
+      "filename": "2601.12141v1.pdf",
+      "stored_relpath": "data/4ac847aca5fb961f_2601.12141v1.pdf"
+    },
+    {
+      "filename": "2601.12234v1 (1).pdf",
+      "stored_relpath": "data/c756075753d2d8e5_2601.12234v1 (1).pdf"
+    },
+    {
+      "filename": "2601.12234v1.pdf",
+      "stored_relpath": "data/c756075753d2d8e5_2601.12234v1.pdf"
+    },
+    {
+      "filename": "2601.12667v1.pdf",
+      "stored_relpath": "data/05e6b235bf86f078_2601.12667v1.pdf"
+    },
+    {
+      "filename": "2601.12904v1.pdf",
+      "stored_relpath": "data/2384b05a2bdfe9e3_2601.12904v1.pdf"
+    },
+    {
+      "filename": "2601.12951v1.pdf",
+      "stored_relpath": "data/668925b8fcc8a479_2601.12951v1.pdf"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration"
+  ]
+}

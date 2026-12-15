@@ -1,0 +1,105 @@
+{
+  "absolute_id": 311,
+  "language": "en",
+  "persona": "Backend Developer",
+  "task": "Based on the various existing management documents of the e-commerce team (including training and learning records, personnel attendance data, project schedule planning, job assessment standards and job descriptions, etc.), traverse all documents and identify the core scope of responsibilities of each position (store manager/operation/promotion/customer service/artist/after-sales). According to the \"only access to own-related files\" rule, infer the access rights of each position to different documents (read-only/editable_finally generate standardized ecommerceteam_file_permission_assignment_table.csv, and save it to the /system management/permission configuration directory.",
+  "task_diff": "medium",
+  "output_files": [
+    "ecommerceteam_file_permission_assignment_table.csv"
+  ],
+  "rubrics": [
+    "Does ecommerceteam_file_permission_assignment_table.csv include the header columns \"Position Name\", \"File Path and Name\", and \"Permission Type\"?",
+    "Does the output file contain a total of 31 data records (including headers)?",
+    "Does the output file cover all 6 positions of store manager, operation, promotion, customer service, artist, and after-sales?",
+    "Does the output file cover the records of all _5_ input files (ecommerceteam_advanced_operations_training_tracker.xls team_full_year_attendance_sheet_editable_year_and_month.xls team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_department_role_assessment.doc team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc)?",
+    "Are all the permissions assigned to the 5 files by the store manager position editable? Does the store manager have editable permissions for all files?",
+    "Does the operation position have editable permissions for ecommerceteam_advanced_operations_training_tracker.xls and team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_department_role_assessment.doc?",
+    "Does the operation position have read-only permissions for team_full_year_attendance_sheet_editable_year_and_month.xls and team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc?",
+    "Does the promotion post have editable permissions for ecommerceteam_advanced_operations_training_tracker.xls and team_assessment_ecommerce_department_role_assessment.doc?",
+    "Does the promotion post have read-only access to team_full_year_attendance_sheet_editable_year_and_month.xls team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc?",
+    "Does the customer service post have editable permissions for ecommerceteam_advanced_operations_training_tracker.xls and team_assessment_ecommerce_department_role_assessment.doc?",
+    "Does the customer service post have read-only permission for team_full_year_attendance_sheet_editable_year_and_month.xls team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc?",
+    "Does the artist position have editable permissions for ecommerceteam_advanced_operations_training_tracker.xls and team_assessment_ecommerce_department_role_assessment.doc?",
+    "Does the art position have read-only access to team_full_year_attendance_sheet_editable_year_and_month.xls team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc?",
+    "Does the after-sales post have editable permissions for ecommerceteam_advanced_operations_training_tracker.xls and team_assessment_ecommerce_department_role_assessment.doc?",
+    "Does the after-sales post have read-only permission for team_full_year_attendance_sheet_editable_year_and_month.xls team_progress_ecommerce_project_schedule.xls team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc?",
+    "Do the permission types of all records only contain two values: \"read-only\" or \"editable\", and no other error values?",
+    "Does the store manager position contain 5 complete records in the permission allocation table, covering all 5 input files?",
+    "Does each position of operation, promotion, customer service, art, and after-sales contain 5 complete records in the authority allocation table?",
+    "Do you follow the \"only access to own-related files\" rule: grant editable permissions to your own assessment standard files, and only grant read-only permissions to all employee statistics files?",
+    "Have you completed a complete traversal of the four subdirectories of training, attendance, projects, and assessment, and have all input files been included in permission distribution?",
+    "Are the permission allocation rules consistent: The permission allocation for the same type of documents to the same type of positions is consistent, and there are no contradictions?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "team_full_year_attendance_sheet_editable_year_and_month.xlsx",
+      "to": "ecommerceteam_file_permission_assignment_table.csv"
+    },
+    {
+      "from": "team_progress_ecommerce_project_schedule.xls",
+      "to": "ecommerceteam_file_permission_assignment_table.csv"
+    },
+    {
+      "from": "team_assessment_ecommerce_department_role_assessment.doc",
+      "to": "ecommerceteam_file_permission_assignment_table.csv"
+    },
+    {
+      "from": "team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc",
+      "to": "ecommerceteam_file_permission_assignment_table.csv"
+    },
+    {
+      "from": "ecommerceteam_advanced_operations_training_tracker.xlsx",
+      "to": "ecommerceteam_file_permission_assignment_table.csv"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "_team_full_year_attendance_sheet_editable_year_and_month.xlsx",
+      "stored_relpath": "data/ba0b6dfd13a46402__team_full_year_attendance_sheet_editable_year_and_month.xlsx"
+    },
+    {
+      "filename": "_team_progress_ecommerce_project_schedule.xls",
+      "stored_relpath": "data/25449dbb9dd57737__team_progress_ecommerce_project_schedule.xls"
+    },
+    {
+      "filename": "_team_assessment_ecommerce_department_role_assessment.doc",
+      "stored_relpath": "data/50a5894e3ddf13d2__team_assessment_ecommerce_department_role_assessment.doc"
+    },
+    {
+      "filename": "_team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc",
+      "stored_relpath": "data/349101b8d223a87a__team_assessment_ecommerce_role_kpi_assessment_and_responsibilities.doc"
+    },
+    {
+      "filename": "ecommerceteam_advanced_operations_training_tracker.xlsx",
+      "stored_relpath": "data/76ecf6f24395ef79_ecommerceteam_advanced_operations_training_tracker.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Heterogeneous File Understanding"
+  ]
+}

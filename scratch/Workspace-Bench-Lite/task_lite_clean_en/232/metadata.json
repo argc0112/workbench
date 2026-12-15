@@ -1,0 +1,101 @@
+{
+  "absolute_id": 232,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "Review the financial annual reports in the Materials folder, analyze which of the companies involved is the most suitable for investment, and save the results to the desktop as Multi_Company_Investment_Value_Analysis_Report_2024.docx.",
+  "task_diff": "medium",
+  "output_files": [
+    "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+  ],
+  "rubrics": [
+    "Does the report extract the following data for Honghai Technology in 2024: revenue of RMB 463 million, year-over-year revenue growth of +32.09%, ROE of 20.01%, and asset-liability ratio of 55.07%?",
+    "Does the report extract the following data for Taihu Yuanda in 2024: revenue of RMB 1.594 billion, year-over-year net profit growth of -8.97%, ROE of 21.26%, and gross margin of 9.15%?",
+    "Does the report extract the following data for Starcart Measurement and Control in 2024: revenue of RMB 288 million, net profit of RMB 84.97 million, ROE of 56.93%, and asset-liability ratio of 34.55%?",
+    "Does the report extract the following data for Juxing Technology in 2024: revenue of RMB 492 million, year-over-year revenue growth of +66.17%, net profit of RMB 116 million, and asset-liability ratio of 28.40%?",
+    "Does the report extract the following data for Shengye Electric in 2024: revenue of RMB 634 million, ROE of 13.75%, R&D ratio of 4.18%, and gross margin of 24.50%?",
+    "Does the report include a complete comparison table of the five companies' core financial indicators, with accurate industry affiliation and main business information for each company?",
+    "Does the analysis completely cover the five core investment dimensions of financial health, growth potential, core competitive moat, industry outlook, and risk controllability, with no missing dimension?",
+    "In the financial health analysis, does the report provide clear, data-supported judgments for each company's liquidity, solvency, and profitability?",
+    "Does the growth potential analysis forecast future growth space based on revenue and net-profit growth rates and give a clear conclusion for each company?",
+    "Does the analysis of core competitive moat accurately summarize the competitive advantages disclosed in each company's report, such as patents, technology, and channels, in a way consistent with the source text?",
+    "Does the industry-outlook analysis evaluate the development opportunities of each company's industry in light of current policy direction and national industrial policy?",
+    "Does the risk controllability evaluation completely list at least three core risk factors disclosed in each company's annual report, with no major omissions?",
+    "Is the overall investment-value ranking `1. Starcart Measurement and Control, 2. Juxing Technology, 3. Honghai Technology, 4. Shengye Electric, 5. Taihu Yuanda`, and is the ranking consistent with the analysis logic?",
+    "Does the report provide differentiated investment suggestions for conservative investors and growth-oriented investors rather than generic recommendations?",
+    "Since Starcart Measurement and Control ranks first overall, is it recommended as the priority investment target, consistent with the analysis highlighting its high ROE of 56.93% and high R&D ratio of 13.93%?",
+    "Given that Taihu Yuanda has a year-over-year net profit decline of 8.97% and an R&D ratio of only 1.68%, is it ranked last overall in a way consistent with the analysis logic?",
+    "Does the report contain complete analysis content for all five companies, without missing paragraphs or blank table fields?",
+    "Is the report free of typos, with accurate professional terminology, and without using undefined abbreviations when a company name first appears?",
+    "Is the output filename `Multi_Company_Investment_Value_Analysis_Report_2024_.docx`, matching the task requirement?"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "920118_2024_Taihu_Yuanda_2024_Annual_Report_2025-04-25.pdf",
+      "to": "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+    },
+    {
+      "from": "920111_2024_Juxing_Technology_2024_Annual_Report_2025-04-24.pdf",
+      "to": "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+    },
+    {
+      "from": "920108_2024_Honghai_Technology_2024_Annual_Report_2025-04-24.pdf",
+      "to": "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+    },
+    {
+      "from": "920128_2024_Shengye_Electric_2024_Annual_Report_2025-04-21.pdf",
+      "to": "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+    },
+    {
+      "from": "920116_2024_Xingtu_Measurement_and_Control_2024_Annual_Report_2025-03-03.pdf",
+      "to": "Multi_Company_Investment_Value_Analysis_Report_2024_.docx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "920118_2024_Taihu_Yuanda_2024_Annual_Report_2025-04-25.pdf",
+      "stored_relpath": "data/5ddd81edd2e30a74_920118_2024_Taihu_Yuanda_2024_Annual_Report_2025-04-25.pdf"
+    },
+    {
+      "filename": "920111_2024_Juxing_Technology_2024_Annual_Report_2025-04-24.pdf",
+      "stored_relpath": "data/9e27bc91629a0791_920111_2024_Juxing_Technology_2024_Annual_Report_2025-04-24.pdf"
+    },
+    {
+      "filename": "920108_2024_Honghai_Technology_2024_Annual_Report_2025-04-24.pdf",
+      "stored_relpath": "data/0bfbf1a71c9480de_920108_2024_Honghai_Technology_2024_Annual_Report_2025-04-24.pdf"
+    },
+    {
+      "filename": "920128_2024_Shengye_Electric_2024_Annual_Report_2025-04-21.pdf",
+      "stored_relpath": "data/d21775057f9e714f_920128_2024_Shengye_Electric_2024_Annual_Report_2025-04-21.pdf"
+    },
+    {
+      "filename": "920116_2024_Xingtu_Measurement_and_Control_2024_Annual_Report_2025-03-03.pdf",
+      "stored_relpath": "data/61f8883a8dd050d6_920116_2024_Xingtu_Measurement_and_Control_2024_Annual_Report_2025-03-03.pdf"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Result-Providing Files Utilization",
+    "Semantic Content Relations Understanding"
+  ]
+}

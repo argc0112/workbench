@@ -1,0 +1,70 @@
+{
+  "absolute_id": 289,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Based on the three apparel ecommerce source workbooks, generate a complete 2015_q1_apparel_ecommerce_operations_overview_analysis_report.md in Markdown format and save it to the /ecommerce_operations/analysis_reports directory. The report should include three core modules: product performance analysis, quality risk management plan, and product visual standards.",
+  "task_diff": "hard",
+  "output_files": [
+    "2015_q1_apparel_ecommerce_operations_overview_analysis_report.md"
+  ],
+  "rubrics": [
+    "Is 2015_q1_apparel_ecommerce_operations_overview_analysis_report.md generated in the /ecommerce_operations/analysis_reports directory?",
+    "Are all three source Excel files read: top10_product_status_table.xlsx, problem_product_tracking.xlsx, and apparel_product_shooting_sheet.xlsx?",
+    "Does the Product Performance module include a TOP10 products table with PV, UV, Conversion Rate, Transaction Amount, and Average Order Value?",
+    "Does the Product Performance module correctly state that leggings has the highest conversion rate at 8.92%?",
+    "Does the Quality Risk Management module include a problem product statistics table and correctly state that loose-thread issues account for 42.86%?",
+    "Does the Quality Risk Management module include the four improvement actions and four risk-control recommendations from the source workbook?",
+    "Does the Quality Risk Management module include the automatic alert rule for >=3 monthly complaints on a single product?",
+    "Does the Product Visual Standards module correctly state that dresses require 5 main images?",
+    "Does the Product Visual Standards module correctly state that main images use a pure white background and 800 x 800 pixel size, with Scene Display on the first detail-page screen and Core Selling Point on the second screen?",
+    "Are all statistics, rules, and standards traceable to the three Excel source files without calculation distortion or contradictory errors?",
+    "Does the report use standard Markdown first-level and second-level headings?",
+    "Does the report end with a summary and actionable operations optimization recommendations?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "top10_product_status_table.xlsx",
+      "to": "2015_q1_apparel_ecommerce_operations_overview_analysis_report.md"
+    },
+    {
+      "from": "problem_product_tracking.xlsx",
+      "to": "2015_q1_apparel_ecommerce_operations_overview_analysis_report.md"
+    },
+    {
+      "from": "apparel_product_shooting_sheet.xlsx",
+      "to": "2015_q1_apparel_ecommerce_operations_overview_analysis_report.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "top10_product_status_table.xlsx",
+      "stored_relpath": "data/539346a46f15f64e_top10_product_status_table.xlsx"
+    },
+    {
+      "filename": "apparel_product_shooting_sheet.xlsx",
+      "stored_relpath": "data/a2d99e0ad53db64f_apparel_product_shooting_sheet.xlsx"
+    },
+    {
+      "filename": "problem_product_tracking.xlsx",
+      "stored_relpath": "data/abe56cdbcab9c628_problem_product_tracking.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization"
+  ]
+}

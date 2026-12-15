@@ -1,0 +1,41 @@
+Chapter 2 Attendance Management System
+Employee attendance is the foundation for the company to maintain normal work order and is also an important basis for calculating employee wages and conducting employee evaluations. All employees must attend work according to the working hours stipulated by the company.
+Company attendance is uniformly supervised and managed by the General Affairs Department, which is responsible for the monthly summary and statistics of attendance for all employees, strictly enforcing the attendance system, recording attendance based on actual presence, and prohibiting false reporting or omissions.
+5. Company Attendance Hours
+5.1 The company implements a five-day workweek. The specific schedule is as follows:
+   5.1.1 Morning: 9:00--12:00;
+   5.1.2 Afternoon: 13:30--18:00;
+   5.1.3 Saturday and Sunday: full-day rest;
+5.2 The company has the right to readjust working hours according to operational needs.
+5.3 In the event of urgent matters or temporary emergency tasks, employees shall comply with the company's work arrangements.
+5.4 The attendance cycle is the full month's effective working days, and wages for the previous month are paid on the 15th of each month.
+6. Attendance Method
+6.1 The company implements fingerprint attendance. The normal daily clock-in times are:
+    6.1.1 Once before 9:00 a.m.;
+6.1.2  Once after 18:00 p.m.;
+7. Handling of Abnormal Attendance: If an employee is unable to clock in for attendance according to the prescribed time, it shall be regarded as abnormal attendance. The following forms apply:
+7.1 If fingerprint attendance cannot be completed on time due to special circumstances, the employee shall promptly fill out the Employee Abnormal Attendance Declaration Form (see Appendix 1) on the following day, obtain approval and signature from the supervising leader, and submit it to the front desk for registration.
+7.2 If there are missed clock-ins in a month and the relevant procedures are not subsequently completed, a cumulative total of three or more times (including three times) shall be punished as absenteeism.
+7.3 During working hours, if an employee needs to go out for business, the employee shall fill out the Employee Business Outing Registration Form (see Appendix 2) at the front desk and may leave only after obtaining approval and signature from the direct supervisor.
+8. Late Arrival and Early Departure
+8.1 If an employee is late within 10 minutes during a month, the first three cumulative occurrences will not be penalized. The fourth and fifth occurrences will each incur a fine of RMB 20, and the sixth occurrence will incur a fine of RMB 100. If lateness occurs again thereafter, the company will advise the employee to resign. If lateness exceeds 10 minutes but is within 30 minutes, the penalty will be handled in the same way as the fourth late arrival.
+8.2 For lateness of more than 30 minutes but less than one hour within a month, each occurrence shall incur a fine of RMB 50. If the cumulative total exceeds three times or a single occurrence exceeds one hour, it shall be handled as absenteeism.
+8.3 Early departure shall be handled in accordance with the lateness provisions in Items (1) and (2) above.
+8.4 If leave procedures are not completed in advance, the department supervisor is not informed, and no registration is made with the General Affairs Department, it shall be deemed absenteeism.
+9. Absenteeism
+9.1 Any of the following circumstances shall be regarded as absenteeism:
+9.1.1 Failing to report for duty or leaving the post without authorization without having requested leave or without approved leave.
+9.1.2 Failing to return upon expiration of leave without justified reasons.
+9.1.3 Refusing work reassignment and failing to report for work within the time limit specified in the transfer order.
+9.1.4 Failing to clock in without justification and without informing the department supervisor or registering with the General Affairs Department.
+9.1.5 Accumulating more than three instances in a month of clocking in more than 10 minutes late, or a single delay exceeding one hour.
+10. Measures for Handling Absenteeism
+10.1 For half a day of absenteeism (1-4 hours), one day's wages shall be deducted. For one full day of absenteeism (5-8 hours), three days' wages shall be deducted, and so on by analogy. If cumulative absenteeism reaches 3 days in the same month, it shall be treated as automatic resignation. The company will not be responsible for any follow-up matters and reserves the right to pursue corresponding liability.
+10.2 The General Affairs Department has the right to conduct spot checks on the work status of all personnel.
+11. Leave System
+11.1 Leave shall follow the principle of continuity of work. Before requesting leave, the employee shall consult with the direct superior, make proper work handover arrangements, fill out the Leave Request Form (see Appendix 3), and complete the leave approval process before leaving. Otherwise, it shall be treated as absenteeism. Leave of up to one day may be approved by the direct supervisor. Leave of more than one day but within three days requires approval by the Vice President. Leave of more than three days requires approval by the Vice President and final approval by the Executive President.
+11.2 If leave procedures are incomplete, the General Affairs Department may treat the absence as absenteeism during attendance statistics.
+11.3 Wages shall not be paid during sick leave or personal leave, except for work-related injuries.
+11.4 In emergencies where leave procedures cannot be completed in advance, leave shall be requested by telephone at least 2 hours in advance. Employees shall first request leave from the department supervisor and may take leave only after approval by the Vice President, while also reporting it to the General Affairs Department. Leave procedures shall be supplemented on the next day after returning from leave; otherwise, it shall be deemed absenteeism.
+11.5 Leave exceeding three hours shall be counted as half a day, and leave exceeding six hours shall be counted as a full day.
+11.6 If the reason for leave is insufficient or the leave would obstruct work, approval may be denied, the leave period may be shortened, or the leave may be postponed as appropriate.

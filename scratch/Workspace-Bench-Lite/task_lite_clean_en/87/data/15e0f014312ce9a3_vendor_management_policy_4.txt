@@ -1,0 +1,20 @@
+Article 14  Supplier Classification
+(1) Grade A Supplier (excellent supplier, assessment score >= 90)
+(2) Grade B Supplier (good supplier, assessment score >= 80)
+(3) Grade C Supplier (qualified supplier, assessment score >= 70)
+(4) Grade D Supplier (unqualified supplier, assessment score < 70)
+Article 15  Handling of Supplier Assessment Results
+(1) Grade A suppliers: The material management departments of each enterprise shall give priority in payment terms and procurement volume. The total procurement amount of this category of materials shall be >= 50%.
+(2) Grade B suppliers: The Materials Department shall request the supplier to improve deficiencies and complete rectification within a specified period. If rectification is ineffective, the supplier shall be downgraded. The total procurement amount of this category of materials shall be >= 30%.
+(3) Grade C suppliers: The Procurement Department, Technical Department, Quality Supervision Department, and other departments shall provide guidance. Suppliers that do not reach Grade B or above within 3 months shall be eliminated.
+(4) Grade D suppliers: Directly eliminated, with the admission certificate recovered. No admission application from the supplier shall be accepted within one year.
+Article 16  If a supplier has any of the following circumstances, its admission qualification shall be canceled and a notice shall be circulated within the group company:
+(1) Fails the assessment.
+(2) Commits fraud or obtains the admission certificate by deception.
+(3) Fails to perform or improperly performs contractual obligations, causing losses to the company or its units.
+(4) Engages in price fraud or adopts unfair competition methods.
+(5) Provides unqualified materials due to intent or negligence.
+Article 17  Supplementary Provisions
+(1) Each unit may formulate detailed implementation rules for supplier management in light of its actual situation, but such rules must be formulated based on the Zhongyuan Chemical Supplier Management Policy, and the implementation rules of each unit must be filed with the Zhongyuan Chemical Production Management Department.
+(2) This management policy shall be formulated, revised, and interpreted by the Production Management Department.
+(3) This management policy shall take effect on the date of issuance.

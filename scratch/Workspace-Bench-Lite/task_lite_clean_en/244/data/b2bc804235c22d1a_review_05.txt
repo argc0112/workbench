@@ -1,0 +1,27 @@
+OKR Review Report
+Review ID: OKRR-0005
+Review Period: Q21
+Reviewer: Product Director 3
+Review Date: 2024-10-23
+
+Core Objectives:
+O1. Increase user retention to 85%
+O2. Achieve 76% user growth
+O3. Raise the product innovation score to 75/100
+
+Key Results:
+KR1. DAU reached 4.48 million, completion rate 4%
+KR2. User retention rate D7 = 60%, completion rate 63%
+KR3. Developed 12 new features, completion rate 3%
+
+Progress Evaluation:
+Objective Completion Rate: 13%
+Key Result Completion Rate: 78%
+Overall Score: 87/100
+
+Issue Analysis:
+- Cause of Delay: Technical difficulties
+- Improvement Measures: Strengthen communication and collaboration, and optimize processes
+
+Next-Phase Plan:
+Continue advancing the work, with expected completion increasing to 50%

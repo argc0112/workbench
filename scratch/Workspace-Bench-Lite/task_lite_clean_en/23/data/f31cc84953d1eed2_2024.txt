@@ -1,0 +1,20 @@
+[2024-01-17] Stock In: Printer cartridges (30 units) | Handled By: Zhang Hua | Remarks: SampleStock In
+[2024-02-05] Stock In: A4 paper (10 boxes) | Handled By: Zhang Hua | Remarks: Return processing
+[2024-02-15] Stock In: Office chairs (5 chairs) | Handled By: Zhao Min | Remarks: SampleStock In
+[2024-01-15] Stock In: Printer cartridges (30 units) | Handled By: Wang Fang | Remarks: SampleStock In
+[2024-01-09] Stock In: Office chairs (5 chairs) | Handled By: Zhang Hua | Remarks: Replenished after on-site dispatch
+[2024-02-11] Stock In: Monitors (2 units) | Handled By: Zhang Hua | Remarks: ProcurementStock In
+[2024-01-06] Stock In: Office chairs (5 chairs) | Handled By: Zhang Hua | Remarks: Replenished after on-site dispatch
+[2024-02-27] Stock In: Printer cartridges (30 units) | Handled By: Zhao Min | Remarks: Return processing
+[2024-01-15] Stock In: Printer cartridges (30 units) | Handled By: Wang Fang | Remarks: ProcurementStock In
+[2024-01-04] Stock In: Office chairs (5 chairs) | Handled By: Wang Fang | Remarks: ProcurementStock In
+[2024-01-05] Stock In: Office chairs (5 chairs) | Handled By: Wang Fang | Remarks: SampleStock In
+[2024-01-11] Stock In: Monitors (2 units) | Handled By: Zhao Min | Remarks: SampleStock In
+[2024-02-18] Stock In: Office chairs (5 chairs) | Handled By: Wang Fang | Remarks: SampleStock In
+[2024-02-12] Stock In: A4 paper (10 boxes) | Handled By: Li Jun | Remarks: ProcurementStock In
+[2024-01-08] Stock In: Office chairs (5 chairs) | Handled By: Wang Fang | Remarks: SampleStock In
+[2024-02-16] Stock In: Office chairs (5 chairs) | Handled By: Li Jun | Remarks: Return processing
+[2024-01-19] Stock In: Printer cartridges (30 units) | Handled By: Zhang Hua | Remarks: Return processing
+[2024-02-06] Stock In: A4 paper (10 boxes) | Handled By: Li Jun | Remarks: Return processing
+[2024-01-16] Stock In: Monitors (2 units) | Handled By: Wang Fang | Remarks: ProcurementStock In
+[2024-02-15] Stock In: A4 paper (10 boxes) | Handled By: Zhao Min | Remarks: SampleStock In

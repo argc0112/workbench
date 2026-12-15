@@ -1,0 +1,226 @@
+{
+  "absolute_id": 146,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "All kinds of SOP files are important standardized operating procedures in operations, but they are currently scattered and disorganized. Please create a `sops` folder in the root directory, gather all SOP files into it, and output a Markdown file showing that directory's tree structure there, named `sops_output.md`.",
+  "task_diff": "hard",
+  "output_files": [
+    "sops_output.md"
+  ],
+  "rubrics": [
+    "Was a `sops` folder created in the root directory?",
+    "Does the `sops` folder contain a total of 19 SOP files?",
+    "Was `sops_output.md` generated and placed in the `sops` directory?",
+    "Does `sops_output.md` correctly list all 19 SOP filenames?",
+    "Does `sops_output.md` contain a file-tree display in Markdown format?",
+    "Does `sops_output.md` include SOP file statistics and mark the total count as 19?",
+    "Does the `sops` directory contain the file `SOP_L1.md`?",
+    "Does the `sops` directory contain the file `write_alert_handling_SOP.md`?",
+    "Does the `sops` directory contain the file `_SOP_pre_release_gray_release_online_traffic_isolation.md`?",
+    "Does the `sops` directory contain the file `MySQL_upgrade_standard_operating_procedure_SOP.md`?",
+    "Does the `sops` directory contain the file `ban_non_compliant_applications_SOP.md`?",
+    "Does the `sops` directory contain the file `SOP_issue_escalation.md`?",
+    "Does the `sops` directory contain the file `SOP_campaign_launch.md`?",
+    "Does the `sops` directory contain the file `SOP_customer_feedback_handling.md`?",
+    "Does the `sops` directory contain the file `general_SOP_draft.md`?",
+    "Does the `sops` directory contain the file `rate_limit_scale_in_batch_limit_adjustment_SOP.md`?",
+    "Does the `sops` directory contain the file `general_SOP.md`?",
+    "Does the `sops` directory contain the file `migration_deployment_SOP.md`?",
+    "Does the `sops` directory contain the file `evaluation_annotation_SOP.md`?",
+    "Does the `sops` directory contain the file `evaluation_dataset_annotation_SOP.md`?",
+    "Does the `sops` directory contain the file `evaluation_SOP.md`?",
+    "Does the `sops` directory contain the file `data_annotation_SOP.md`?",
+    "Does the `sops` directory contain the file `livestream_room_operations_SOP.md`?",
+    "Does the `sops` directory contain the file `deletion_drill_SOP.md`?",
+    "Does the `sops` directory contain the file `traffic_cutover_SOP.md`?",
+    "Is the file tree in `sops_output.md` displayed using the correct Markdown code-block format?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "SOP_L1.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "write_alert_handling_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "_SOP_pre_release_gray_release_online_traffic_isolation.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "MySQL_upgrade_standard_operating_procedure_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "ban_non_compliant_applications_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "SOP_issue_escalation.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "SOP_campaign_launch.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "SOP_customer_feedback_handling.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "general_SOP_draft.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "rate_limit_scale_in_batch_limit_adjustment_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "general_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "migration_deployment_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "evaluation_annotation_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "evaluation_dataset_annotation_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "evaluation_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "data_annotation_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "livestream_room_operations_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "deletion_drill_SOP.md",
+      "to": "sops_output.md"
+    },
+    {
+      "from": "traffic_cutover_SOP.md",
+      "to": "sops_output.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "SOP_L1.md",
+      "stored_relpath": "data/a701154eed08acc6_SOP_L1.md"
+    },
+    {
+      "filename": "write_alert_handling_SOP.md",
+      "stored_relpath": "data/d59062a931ff9dab_write_alert_handling_SOP.md"
+    },
+    {
+      "filename": "_SOP_pre_release_gray_release_online_traffic_isolation.md",
+      "stored_relpath": "data/10d6a9d271c9eb5b__SOP_pre_release_gray_release_online_traffic_isolation.md"
+    },
+    {
+      "filename": "MySQL_upgrade_standard_operating_procedure_SOP.md",
+      "stored_relpath": "data/f6e11857d87e8e25_MySQL_upgrade_standard_operating_procedure_SOP.md"
+    },
+    {
+      "filename": "ban_non_compliant_applications_SOP.md",
+      "stored_relpath": "data/ee937afd0a77008d_ban_non_compliant_applications_SOP.md"
+    },
+    {
+      "filename": "SOP_issue_escalation.md",
+      "stored_relpath": "data/fd80d6e21f115b83_SOP_issue_escalation.md"
+    },
+    {
+      "filename": "SOP_campaign_launch.md",
+      "stored_relpath": "data/af206de1bd79d3f6_SOP_campaign_launch.md"
+    },
+    {
+      "filename": "SOP_customer_feedback_handling.md",
+      "stored_relpath": "data/686f4f693e16ecf5_SOP_customer_feedback_handling.md"
+    },
+    {
+      "filename": "general_SOP_draft.md",
+      "stored_relpath": "data/0b9a106a32e48942_general_SOP_draft.md"
+    },
+    {
+      "filename": "rate_limit_scale_in_batch_limit_adjustment_SOP.md",
+      "stored_relpath": "data/a587cadc2a677ac8_rate_limit_scale_in_batch_limit_adjustment_SOP.md"
+    },
+    {
+      "filename": "general_SOP.md",
+      "stored_relpath": "data/6e088703fe5b82f1_general_SOP.md"
+    },
+    {
+      "filename": "migration_deployment_SOP.md",
+      "stored_relpath": "data/7df385bd28698915_migration_deployment_SOP.md"
+    },
+    {
+      "filename": "evaluation_annotation_SOP.md",
+      "stored_relpath": "data/eebba6da944e3974_evaluation_annotation_SOP.md"
+    },
+    {
+      "filename": "evaluation_dataset_annotation_SOP.md",
+      "stored_relpath": "data/9b7acd504f153d30_evaluation_dataset_annotation_SOP.md"
+    },
+    {
+      "filename": "evaluation_SOP.md",
+      "stored_relpath": "data/48813a66e1af4d2f_evaluation_SOP.md"
+    },
+    {
+      "filename": "data_annotation_SOP.md",
+      "stored_relpath": "data/e7a4e94f3a64f23a_data_annotation_SOP.md"
+    },
+    {
+      "filename": "livestream_room_operations_SOP.md",
+      "stored_relpath": "data/0d55fb9eb4825852_livestream_room_operations_SOP.md"
+    },
+    {
+      "filename": "deletion_drill_SOP.md",
+      "stored_relpath": "data/45d1a90bb9e721eb_deletion_drill_SOP.md"
+    },
+    {
+      "filename": "traffic_cutover_SOP.md",
+      "stored_relpath": "data/30aef38d6f4aad84_traffic_cutover_SOP.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Result-Providing Files Utilization"
+  ]
+}

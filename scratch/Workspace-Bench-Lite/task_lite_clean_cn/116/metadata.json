@@ -1,0 +1,176 @@
+{
+  "absolute_id": 116,
+  "language": "cn",
+  "persona": "Logistics Manager",
+  "task": "我发现ansible文件夹存在一些聊天记录，可以帮我总结一下吗，指出谁做出了哪些修改，还有将提醒会议修改了时间的消息发给群组中所有员工，同时还要注明信息来源方便查看，将结果用md文件记录放在该文件夹内",
+  "task_diff": "困难（步骤超过10步且包含协同类型3）",
+  "output_files": [
+    "output20.md"
+  ],
+  "rubrics": [
+    "output20.md文件是否存在且可正常读取？",
+    "output20.md中是否包含修改总结部分，整理所有7条API文档更新记录？",
+    "output20.md中是否明确记录郑鹏更新了inventory-service的API文档，且来源标注为chat_8002.txt？",
+    "output20.md中是否明确记录王杰更新了api-gateway的API文档，且来源标注为chat_1376.txt？",
+    "output20.md中是否明确记录关键更新了api-gateway的API文档，且来源标注为chat_2395.txt？",
+    "output20.md中是否记录周建两次更新，第一次是notification-service（来源chat_3163.txt），第二次是message-broker（来源chat_6805.txt）？",
+    "output20.md中是否明确记录张明更新了notification-service的API文档，且来源标注为chat_5034.txt？",
+    "output20.md中是否明确记录赵亮更新了message-broker的API文档，且来源标注为chat_7486.txt？",
+    "output20.md中每条API更新记录后是否都注明了对应的chat文件来源？",
+    "output20.md中是否包含独立的会议时间变更通知部分？",
+    "会议通知部分是否明确说明今日站会改到下午3点进行？",
+    "output20.md列出的接收通知员工列表是否正好包含李强、胡军、郑鹏、吴浩、孙威、黄军、王杰、陈林、周建、赵亮、张明、马超、刘涛、关键共14人？",
+    "output20.md中是否说明chat_1376.txt中会议时间变更的发起人是孙威？",
+    "output20.md中是否说明chat_2395.txt中会议时间变更的发起人是周建？",
+    "output20.md中是否记录chat_5034.txt由李强发起会议时间变更询问，且李强回复自己没问题下午见？",
+    "output20.md中是否说明多个聊天记录中发起人不同，但最终会议时间变更信息一致？",
+    "output20.md中是否包含独立的信息矛盾说明部分？",
+    "output20.md是否明确指出notification-service存在周建和张明两人分别更新记录，且标注了各自的来源文件？",
+    "output20.md是否明确指出api-gateway存在王杰和关键两人分别更新记录，且标注了各自的来源文件？",
+    "output20.md是否明确指出message-broker存在周建和赵亮两人分别更新记录，且标注了各自的来源文件？",
+    "output20.md中是否包含独立的重复更新说明部分，列出所有存在多人更新的服务？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "过程评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "过程评估",
+    "过程评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "过程评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_2395.txt"
+    },
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_3163.txt"
+    },
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_5034.txt"
+    },
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_6805.txt"
+    },
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_7486.txt"
+    },
+    {
+      "from": "chat_1376.txt",
+      "to": "chat_8002.txt"
+    },
+    {
+      "from": "chat_2395.txt",
+      "to": "chat_3163.txt"
+    },
+    {
+      "from": "chat_2395.txt",
+      "to": "chat_5034.txt"
+    },
+    {
+      "from": "chat_2395.txt",
+      "to": "chat_6805.txt"
+    },
+    {
+      "from": "chat_2395.txt",
+      "to": "chat_7486.txt"
+    },
+    {
+      "from": "chat_2395.txt",
+      "to": "chat_8002.txt"
+    },
+    {
+      "from": "chat_3163.txt",
+      "to": "chat_5034.txt"
+    },
+    {
+      "from": "chat_3163.txt",
+      "to": "chat_6805.txt"
+    },
+    {
+      "from": "chat_3163.txt",
+      "to": "chat_7486.txt"
+    },
+    {
+      "from": "chat_3163.txt",
+      "to": "chat_8002.txt"
+    },
+    {
+      "from": "chat_5034.txt",
+      "to": "chat_6805.txt"
+    },
+    {
+      "from": "chat_5034.txt",
+      "to": "chat_7486.txt"
+    },
+    {
+      "from": "chat_5034.txt",
+      "to": "chat_8002.txt"
+    },
+    {
+      "from": "chat_6805.txt",
+      "to": "chat_7486.txt"
+    },
+    {
+      "from": "chat_6805.txt",
+      "to": "chat_8002.txt"
+    },
+    {
+      "from": "chat_7486.txt",
+      "to": "chat_8002.txt"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "chat_2395.txt",
+      "stored_relpath": "data/020984c2c785d25a_chat_2395.txt"
+    },
+    {
+      "filename": "chat_6805.txt",
+      "stored_relpath": "data/10b58ecfa40939d7_chat_6805.txt"
+    },
+    {
+      "filename": "chat_8002.txt",
+      "stored_relpath": "data/53ed01e4be2b10ab_chat_8002.txt"
+    },
+    {
+      "filename": "chat_7486.txt",
+      "stored_relpath": "data/94a626a115eede5b_chat_7486.txt"
+    },
+    {
+      "filename": "chat_5034.txt",
+      "stored_relpath": "data/c9c85ea833adc688_chat_5034.txt"
+    },
+    {
+      "filename": "chat_1376.txt",
+      "stored_relpath": "data/d19420045654df2f_chat_1376.txt"
+    },
+    {
+      "filename": "chat_3163.txt",
+      "stored_relpath": "data/fc4780f81d582073_chat_3163.txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization",
+    "Lineage Tracing"
+  ]
+}

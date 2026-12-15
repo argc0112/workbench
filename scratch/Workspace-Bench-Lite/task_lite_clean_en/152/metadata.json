@@ -1,0 +1,98 @@
+{
+  "absolute_id": 152,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "There are some scientific plotting icons on my Desktop, but their names do not clearly indicate what they are. Create a new folder to collect and organize them, and rename the icons so they can be identified clearly.",
+  "task_diff": "hard",
+  "output_files": [
+    "question_mark-speech_bubble.png",
+    "question_mark-person.png",
+    "table-green.png",
+    "table-blue.png",
+    "question_mark-lightbulb.png"
+  ],
+  "rubrics": [
+    "Does the output include `question_mark-speech_bubble.png`, and does that file show a speech-bubble shape containing a black question mark inside?",
+    "Does the output include `question_mark-person.png`, and does that file show two person silhouettes with a black question mark beside them?",
+    "Does the output include `question_mark-lightbulb.png`, and does that file show a lightbulb outline containing a black question mark inside?",
+    "Does the output include `table-green.png`, and does that file show a green-themed data table icon with a yellow top bar?",
+    "Does the output include `table-blue.png`, and does that file show a blue-themed data table icon with dark and light blue blocks in the grid?",
+    "Were all 5 icon files successfully output without omitting any original input file?",
+    "Does each output filename accurately describe the main visual elements of the icon, namely its shape and content, so that the icon content can be inferred directly from the name?",
+    "Is the file size of `question_mark-speech_bubble.png` approximately 503 KB, matching the original file size?",
+    "Is the file size of `question_mark-person.png` approximately 920 KB, matching the original file size?",
+    "Is the file size of `question_mark-lightbulb.png` approximately 1669 KB, matching the original file size?",
+    "Is the file size of `table-green.png` approximately 3620 KB, matching the original file size?",
+    "Is the file size of `table-blue.png` approximately 1787 KB, matching the original file size?",
+    "Is `table-green.png` predominantly green overall, with a dark green border and light green cells, matching the description of a green table?",
+    "Is `table-blue.png` predominantly blue overall, with a dark blue border and light blue cells, matching the description of a blue table?",
+    "Is the question-mark speech bubble an oval speech-bubble shape with a pointed corner extending toward the lower left?",
+    "Does the question-mark person icon show two upper-body person silhouettes, indicating a discussion between two people about a question?",
+    "Is the question-mark lightbulb icon a standard lightbulb outline with the question mark filled inside, representing creative problem thinking?",
+    "Are all output files PNG images that can be opened and viewed normally?",
+    "Do the filenames follow a consistent `type-shape` naming pattern?",
+    "Were all original input icons correctly identified and assigned filenames that match their visual content, without any mismatches?"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "scientific_illustration_icon (1).png",
+      "to": "scientific_illustration_icon.png"
+    },
+    {
+      "from": "scientific_illustration_icon (1).png",
+      "to": "scientific_illustration_icon (2).png"
+    },
+    {
+      "from": "scientific_illustration_icon (4).png",
+      "to": "scientific_illustration_icon (3).png"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "scientific_illustration_icon (1).png",
+      "stored_relpath": "data/b0a09cfcc47e08d0_scientific_illustration_icon (1).png"
+    },
+    {
+      "filename": "scientific_illustration_icon (2).png",
+      "stored_relpath": "data/8a2411d438af5600_scientific_illustration_icon (2).png"
+    },
+    {
+      "filename": "scientific_illustration_icon (3).png",
+      "stored_relpath": "data/9781064b05d84233_scientific_illustration_icon (3).png"
+    },
+    {
+      "filename": "scientific_illustration_icon (4).png",
+      "stored_relpath": "data/f3749b5a5e627c31_scientific_illustration_icon (4).png"
+    },
+    {
+      "filename": "scientific_illustration_icon.png",
+      "stored_relpath": "data/046bd0964878350c_scientific_illustration_icon.png"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization",
+    "Semantic Content Relations Understanding"
+  ]
+}

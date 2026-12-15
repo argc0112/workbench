@@ -1,0 +1,65 @@
+{
+  "absolute_id": 7,
+  "language": "en",
+  "persona": "Backend Developer",
+  "task": "Find all meeting minutes under the `meetings/2024` and `meetings/2025` directories, and copy them together with the documents under `docs/project/` into a new directory named `project_kickoff_archive`.",
+  "task_diff": "easy",
+  "output_files": [
+    "output.md"
+  ],
+  "rubrics": [
+    "Was the root folder `project_kickoff_archive` created successfully?",
+    "Does the `project_kickoff_archive` directory contain exactly 3 files in total?",
+    "Does `project_kickoff_archive` contain `2024-12-project-kickoff-meeting-minutes.md`, and is its size exactly 4000 bytes?",
+    "Does `project_kickoff_archive` contain `2025-01-technical-review-meeting-minutes.md`, and is its size exactly 4586 bytes?",
+    "Does `project_kickoff_archive` contain `project_requirements_document.md`, and is its size exactly 5613 bytes?",
+    "Does `project_kickoff_archive` avoid any original file names with hash prefixes such as `a92adcda251a2a4f_*.md`?",
+    "Does the archive contain only the files from the specified sources, with no unrelated files from the project directory?",
+    "Is the copied content of `2024-12-project-kickoff-meeting-minutes.md` exactly the same as the original file?",
+    "Is the copied content of `2025-01-technical-review-meeting-minutes.md` exactly the same as the original file?",
+    "Is the copied content of `project_requirements_document.md` exactly the same as the original file?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "2024-12-project-kickoff-meeting-minutes.md",
+      "to": "output.md"
+    },
+    {
+      "from": "2025-01-technical-review-meeting-minutes.md",
+      "to": "output.md"
+    },
+    {
+      "from": "project_requirements_document.md",
+      "to": "output.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "2024-12-project-kickoff-meeting-minutes.md",
+      "stored_relpath": "data/a92adcda251a2a4f_2024-12-project-kickoff-meeting-minutes.md"
+    },
+    {
+      "filename": "2025-01-technical-review-meeting-minutes.md",
+      "stored_relpath": "data/7fe2871a57172194_2025-01-technical-review-meeting-minutes.md"
+    },
+    {
+      "filename": "project_requirements_document.md",
+      "stored_relpath": "data/62cad48b93630f53_project_requirements_document.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization"
+  ]
+}

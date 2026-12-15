@@ -1,0 +1,14 @@
+{
+  "id": 66331,
+  "type": "Maintenance Plan",
+  "title": "Maintenance Plan_4781",
+  "creator": "Li Si",
+  "department": "Production Department",
+  "create_date": "2026-02-10T05:30:31.572433",
+  "status": "Approved",
+  "priority": "Low",
+  "tags": [
+    "Routine"
+  ],
+  "remarks": "This is a mock data record"
+}

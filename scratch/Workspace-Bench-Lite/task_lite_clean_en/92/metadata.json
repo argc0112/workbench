@@ -1,0 +1,65 @@
+{
+  "absolute_id": 92,
+  "language": "en",
+  "persona": "Backend Developer",
+  "task": "Based on these four policy documents, integrate the content logic and draft `company_corporate_culture_development_work_plan.doc` in compliance with policy requirements. Clearly define the development goals, implementation path, training plan, assessment standards, and other core content, and produce a formal document that can be submitted for approval.",
+  "task_diff": "easy",
+  "output_files": [
+    "company_corporate_culture_development_work_plan.doc"
+  ],
+  "rubrics": [
+    "In `company_corporate_culture_development_work_plan.doc`, are the drafting purpose, scope of application, and basic principles in the general provisions section output completely and accurately in accordance with the original files?",
+    "In `company_corporate_culture_development_work_plan.doc`, does the content extracted for each chapter clearly define the work requirements and execution standards for the corresponding module?",
+    "In `company_corporate_culture_development_work_plan.doc`, do the sections on the implementation path for corporate-culture development and the annual plan clearly specify the initiatives, time nodes, and responsible departments?",
+    "In `company_corporate_culture_development_work_plan.doc`, is the content related to the assessment and evaluation mechanism output completely and accurately according to the corresponding management chapters in the source files?",
+    "In `company_corporate_culture_development_work_plan.doc`, does the training-system section clearly define the training audience, training content, execution requirements, budget-management rules, and responsible parties?",
+    "Does the overall content of `company_corporate_culture_development_work_plan.doc` comply with the institutional requirements in the original files, with coherent logic, no missing core content, no logical conflicts, compliant assessment and evaluation content, and training content that also matches the source requirements?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "culture_development_management_5.txt",
+      "to": "company_corporate_culture_development_work_plan.doc"
+    },
+    {
+      "from": "culture_development_management_13.txt",
+      "to": "company_corporate_culture_development_work_plan.doc"
+    },
+    {
+      "from": "culture_development_management_19.txt",
+      "to": "company_corporate_culture_development_work_plan.doc"
+    },
+    {
+      "from": "culture_development_management_22.txt",
+      "to": "company_corporate_culture_development_work_plan.doc"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "culture_development_management_5.txt",
+      "stored_relpath": "data/bc6272eefadd7565_culture_development_management_5.txt"
+    },
+    {
+      "filename": "culture_development_management_13.txt",
+      "stored_relpath": "data/0aa164d3388d4c39_culture_development_management_13.txt"
+    },
+    {
+      "filename": "culture_development_management_19.txt",
+      "stored_relpath": "data/65457dacf2c35935_culture_development_management_19.txt"
+    },
+    {
+      "filename": "culture_development_management_22.txt",
+      "stored_relpath": "data/74745c157180d213_culture_development_management_22.txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration"
+  ]
+}

@@ -1,0 +1,110 @@
+{
+  "absolute_id": 131,
+  "language": "cn",
+  "persona": "Researcher",
+  "task": "我的桌面下project/ST-Raptor项目文件夹下有几个.py文件，当前版本代码已经较为完善，但还想尝试文件的进一步优化改进，所以帮我新建一个backup子文件夹，并将所有py文件备份到backup子文件夹中，并输出一份output.md说明文件结构变化",
+  "task_diff": "简单（步骤不超过5步且包含协同类型1）",
+  "output_files": [
+    "output.md"
+  ],
+  "rubrics": [
+    "output.md 文件是否存在且可正常读取？",
+    "output.md 是否为 Markdown 格式文件，包含文件结构变化说明？",
+    "backup 子文件夹是否成功创建？",
+    "backup 文件夹中是否包含总共 6 个 .py 文件？",
+    "backup 文件夹中是否包含 1d0b253770d8fa15_table_preprocess.py 文件？",
+    "backup 文件夹中是否包含 37a2cc59594426a7_clean_cache.py 文件？",
+    "backup 文件夹中是否包含 851e272e81a480e1_ai_evaluate.py 文件？",
+    "backup 文件夹中是否包含 86ffbe39acf1d4cb_main.py 文件？",
+    "backup 文件夹中是否包含 cc4ebddb85bf4f99_gradio_app.py 文件？",
+    "backup 文件夹中是否包含 e98f0f4ff6a57f83_embedding.py 文件？",
+    "1d0b253770d8fa15_table_preprocess.py 文件大小是否为 12628 字节？",
+    "37a2cc59594426a7_clean_cache.py 文件大小是否为 1136 字节？",
+    "851e272e81a480e1_ai_evaluate.py 文件大小是否为 4367 字节？",
+    "86ffbe39acf1d4cb_main.py 文件大小是否为 8232 字节？",
+    "cc4ebddb85bf4f99_gradio_app.py 文件大小是否为 11578 字节？",
+    "e98f0f4ff6a57f83_embedding.py 文件大小是否为 20187 字节？",
+    "output.md 中是否明确说明共备份了 6 个 Python 文件？",
+    "output.md 中是否展示了原文件结构和新文件结构对比？",
+    "output.md 中是否包含备份位置和备份时间信息？",
+    "所有备份文件是否完整复制，无内容缺失？",
+    "是否保留了原项目文件夹下的源文件不被修改或移动？",
+    "文件结构变化说明是否清晰准确描述了新增 backup 文件夹的操作？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "过程评估",
+    "结果评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "table_preprocess.py",
+      "to": "main.py"
+    },
+    {
+      "from": "ai_evaluate.py",
+      "to": "main.py"
+    },
+    {
+      "from": "clean_cache.py",
+      "to": "main.py"
+    },
+    {
+      "from": "embedding.py",
+      "to": "main.py"
+    },
+    {
+      "from": "gradio_app.py",
+      "to": "main.py"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "table_preprocess.py",
+      "stored_relpath": "data/1d0b253770d8fa15_table_preprocess.py"
+    },
+    {
+      "filename": "clean_cache.py",
+      "stored_relpath": "data/37a2cc59594426a7_clean_cache.py"
+    },
+    {
+      "filename": "ai_evaluate.py",
+      "stored_relpath": "data/851e272e81a480e1_ai_evaluate.py"
+    },
+    {
+      "filename": "main.py",
+      "stored_relpath": "data/86ffbe39acf1d4cb_main.py"
+    },
+    {
+      "filename": "gradio_app.py",
+      "stored_relpath": "data/cc4ebddb85bf4f99_gradio_app.py"
+    },
+    {
+      "filename": "embedding.py",
+      "stored_relpath": "data/e98f0f4ff6a57f83_embedding.py"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Lineage Tracing"
+  ]
+}

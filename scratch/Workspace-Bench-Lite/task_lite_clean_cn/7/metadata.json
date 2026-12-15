@@ -1,0 +1,65 @@
+{
+  "absolute_id": 7,
+  "language": "cn",
+  "persona": "Backend Developer",
+  "task": "找出'meetings/2024'目录和'meetings/2025'目录下所有会议纪要，将它们和'docs/project/'目录下的文档一起，复制到一个新的目录'project_kickoff_archive'中。",
+  "task_diff": "简单（步骤不超过5步且包含协同类型1）",
+  "output_files": [
+    "output.md"
+  ],
+  "rubrics": [
+    "是否成功创建了project_kickoff_archive根文件夹？",
+    "project_kickoff_archive目录中总文件数是否恰好为3个？",
+    "project_kickoff_archive中是否存在文件'2024-12-项目启动会议纪要.md'，文件大小是否等于4000字节？",
+    "project_kickoff_archive中是否存在文件'2025-01-技术评审会议纪要.md'，文件大小是否等于4586字节？",
+    "project_kickoff_archive中是否存在文件'项目需求文档.md'，文件大小是否等于5613字节？",
+    "project_kickoff_archive中是否不包含任何带有hash前缀的原始文件名（如a92adcda251a2a4f_*.md）？",
+    "归档是否仅包含指定来源文件，不包含项目目录下其他无关文件？",
+    "2024-12-项目启动会议纪要.md复制后内容与原始文件是否完全一致？",
+    "2025-01-技术评审会议纪要.md复制后内容与原始文件是否完全一致？",
+    "项目需求文档.md复制后内容与原始文件是否完全一致？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "项目需求文档.md",
+      "to": "output.md"
+    },
+    {
+      "from": "2025-01-技术评审会议纪要.md",
+      "to": "output.md"
+    },
+    {
+      "from": "2024-12-项目启动会议纪要.md",
+      "to": "output.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "项目需求文档.md",
+      "stored_relpath": "data/62cad48b93630f53_项目需求文档.md"
+    },
+    {
+      "filename": "2025-01-技术评审会议纪要.md",
+      "stored_relpath": "data/7fe2871a57172194_2025-01-技术评审会议纪要.md"
+    },
+    {
+      "filename": "2024-12-项目启动会议纪要.md",
+      "stored_relpath": "data/a92adcda251a2a4f_2024-12-项目启动会议纪要.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization"
+  ]
+}

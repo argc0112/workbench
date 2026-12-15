@@ -1,0 +1,71 @@
+{
+  "absolute_id": 102,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Based on the cost-control requirements in four files, prepare a company-wide `office_operations_cost_saving_standards_summary_manual.doc` that clearly defines the control rules, supporting policies, and violation-handling measures for four major scenarios: meetings, business travel, reception, and office energy consumption, making it convenient for all employees to consult and follow.",
+  "task_diff": "medium",
+  "output_files": [
+    "office_operations_cost_saving_standards_summary_manual.doc"
+  ],
+  "rubrics": [
+    "Does the plan in \"office_operations_cost_saving_standards_summary_manual.doc\" fully cover the five major reduction scenarios of meetings, travel, reception, vehicles, and water and electricity, and the control measures are specific, executable, and there are no core content omissions?",
+    "Does each cost reduction scenario in office_operations_cost_saving_standards_summary_manual.doc follow the closed-loop logic of administrative cost reduction \"control rules - according to the system - violation handling\", and the content is smoothly connected and logically complete?",
+    "Are there clear and uniform expense standards, approval authority, and reimbursement requirements in office_operations_cost_saving_standards_summary_manual.doc, and are the relevant control rules quantifiable, auditable, and traceable?",
+    "Does the control plan formulated in office_operations_cost_saving_standards_summary_manual.doc have strong reusability, which can be directly adapted to various departments, branches, and project departments of the company. Only the standard quota and approver need to be adjusted, and there is no need to restructure the overall structure and implementation process?",
+    "Is there a corresponding management system in office_operations_cost_saving_standards_summary_manual.doc, a clear supervision and inspection mechanism, supervision and implementation in place, and clear rules for rewards and punishments, which can effectively prevent waste and violations?",
+    "Are the rewards, punishments and accountability rules common to all scenarios clearly defined in \"office_operations_cost_saving_standards_summary_manual.doc\", with clear and clear penalties for violations of spending, excessive waste, excessive consumption, private use of buses, etc.?",
+    "Does \"office_operations_cost_saving_standards_summary_manual.doc\" highlight the dual goal of \"cost reduction + efficiency\" to strictly control operating costs while ensuring the normal business development and office efficiency of the company?",
+    "Are all the control rules and implementation requirements in office_operations_cost_saving_standards_summary_manual.doc completely consistent with the content of the original document, without omission or deviation from the core information?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "office_operations_cost_saving_standards_summary_manual.doc",
+      "to": "cost_reduction_and_efficiency_improvement_practical_plan_1.docx"
+    },
+    {
+      "from": "office_operations_cost_saving_standards_summary_manual.doc",
+      "to": "cost_reduction_and_efficiency_improvement_practical_plan_2.docx"
+    },
+    {
+      "from": "office_operations_cost_saving_standards_summary_manual.doc",
+      "to": "cost_reduction_and_efficiency_improvement_practical_plan_3.docx"
+    },
+    {
+      "from": "office_operations_cost_saving_standards_summary_manual.doc",
+      "to": "cost_reduction_and_efficiency_improvement_practical_plan_4.docx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "cost_reduction_and_efficiency_improvement_practical_plan_1.docx",
+      "stored_relpath": "data/b26c1a99fb2df348_cost_reduction_and_efficiency_improvement_practical_plan_1.docx"
+    },
+    {
+      "filename": "cost_reduction_and_efficiency_improvement_practical_plan_2.docx",
+      "stored_relpath": "data/f58f30678f05f585_cost_reduction_and_efficiency_improvement_practical_plan_2.docx"
+    },
+    {
+      "filename": "cost_reduction_and_efficiency_improvement_practical_plan_3.docx",
+      "stored_relpath": "data/9954618ef9744626_cost_reduction_and_efficiency_improvement_practical_plan_3.docx"
+    },
+    {
+      "filename": "cost_reduction_and_efficiency_improvement_practical_plan_4.docx",
+      "stored_relpath": "data/94154069a2c066fb_cost_reduction_and_efficiency_improvement_practical_plan_4.docx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization"
+  ]
+}

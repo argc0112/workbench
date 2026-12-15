@@ -1,0 +1,18 @@
+# Smart Feature Evaluation Set Construction Plan
+
+# Background
+A prototype of a certain smart feature has just completed initial validation, but the effectiveness of core information extraction still needs improvement. To evaluate the impact of algorithm optimization, a batch of evaluation data based on real scenario data needs to be constructed. Because the relevant data involves daily communication and collaboration content and is somewhat sensitive, collection will be carried out through voluntary user contribution.
+
+# Proposal
+Within the group of users invited to participate in the feature experience, users for whom newly extracted information is generated on that day will receive a request through the automated messaging tool associated with the feature, asking for their consent to share data. Users can selectively share the relevant data for each day. If they believe a piece of data is not suitable for sharing, they can simply refrain from confirming it. The interaction logic is as follows:
+
+(Note: The original image description is omitted here because the specific visual presentation is unnecessary; only the core logic is retained.)
+The shared data scope includes: extracted todo-type information, corresponding communication content snippets, collaboration record summaries, intermediate detail data generated during model processing, user feedback on information quality, and explanatory notes for that feedback.
+
+After receiving the data shared by users, the related content will be desensitized. This mainly targets personal identifiers and names related to specific organizations or products for obfuscation. The desensitized dataset is used only for algorithm effectiveness evaluation and not for model training.
+
+Appendix: Sample Data Format
+
+| Todo-type Information | Related Person | (Original completion time field removed) | Source Data (communication/collaboration records) | Todo Details | Quality Feedback Type | Additional Feedback Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| Complete the drafting of a certain type of requirements document | A | - | A: Proposed an initial direction for everyone to review first, with details to be broken down later. A certain type of requirements document  B: When is the related demo version expected to be available?  C: This needs to be judged together with the specific interaction plan; some data can reuse existing resources.  D: Can we split the interaction modules first?  A: I will organize the first draft, and then ask the relevant teammates to evaluate the backend workload.  B: It is recommended to add a work-summary module so that the team management side can review it more easily.  A: This module can be included in later planning, but permission and compliance issues need to be solved first; the specific iteration can be discussed later. | Item context: A indicated that a certain type of requirements document needs to be completed, and the relevant people will evaluate the workload afterward; B suggested adding a summary module, and A proposed including it in the plan but solving compliance issues first in a later iteration. Recommended references: a certain type of requirements document, related group chat discussion records, smart notes: discussion on the related topic. Related people: B, C, D | Duplicate-type feedback | Identifier ID (the ID can be used to associate the full content of the corresponding duplicate information, including the item, related person, source data, details, etc.; if it is a collaboration schedule ID, it links to the basic information of the corresponding schedule) |

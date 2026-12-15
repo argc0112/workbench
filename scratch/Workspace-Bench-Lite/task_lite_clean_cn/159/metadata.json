@@ -1,0 +1,376 @@
+{
+  "absolute_id": 159,
+  "language": "cn",
+  "persona": "Operations Manager",
+  "task": "我有众多任务计划文件，好像在项目文件夹里，另外有一份文件总结了一些活动的信息，但是该表格内容上存在缺失和错误，结合原有计划文件内容，帮我补充修成表格内容，并输出为event_plan_v2.xlsx文件",
+  "task_diff": "困难（步骤超过10步且包含协同类型3）",
+  "output_files": [
+    "event_plan_v2.xlsx"
+  ],
+  "rubrics": [
+    "event_plan_v2.xlsx文件中是否包含完整的60条活动记录？",
+    "event_plan_v2.xlsx中是否包含从Event 1到Event 60的连续编号，没有编号缺失？",
+    "event_plan_v2.xlsx是否包含指定的10列：Filename、Event ID、Event Name、Date、Location、Expected Attendees、Lead Generation Target、Event Manager、Marketing Lead、Status？",
+    "event_plan_v2.xlsx中Event 4的Expected Attendees是否为12690500，Lead Generation Target是否为79600？",
+    "event_plan_v2.xlsx中Event 5的Expected Attendees是否为8160500，Lead Generation Target是否为2537600？",
+    "event_plan_v2.xlsx中Event 12的Expected Attendees是否为7575000，Lead Generation Target是否为3191800？",
+    "event_plan_v2.xlsx中Event 32的Expected Attendees是否为12871000，Lead Generation Target是否为3223700？",
+    "event_plan_v2.xlsx中Event 41的Expected Attendees是否为11669000，Lead Generation Target是否为418200？",
+    "event_plan_v2.xlsx中Event 44的Expected Attendees是否为15646000，Lead Generation Target是否为1504000？",
+    "event_plan_v2.xlsx中Event 45的Expected Attendees是否为4969500，Lead Generation Target是否为323500？",
+    "event_plan_v2.xlsx中Event 46的Expected Attendees是否为11753500，Lead Generation Target是否为3065600？",
+    "event_plan_v2.xlsx中Event 51的Expected Attendees是否为3799500，Lead Generation Target是否为1919000？",
+    "event_plan_v2.xlsx中Event 54的Expected Attendees是否为13734000，Lead Generation Target是否为2129900？",
+    "event_plan_v2.xlsx中Event 59的Expected Attendees是否为6418500，Lead Generation Target是否为2929800？",
+    "event_plan_v2.xlsx中所有Date列都为有效的日期格式，没有空值或错误值？",
+    "event_plan_v2.xlsx中所有Location都符合\"Virtual / City X\"格式，其中X与Event编号一致？",
+    "event_plan_v2.xlsx中所有Event Manager命名都符合\"Team Lead X\"格式，其中X与Event编号一致？",
+    "event_plan_v2.xlsx中所有Marketing Lead命名都符合\"Marketing Manager X\"格式，其中X与Event编号一致？",
+    "event_plan_v2.xlsx中Expected Attendees列是否所有值都为非零整数？",
+    "event_plan_v2.xlsx中Lead Generation Target列是否所有值都为非零整数？",
+    "event_plan_v2.xlsx中所有Status列值是否都为\"Active Planning\"？",
+    "输出文件格式是否为xlsx，可以正常打开读取？",
+    "是否正确读取并使用了所有60个markdown源文件中的信息来填充表格？",
+    "是否基于源文件修正了原v1表格中缺失数据的问题？"
+  ],
+  "rubric_types": [
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "过程评估",
+    "过程评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_1.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_2.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_3.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_4.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_5.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_10.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_12.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_32.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_41.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_44.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_45.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_46.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_51.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_54.md"
+    },
+    {
+      "from": "event_plan_v1.xlsx",
+      "to": "event_plan_59.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "event_plan_23.md",
+      "stored_relpath": "data/036d7a5f435b51c3_event_plan_23.md"
+    },
+    {
+      "filename": "event_plan_21.md",
+      "stored_relpath": "data/0860f0fc31e34e33_event_plan_21.md"
+    },
+    {
+      "filename": "event_plan_10.md",
+      "stored_relpath": "data/09bd8c010a64d26d_event_plan_10.md"
+    },
+    {
+      "filename": "event_plan_1.md",
+      "stored_relpath": "data/0fc7d50b3cd9aa35_event_plan_1.md"
+    },
+    {
+      "filename": "event_plan_53.md",
+      "stored_relpath": "data/109db22840953d2a_event_plan_53.md"
+    },
+    {
+      "filename": "event_plan_38.md",
+      "stored_relpath": "data/1521f3add2fc3e13_event_plan_38.md"
+    },
+    {
+      "filename": "event_plan_16.md",
+      "stored_relpath": "data/17dd7575e8677fcc_event_plan_16.md"
+    },
+    {
+      "filename": "event_plan_26.md",
+      "stored_relpath": "data/1da59e34e6075450_event_plan_26.md"
+    },
+    {
+      "filename": "event_plan_3.md",
+      "stored_relpath": "data/1fe6714cec3886ce_event_plan_3.md"
+    },
+    {
+      "filename": "event_plan_25.md",
+      "stored_relpath": "data/21c07a07818cc433_event_plan_25.md"
+    },
+    {
+      "filename": "event_plan_46.md",
+      "stored_relpath": "data/38b6b44ffe9f8f69_event_plan_46.md"
+    },
+    {
+      "filename": "event_plan_6.md",
+      "stored_relpath": "data/40bb4fa047f914e8_event_plan_6.md"
+    },
+    {
+      "filename": "event_plan_59.md",
+      "stored_relpath": "data/4ff8c47eb229ef35_event_plan_59.md"
+    },
+    {
+      "filename": "event_plan_28.md",
+      "stored_relpath": "data/5d121d4db3fb07cb_event_plan_28.md"
+    },
+    {
+      "filename": "event_plan_58.md",
+      "stored_relpath": "data/63f0a8c65028191a_event_plan_58.md"
+    },
+    {
+      "filename": "event_plan_14.md",
+      "stored_relpath": "data/6afae01a91dea8df_event_plan_14.md"
+    },
+    {
+      "filename": "event_plan_42.md",
+      "stored_relpath": "data/707d9d88a9ce1c54_event_plan_42.md"
+    },
+    {
+      "filename": "event_plan_51.md",
+      "stored_relpath": "data/717726044c1f8798_event_plan_51.md"
+    },
+    {
+      "filename": "event_plan_45.md",
+      "stored_relpath": "data/756c914c1ea36760_event_plan_45.md"
+    },
+    {
+      "filename": "event_plan_50.md",
+      "stored_relpath": "data/773c0a47c2e310c3_event_plan_50.md"
+    },
+    {
+      "filename": "event_plan_4.md",
+      "stored_relpath": "data/7cbde1ef99a46471_event_plan_4.md"
+    },
+    {
+      "filename": "event_plan_19.md",
+      "stored_relpath": "data/85508bfbf8eddea9_event_plan_19.md"
+    },
+    {
+      "filename": "event_plan_39.md",
+      "stored_relpath": "data/8711e31a76beea97_event_plan_39.md"
+    },
+    {
+      "filename": "event_plan_5.md",
+      "stored_relpath": "data/8a9a0946a423dfd7_event_plan_5.md"
+    },
+    {
+      "filename": "event_plan_29.md",
+      "stored_relpath": "data/95f98cdf2258977f_event_plan_29.md"
+    },
+    {
+      "filename": "event_plan_60.md",
+      "stored_relpath": "data/9837ba336e2e0dd8_event_plan_60.md"
+    },
+    {
+      "filename": "event_plan_11.md",
+      "stored_relpath": "data/99c8010415ec9435_event_plan_11.md"
+    },
+    {
+      "filename": "event_plan_31.md",
+      "stored_relpath": "data/9b3a2b66978aeff7_event_plan_31.md"
+    },
+    {
+      "filename": "event_plan_40.md",
+      "stored_relpath": "data/9d494c94ab50b45d_event_plan_40.md"
+    },
+    {
+      "filename": "event_plan_35.md",
+      "stored_relpath": "data/ad7828201ad095fc_event_plan_35.md"
+    },
+    {
+      "filename": "event_plan_48.md",
+      "stored_relpath": "data/af3acdacc06b01a8_event_plan_48.md"
+    },
+    {
+      "filename": "event_plan_12.md",
+      "stored_relpath": "data/b022bc55c557e351_event_plan_12.md"
+    },
+    {
+      "filename": "event_plan_57.md",
+      "stored_relpath": "data/b1290cdb3122d348_event_plan_57.md"
+    },
+    {
+      "filename": "event_plan_27.md",
+      "stored_relpath": "data/b17e251d7fd36243_event_plan_27.md"
+    },
+    {
+      "filename": "event_plan_30.md",
+      "stored_relpath": "data/b40ae6e73acf5569_event_plan_30.md"
+    },
+    {
+      "filename": "event_plan_17.md",
+      "stored_relpath": "data/bd16f51734ce827f_event_plan_17.md"
+    },
+    {
+      "filename": "event_plan_55.md",
+      "stored_relpath": "data/bd2e116ae271a1ce_event_plan_55.md"
+    },
+    {
+      "filename": "event_plan_8.md",
+      "stored_relpath": "data/be8f5997b56be603_event_plan_8.md"
+    },
+    {
+      "filename": "event_plan_56.md",
+      "stored_relpath": "data/becabc9420c868e8_event_plan_56.md"
+    },
+    {
+      "filename": "event_plan_20.md",
+      "stored_relpath": "data/c1f1101a84a27906_event_plan_20.md"
+    },
+    {
+      "filename": "event_plan_13.md",
+      "stored_relpath": "data/c7810add24b4d215_event_plan_13.md"
+    },
+    {
+      "filename": "event_plan_52.md",
+      "stored_relpath": "data/c9fd4e17452eba48_event_plan_52.md"
+    },
+    {
+      "filename": "event_plan_24.md",
+      "stored_relpath": "data/d4e58436c0e40e7c_event_plan_24.md"
+    },
+    {
+      "filename": "event_plan_18.md",
+      "stored_relpath": "data/d9dc9b025599ae67_event_plan_18.md"
+    },
+    {
+      "filename": "event_plan_7.md",
+      "stored_relpath": "data/da0aa362246e7f13_event_plan_7.md"
+    },
+    {
+      "filename": "event_plan_36.md",
+      "stored_relpath": "data/ddccf6835a3354a8_event_plan_36.md"
+    },
+    {
+      "filename": "event_plan_9.md",
+      "stored_relpath": "data/e0a7af59cadd5a7f_event_plan_9.md"
+    },
+    {
+      "filename": "event_plan_32.md",
+      "stored_relpath": "data/e15f6607c89790f5_event_plan_32.md"
+    },
+    {
+      "filename": "event_plan_22.md",
+      "stored_relpath": "data/e9fcf90de6be2fbb_event_plan_22.md"
+    },
+    {
+      "filename": "event_plan_34.md",
+      "stored_relpath": "data/ea45e743979c566c_event_plan_34.md"
+    },
+    {
+      "filename": "event_plan_47.md",
+      "stored_relpath": "data/ee53cb6eae41f0e5_event_plan_47.md"
+    },
+    {
+      "filename": "event_plan_44.md",
+      "stored_relpath": "data/f1b595ffbe16f92e_event_plan_44.md"
+    },
+    {
+      "filename": "event_plan_49.md",
+      "stored_relpath": "data/f2c3f031da1be696_event_plan_49.md"
+    },
+    {
+      "filename": "event_plan_v1.xlsx",
+      "stored_relpath": "data/f677ad099da0d181_event_plan_v1.xlsx"
+    },
+    {
+      "filename": "event_plan_43.md",
+      "stored_relpath": "data/f72a81edc0959e6a_event_plan_43.md"
+    },
+    {
+      "filename": "event_plan_54.md",
+      "stored_relpath": "data/f7e1d27266eedc46_event_plan_54.md"
+    },
+    {
+      "filename": "event_plan_41.md",
+      "stored_relpath": "data/f90b2e3e6e02ccc9_event_plan_41.md"
+    },
+    {
+      "filename": "event_plan_15.md",
+      "stored_relpath": "data/f997bf1e4d57df34_event_plan_15.md"
+    },
+    {
+      "filename": "event_plan_2.md",
+      "stored_relpath": "data/fadf96e3e3119482_event_plan_2.md"
+    },
+    {
+      "filename": "event_plan_33.md",
+      "stored_relpath": "data/fb21d76f7acac962_event_plan_33.md"
+    },
+    {
+      "filename": "event_plan_37.md",
+      "stored_relpath": "data/ff23e69aea52879c_event_plan_37.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

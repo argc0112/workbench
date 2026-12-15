@@ -1,0 +1,88 @@
+{
+  "absolute_id": 161,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "The activity folder contains team responsibility and activity plan files. Based on these two files, create a detailed implementation checklist for me that clearly assigns subtasks to each department, specifies the timing of each task, and includes the responsible person and contact information. Output it in the activity folder as `implementation_checklist.md`.",
+  "task_diff": "medium",
+  "output_files": [
+    "implementation_checklist.md"
+  ],
+  "rubrics": [
+    "Does the output file `implementation_checklist.md` include the event's basic information, correctly recording the theme as `TeamSync 618 Mid-Year Carnival, Grateful Giveback`, and the event period as June 1, 2025 to June 18, 2025?",
+    "Does the implementation checklist divide the entire event into the three phases of preparation, execution, and review plus summary?",
+    "Does the preparation phase include 8 specific subtasks, with a completion time range of May 15 to May 31?",
+    "Does the execution phase include 8 specific subtasks covering the full daily operations work throughout the event?",
+    "Does the review phase include 5 specific subtasks, with a completion time range of June 19 to June 25?",
+    "Does every subtask clearly state the responsible person's name?",
+    "Does every subtask include the responsible person's complete contact information, including phone number and email?",
+    "Does every subtask clearly specify a concrete completion deadline?",
+    "Is the contact information for Operations Director Chen Siyuan correctly recorded as phone `13900001111` and email `siyuan.chen@teamsync.com`?",
+    "Is event operator Zhao Lei assigned a total of 7 tasks including event planning and execution, prize distribution, and cross-department coordination?",
+    "Is technical liaison Zhang Fan responsible for the two core tasks of event feature development and testing, and technical on-duty support throughout the event?",
+    "Does the file include a key-risk response table clearly identifying the responsible person for the three risks of technical failures, higher-than-expected prize demand, and surging customer-service volume?",
+    "Does the file include an overall progress-tracking table clearly showing the start and end times and milestones of the three phases?",
+    "Is Customer Service Supervisor Liu Ting assigned the two tasks of pre-event script training and handling user inquiries during the event?",
+    "Is Data Operations staff member Zhou Ming responsible for both daily event data monitoring and the final complete event data analysis report?",
+    "Is Design Support staff member Xu Wen assigned to complete all event visual-material design before May 25?",
+    "Is Content Operations staff member Wang Jia assigned to complete all event promotional copywriting before May 20?",
+    "Is User Operations Manager Li Min assigned the three tasks of community warm-up, routine maintenance, and user-feedback summary?",
+    "Are all subtask owners among the 8 members listed in the team-responsibility file, with no extra owners added?",
+    "Is the output file in Markdown format, with a clear and readable table structure?",
+    "Does the task allocation correctly incorporate the four core mechanics of the event plan: daily sign-in, limited-time discounts, invite-a-friend, and community benefits?",
+    "Were risk-response measures considered, with the responsible person and contact details for each risk clearly specified?",
+    "Is budget verification and settlement assigned to Operations Director Chen Siyuan with completion required before June 23?",
+    "Is organization of the final review meeting assigned to event operator Zhao Lei with completion required before June 25?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "team_responsibilities.md",
+      "to": "event_plan.md"
+    },
+    {
+      "from": "event_plan.md",
+      "to": "team_responsibilities.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "event_plan.md",
+      "stored_relpath": "data/676daba52d45345e_event_plan.md"
+    },
+    {
+      "filename": "team_responsibilities.md",
+      "stored_relpath": "data/d733ccc644d4873d_team_responsibilities.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding"
+  ]
+}

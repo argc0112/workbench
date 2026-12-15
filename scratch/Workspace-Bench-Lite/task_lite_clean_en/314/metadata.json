@@ -1,0 +1,140 @@
+{
+  "absolute_id": 314,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Based on the 5 meeting minutes under the /logistics_meeting_records/january_2024/ directory, the core indicators are extracted in chronological order and the trends are sorted out to track the closed loop of problem rectification and verify the execution track of meeting resolutions. 2024_year_1_5_monthlogistics_work_review_report.pdf is generated which contains the indicator trend table, rectification ledger, task implementation status and 3 optimization suggestions, and logistics_core_data_statistics.pdf which contains 3 sheet pages of monthly indicators, problem rectification and task implementation and marks the data source to ensure data traceability.",
+  "task_diff": "medium",
+  "output_files": [
+    "logistics_core_data_statistics.pdf",
+    "2024_year_1_5_monthlogistics_work_review_report.pdf"
+  ],
+  "rubrics": [
+    "Whether the monthly core indicator table in the logistics work review report from January to May 2024 contains complete 5 rows of data from January to May, and the procurement execution rate is 98%, 99%, 99.5%, 100%, 100%",
+    "Is the inventory turnover rate data in the logistics work review report from January to May 2024 sequentially 4.2 times, 4.5 times, 4.8 times, 5.0 times, and 5.2 times?",
+    "Are the equipment failure rate data in the logistics work review report from January to May 2024 sequentially 0.30%, 0.20%, 0.15%, 0.10%, and 0.08%?",
+    "Does the closed-loop tracking ledger for problem rectification of the logistics work review report from January to May 2024 contain 4 problems, and the rectification completion rate is marked as 100%?",
+    "Does the problem rectification ledger include the problems of \"insufficient inventory of some materials\", \"high fleet fuel consumption\" and \"warehouse temperature fluctuation\"? The discovery time was 2024-01 and the rectification status is closed loop?",
+    "Does the problem rectification ledger include the problem of \"high water and electricity consumption in the dormitory\", which was discovered in 2024-02 and the rectification status is closed?",
+    "Does the statistical table on the implementation of resolutions at previous meetings in the logistics work review report from January to May 2024 include 6 resolutions, and are all marked as implemented, with the resolution implementation rate being 100%?",
+    "Does the logistics work review report from January to May 2024 clearly give 3 optimization suggestions, and each suggestion proposes specific improvement directions for the current management status?",
+    "Is the first optimization suggestion a refined inventory management (ABC classification differentiated replenishment) suggestion for improving inventory turnover rate?",
+    "Is the second optimization suggestion a digital energy management suggestion for dormitory water and electricity management?",
+    "Do the core data statistics of logistics work include three sections (sheets): monthly indicators, problem rectification, and task implementation?",
+    "Is each row of data in the monthly indicator table of the core data statistics of logistics work marked with the data source meeting information?",
+    "Is the change range of the procurement execution rate in the indicator trend change table in the core data statistics of logistics work + 2 percentage points, and the change trend is continuing to rise?",
+    "Is the inventory turnover rate change range in the indicator trend change table in the core data statistics of logistics work + 1.0 times, and is the change trend a steady increase?",
+    "Is the change range of the equipment failure rate in the indicator trend change table in the core data statistics of logistics work - 0.22 percentage points, and the change trend is a continuous decline?",
+    "Does the rectification ledger of core data statistics of logistics work include 4 problems, the cumulative rectification completion rate is 100%, and the average rectification cycle is marked as 2 months?",
+    "Is the actual completion time of \"insufficient inventory of some materials\" in the rectification account of the core data statistics problem of logistics work at the end of February, and the result of the rectification is that the closed loop has been alleviated?",
+    "Does the summary section of the logistics work review report from January to May 2024 clearly state that the three core indicators are continuously optimized, and the completion rate of all issues and resolutions is 100%?"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "meeting_minutes_01.txt",
+      "to": "meeting_minutes_02.txt"
+    },
+    {
+      "from": "meeting_minutes_02.txt",
+      "to": "meeting_minutes_03.txt"
+    },
+    {
+      "from": "meeting_minutes_03.txt",
+      "to": "meeting_minutes_04.txt"
+    },
+    {
+      "from": "meeting_minutes_04.txt",
+      "to": "meeting_minutes_05.txt"
+    },
+    {
+      "from": "meeting_minutes_01.txt",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    },
+    {
+      "from": "meeting_minutes_02.txt",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    },
+    {
+      "from": "meeting_minutes_03.txt",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    },
+    {
+      "from": "meeting_minutes_04.txt",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    },
+    {
+      "from": "meeting_minutes_05.txt",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    },
+    {
+      "from": "meeting_minutes_01.txt",
+      "to": "logistics_core_data_statistics.pdf"
+    },
+    {
+      "from": "meeting_minutes_02.txt",
+      "to": "logistics_core_data_statistics.pdf"
+    },
+    {
+      "from": "meeting_minutes_03.txt",
+      "to": "logistics_core_data_statistics.pdf"
+    },
+    {
+      "from": "meeting_minutes_04.txt",
+      "to": "logistics_core_data_statistics.pdf"
+    },
+    {
+      "from": "meeting_minutes_05.txt",
+      "to": "logistics_core_data_statistics.pdf"
+    },
+    {
+      "from": "logistics_core_data_statistics.pdf",
+      "to": "2024_year_1_5_monthlogistics_work_review_report.pdf"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "meeting_minutes_01.txt",
+      "stored_relpath": "data/1979bffb418b1fd6_meeting_minutes_01.txt"
+    },
+    {
+      "filename": "meeting_minutes_02.txt",
+      "stored_relpath": "data/6fb04b00cd04fba1_meeting_minutes_02.txt"
+    },
+    {
+      "filename": "meeting_minutes_03.txt",
+      "stored_relpath": "data/09313a6e4610720a_meeting_minutes_03.txt"
+    },
+    {
+      "filename": "meeting_minutes_04.txt",
+      "stored_relpath": "data/4b860019753973fc_meeting_minutes_04.txt"
+    },
+    {
+      "filename": "meeting_minutes_05.txt",
+      "stored_relpath": "data/ef0dbb2177296d2f_meeting_minutes_05.txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Lineage Tracing"
+  ]
+}

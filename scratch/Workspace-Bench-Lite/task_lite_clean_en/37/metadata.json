@@ -1,0 +1,92 @@
+{
+  "absolute_id": 37,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Combine the department KPI and performance evaluation tables under human resources management to analyze performance completion rates, grade distributions, and employee differences; identify strong and weak departments and uncover the core reasons for performance gaps. Using the workforce structure dashboard, analyze role fit, structural balance, and the reserve of key positions, and identify redundancy, staffing gaps, and structural imbalances. Through personnel mobility charts, analyze turnover rates and turnover in key positions, distinguish turnover types, uncover driving factors, and predict trends. Link these findings with the human resources decision-making table to evaluate decision alignment and implementation effectiveness. Finally, summarize all of this in a formal analysis report.",
+  "task_diff": "hard",
+  "output_files": [
+    "comprehensive-company-human-resources-analysis-report.docx",
+    "comprehensive-company-human-resources-analysis-report.md",
+    "comprehensive-company-human-resources-analysis-report.report.pdf"
+  ],
+  "rubrics": [
+    "Does the analysis fully cover 40 valid performance records, representing 8 employees in each of 5 departments?",
+    "Are the average scores for each department accurate: HR 98.93, Finance 98.43, Sales 96.51, Production 93.56, and Procurement 79.72?",
+    "Are the HR and Finance departments correctly identified as strong departments, and the Procurement department as the weak department?",
+    "Does the analysis of Procurement's underperformance identify the three main causes of overly ambitious targets, external uncertainty, and insufficient capability among new employees?",
+    "Does the educational structure analysis accurately show 50 employees with secondary technical school education, 50 with high school education, 45 with junior college education, 36 with junior high school education, and 25 with bachelor's degrees?",
+    "Does the gender structure analysis correctly show 140 male employees, accounting for 55.9%, and 110 female employees, accounting for 44.1%, indicating an overall balanced ratio?",
+    "Does the analysis correctly identify that the reserve strength of key positions lies in the fact that employees with 5-10 years of tenure account for as much as 40%, indicating good stability?",
+    "Does the analysis identify overlapping functions and redundancy in the General Affairs Department, along with a shortage of highly educated talent in core technical positions?",
+    "Are the departmental turnover rates accurate: Sales 50.0%, Information 50.0%, HR 40.0%, and Product 20.0%?",
+    "Are turnover levels correctly classified, with 50% and above as high turnover, 40% as elevated turnover, and 20% as normal turnover?",
+    "Does the analysis accurately conclude that the main drivers of high turnover in the Sales and Information departments are performance pressure and competition for industry talent?",
+    "Does the forecast of future mobility trends indicate continued high short-term turnover and rising mid-level management turnover in the medium term?",
+    "Is today's attendance data presented accurately, with 600 attendees out of 800 expected and an attendance rate of 75%?",
+    "Does the monthly personnel update accurately show 200 hires and 180 departures, for a net increase of 20?",
+    "Does the recruitment decision matching evaluation indicate insufficient hiring of highly qualified staff, with a matching score of 6/10?",
+    "Is the implementation of the age-structure adjustment decision assessed as slow, with a matching score of 4/10?",
+    "Does the comprehensive HR analysis report fully include the four core modules of performance analysis, personnel structure analysis, personnel mobility analysis, and decision linkage evaluation?",
+    "Does the report conclude with four strengths and five key issues?",
+    "Does the report provide actionable optimization suggestions across the four areas of performance management, personnel structure, mobility management, and decision optimization?",
+    "Is all data in the report consistent with the source Excel files?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "2-KPIkpi-analysis-performance-evaluation-visual-dashboard.xlsx",
+      "to": "1-human-resources-decision-analysis-dashboard-1.xlsx"
+    },
+    {
+      "from": "5-company-personnel-structure-visual-dashboard-1.xlsx",
+      "to": "1-human-resources-decision-analysis-dashboard-1.xlsx"
+    },
+    {
+      "from": "6-personnel-mobility-analysis-chart-visual-charts.xlsx",
+      "to": "1-human-resources-decision-analysis-dashboard-1.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "5-company-personnel-structure-visual-dashboard-1.xlsx",
+      "stored_relpath": "data/6f2c471bae73a618_5-company-personnel-structure-visual-dashboard-1.xlsx"
+    },
+    {
+      "filename": "6-personnel-mobility-analysis-chart-visual-charts.xlsx",
+      "stored_relpath": "data/385845679ec6cb82_6-personnel-mobility-analysis-chart-visual-charts.xlsx"
+    },
+    {
+      "filename": "1-human-resources-decision-analysis-dashboard-1.xlsx",
+      "stored_relpath": "data/a87078bf4abd3d11_1-human-resources-decision-analysis-dashboard-1.xlsx"
+    },
+    {
+      "filename": "2-KPIkpi-analysis-performance-evaluation-visual-dashboard.xlsx",
+      "stored_relpath": "data/5a57be43834f9207_2-KPIkpi-analysis-performance-evaluation-visual-dashboard.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Lineage Tracing"
+  ]
+}

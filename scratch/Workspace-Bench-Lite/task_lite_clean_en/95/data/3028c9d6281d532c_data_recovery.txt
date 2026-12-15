@@ -1,0 +1,45 @@
+### Recovery Log
+Record detailed logs for data recovery scenarios, including operation duration, user identifiers, and identifiers of recovered chunk files.
+
+## Acceptance Method
+
+### Functional Verification (to be supplemented after the technical solution is finalized)
+Verify the effectiveness and timeliness of Drive data backup, the timeliness of emergency failover, and the accuracy and timeliness of recovery.
+
+### Data Verification
+
+#### Monitoring Dashboard
+Provide a write-failure monitoring dashboard to ensure that the number of write-failure records during backup is 0. Metrics include: total existing backups / success / failure, incremental backup success rate / failure rate / successful QPS / failed QPS.
+
+#### Sampling Inspection
+Randomly select several Drive chunk file identifiers from the SaaS environment and query for matches in the third-party cloud. A complete match is considered a pass.
+
+# CCM Requirements
+
+## Data Types and Scope
+Refer to the relevant technical documents for the list of lossy fields.
+
+## Backup Requirements
+
+### Backup Timeliness
+
+| Type | Subtype | Timeliness | Notes |
+| --- | --- | --- | --- |
+| Backup timeliness | Incremental backup | Day-level delay (T+1 strategy; in extreme cases, one day of incremental data may be lost) |  |
+
+### Incremental Backup
+After backup is enabled, documents with content changes (aligned with the change definition within the hybrid deployment scope) are scanned on a schedule for same-day changes and exported through the migration interface as intermediate JSON data. When a document is deleted, the corresponding third-party backup is deleted synchronously; after the document is restored, backup continues according to the incremental logic. The specified hybrid deployment SDK is used to upload to the third-party cloud.
+
+### Full Backup
+Reuse the existing migration export solution, scan the Party A SaaS user's document list, package and generate intermediate artifacts through the import/export platform, and store them in the third-party cloud. The artifacts must be encrypted with Party A's own key.
+
+### Backup Stability
+When the third-party cloud or network is abnormal, CCM enters a backup circuit-breaker state and pauses backup, then restarts after the fault is recovered.
+
+### Storage Method
+Reuse the import/export platform to store the JSON intermediate data exported by CCM in the third-party cloud. Only one backup is retained for each document, where the key is the document identifier and the value is the exported JSON.
+
+## Recovery Requirements
+
+### Failure Scope
+Documents cannot be opened normally because data in Collaboration Platform S SaaS is lost.

@@ -1,0 +1,14 @@
+{
+  "id": 60845,
+  "type": "Maintenance Plan",
+  "title": "Maintenance Plan_8511",
+  "creator": "Li Si",
+  "department": "Human Resources Department",
+  "create_date": "2026-02-10T05:30:31.531852",
+  "status": "Completed",
+  "priority": "High",
+  "tags": [
+    "Important"
+  ],
+  "remarks": "This is a mock data record"
+}

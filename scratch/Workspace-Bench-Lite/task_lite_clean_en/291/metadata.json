@@ -1,0 +1,101 @@
+{
+  "absolute_id": 291,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Based on the store's annual budget framework, combined with historical sales cost data, personnel salary standards and advertising placement planning, the category operation analysis dimension is integrated to generate a complete flagship_store_annual_operations_execution_plan.xls, which clearly presents the target decomposition, advertising budget, personnel cost, category strategy and profit forecast, and finally saves it to the/flagship store operation/annual planning directory.",
+  "task_diff": "medium",
+  "output_files": [
+    "flagship_store_annual_operations_execution_plan.xlsx"
+  ],
+  "rubrics": [
+    "Is the output file flagship_store_annual_operations_execution_plan.xls, and the file can be opened normally without corruption?",
+    "Does the output file contain a total of 5 worksheets for \"annual target breakdown\", \"ad placement execution table\" \"staffing and cost\" \"category operation strategy\" \"profit forecast model\"?",
+    "In the annual goal breakdown worksheet, is the annual total sales target 145000 yuan (145,000 yuan)?",
+    "In the annual goal decomposition worksheet, whether the target in Q1 is 35,000 yuan, whether it is 40,000 yuan in Q2, whether it is 35,000 yuan in Q3, whether it is 35,000 yuan in Q4, and whether the sum of the four quarters is 145,000 yuan?",
+    "In the ad placement execution table, is the total annual advertising budget of 43,500 yuan, which is exactly 30% of the annual sales target of 145,000 yuan?",
+    "In the staffing and cost worksheet, is the base salary of the operations supervisor consistent with the standard in the salary system table of the flagship store personnel?",
+    "In the staffing and cost worksheet, is the basic salary of the operation specialist at all levels consistent with the salary standard in the salary system of the flagship store operation specialist?",
+    "In the staffing and cost worksheet, is the total annual staffing cost within the annual budget framework and not exceeding 25% of the annual target gross profit?",
+    "Does the category operation strategy worksheet contain at least 3 core categories of operational data analysis?",
+    "In the category operation strategy worksheet, does each category contain three key data fields: category rank, customer unit price, and transaction index?",
+    "In the category operation strategy worksheet, is the customer unit price of the core category in the range of 89-199 yuan, in line with the normal range of the industry?",
+    "In the profit forecasting model worksheet, do you include the six core calculation dimensions of sales revenue, advertising cost, personnel cost, cost of goods, fixed expenses, and profit before tax?",
+    "In the profit forecast model worksheet, is the annual total sales revenue equal to the 145,000 yuan in the annual target decomposition, and is the data consistent?",
+    "In the profit forecast model worksheet, is the total advertising cost equal to the total annual budget of 43,500 yuan in the advertising execution table? Is the data consistent?",
+    "In the Earnings Forecasting Model worksheet, is the total staffing cost equal to the annual total cost in the staffing table and is the data consistent?",
+    "Is the annual gross profit margin and net profit margin correctly calculated in the profit forecasting model worksheet, and the formula logic is correct?",
+    "In the profit forecast model worksheet, if the cost of goods is calculated as 45% of sales, is the annual cost of goods 65,250 yuan?",
+    "Are the data sources clearly labeled in all worksheets, pointing to the corresponding raw input file?",
+    "Has the entire program fully integrated the five modules of target decomposition, advertising budget, personnel cost, category strategy, and profit forecast, with a complete structure?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "flagship_store_annual_budget_master_sheet.xls",
+      "to": "flagship_store_annual_operations_execution_plan.xlsx"
+    },
+    {
+      "from": "flagship_store_staff_salary_structure.xlsx",
+      "to": "flagship_store_annual_operations_execution_plan.xlsx"
+    },
+    {
+      "from": "flagship_store_operations_specialist_compensation_structure.xlsx",
+      "to": "flagship_store_annual_operations_execution_plan.xlsx"
+    },
+    {
+      "from": "flagship_store_annual_ad_investment_plan_table.xlsx",
+      "to": "flagship_store_annual_operations_execution_plan.xlsx"
+    },
+    {
+      "from": "flagship_store_category_analysis_table.xlsx",
+      "to": "flagship_store_annual_operations_execution_plan.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "flagship_store_annual_ad_investment_plan_table.xlsx",
+      "stored_relpath": "data/4aa28061c7d8f486_flagship_store_annual_ad_investment_plan_table.xlsx"
+    },
+    {
+      "filename": "flagship_store_staff_salary_structure.xlsx",
+      "stored_relpath": "data/8e8d262143bb6e7b_flagship_store_staff_salary_structure.xlsx"
+    },
+    {
+      "filename": "flagship_store_operations_specialist_compensation_structure.xlsx",
+      "stored_relpath": "data/2b4c5f5efa7935b9_flagship_store_operations_specialist_compensation_structure.xlsx"
+    },
+    {
+      "filename": "flagship_store_category_analysis_table.xlsx",
+      "stored_relpath": "data/5e18c8cff0904ca9_flagship_store_category_analysis_table.xlsx"
+    },
+    {
+      "filename": "flagship_store_annual_budget_master_sheet.xls",
+      "stored_relpath": "data/f5918e1a49c00556_flagship_store_annual_budget_master_sheet.xls"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Heterogeneous File Understanding"
+  ]
+}

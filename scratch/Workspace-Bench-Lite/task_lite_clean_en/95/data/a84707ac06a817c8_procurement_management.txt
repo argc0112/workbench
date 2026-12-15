@@ -1,0 +1,37 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+1. Procurement Management (56 files)
+   - Procurement Documents: 15 procurement document files
+   - Annual Procurement Details: Procurement data categorized by year
+   - Procurement Process: Different stages such as pending approval, in progress, and completed
+   - Quality Inspection Reports: Quality inspection records for purchased items
+   Objective: Record all company procurement activities and track the procurement process
+
+2. Inventory Management (17 files)
+   - Current Inventory List: All inventory items and storage location information
+   - Inbound and Outbound Logs: Daily inventory movement records
+   - Stocktaking Reports: Regular stocktaking statistical reports
+   - Low Inventory Alerts: Warnings for insufficient inventory
+   Objective: Keep track of inventory status in real time and ensure material supply
+
+3. Fixed Assets (21 files)
+   - Asset Ledger: Detailed records of all company assets
+   - Depreciation Calculation: Monthly asset depreciation details
+   - Asset Disposal: Disposal records for scrapped assets
+   - Stocktaking Records: Annual asset stocktaking
+   Objective: Standardize the management of corporate fixed assets and ensure account-asset consistency
+
+4. Equipment Maintenance (21 files)
+   - Maintenance Logs: Equipment faults and repair records
+   - Maintenance Plans: Preventive maintenance schedules for equipment
+   - Parts Inventory: Spare parts lists for maintenance
+   - Maintenance Work Orders: Maintenance task documents
+   Objective: Ensure normal equipment operation and reduce failure rates

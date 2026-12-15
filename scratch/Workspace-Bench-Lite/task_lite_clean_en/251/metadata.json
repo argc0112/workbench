@@ -1,0 +1,74 @@
+{
+  "absolute_id": 251,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Based on 2019yearannual salary management system information_including cover page_basic information table_one-month to twelve-monthmonth salary table_annual salary summary_query_16_worktable_first check the annual salary summary_table for each employee_12_months total wages andmonth salary table for the consistency of the sum of the actual after-tax wages of the corresponding employees_re-statistics Technical Department_Finance Department_Sales Department_Personnel Department_Administration Department_5_departments Total annual salary_per capita annual salary_month Average remuneration and median remuneration_analysis Differences in departmental remuneration levels and employee individual remuneration fluctuations_Finally, a_2019_annual remuneration 2019_Annual_Salary_Analysis_Report.doc containing the check results_departmental remuneration statisticsdata and the difference analysis is generated and saved under/compensation_management/fy2019/analysis report/directory.",
+  "task_diff": "medium",
+  "output_files": [
+    "2019_Annual_Salary_Analysis_Report.docx"
+  ],
+  "rubrics": [
+    "was the report file 2019_Annual_Salary_Analysis_Report.doc generated successfully and opened normally?",
+    "Does full_year_salary_management_system_2019.xls contain a total of 16 worksheets, such as the cover page and basic information sheet?",
+    "Does the report contain annual payroll data validation results for 8 employees?",
+    "Is the data verification result marked as \"consistent\" for all 8 employees and the deviation value is 0?",
+    "Does the report contain salary statistics tables for 5 designated departments: Technical Department, Finance Department, Sales Department, Personnel Department, and Administration Department?",
+    "Is the total annual remuneration of the Ministry of Technology 332,734.00 yuan, and is the per capita annual remuneration 166,367.00 yuan?",
+    "Is the total annual remuneration of the Finance Department 282452.00 yuan, and is the per capita annual remuneration 141226.00 yuan?",
+    "Is the total annual remuneration of the Sales Department 357647.00 yuan and the per capita annual remuneration 178823.50 yuan?",
+    "Is the total annual remuneration of the Personnel Department 140,519.00 yuan, and is the per capita annual remuneration 140,519.00 yuan?",
+    "Is the total annual remuneration of the Administrative Department 117875.00 yuan, and is the per capita annual remuneration 117875.00 yuan?",
+    "Is the average monthly remuneration of the Ministry of Technology 13863.92 yuan and the median remuneration 166367.00 yuan?",
+    "Is the average monthly remuneration of the Sales Department 14901.96 yuan and the median remuneration 178823.50 yuan?",
+    "Is the average monthly remuneration of the Administrative Department 9822.92 yuan and the median remuneration 117875.00 yuan?",
+    "Does the report indicate that the department with the highest annual salary per capita is the Sales Department and the department with the lowest is the Administration Department?",
+    "Is the maximum interdepartmental per capita remuneration margin reported at $60,948.50, with a difference of 51.71%?",
+    "Does the annual salary fluctuate by 25,422.00 yuan for employees of the Technology Department?",
+    "Does the annual salary fluctuation range of the staff in the Finance Department is 19958.00 yuan?",
+    "Is the annual salary fluctuation of the sales department employee 23937.00 yuan?",
+    "Is the salary fluctuation range of both the Personnel Department and the Administration Department 0 because there is only one employee?",
+    "Does the report count a 100% data consistency ratio for all employees?",
+    "Is the table formatted correctly and includes all required statistical fields (number of employees, annual total, per capita, monthly average, median, maximum, etc.)?",
+    "Are there three core parts: data consistency check, departmental compensation statistics, and variance analysis?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "full_year_salary_management_system_2019.xlsx",
+      "to": "2019_Annual_Salary_Analysis_Report.docx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "full_year_salary_management_system_2019.xlsx",
+      "stored_relpath": "data/3f39f76b9d803b5c_full_year_salary_management_system_2019.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization"
+  ]
+}

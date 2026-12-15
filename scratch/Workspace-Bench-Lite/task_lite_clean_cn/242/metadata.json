@@ -1,0 +1,90 @@
+{
+  "absolute_id": 242,
+  "language": "cn",
+  "persona": "Backend Developer",
+  "task": "基于桌面上的流量数据文件，按上传人不同把涉及流量的指标用柱状图列出来，放在“流量指标对比.xlsx”里，输出到/桌面/指标目录下",
+  "task_diff": "中等（步骤不超过10步且包含协同类型2）",
+  "output_files": [
+    "流量指标对比.xlsx"
+  ],
+  "rubrics": [
+    "输出文件流量指标对比.xlsx中是否包含5行帖子数据，分别对应POST_1、POST_2、POST_3、POST_4、POST_5五个post_id？",
+    "流量指标对比.xlsx中POST_5的reach是否等于164790000，impressions是否等于299200000，saves是否等于3000600？",
+    "流量指标对比.xlsx的数据表中是否包含7个流量指标列：reach、impressions、likes、comments、shares、saves、followers_gained？",
+    "POST_4的saves数值是否等于1418600，followers_gained数值是否等于345200？",
+    "POST_2的likes数值是否等于2135200，是所有帖子中最高的？",
+    "流量指标对比.xlsx中是否为每个流量指标都创建了一个柱状图？",
+    "所有柱状图的X轴是否都显示了post_id分类？",
+    "每个柱状图的标题是否都包含对应的指标名称？",
+    "流量指标对比.xlsx中总共包含7个柱状图吗？",
+    "输出文件流量指标对比.xlsx是否可以正常打开并读取数据？",
+    "数据表格中的列顺序是否为post_id、reach、impressions、likes、comments、shares、saves、followers_gained？",
+    "POST_1的shares是否等于450440，POST_5的shares是否等于449660？",
+    "POST_3的comments是否等于820850，POST_5的comments是否等于220150？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "过程评估",
+    "过程评估",
+    "过程评估",
+    "过程评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "结果评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "post_1.json",
+      "to": "流量指标对比.xlsx"
+    },
+    {
+      "from": "post_2.json",
+      "to": "流量指标对比.xlsx"
+    },
+    {
+      "from": "post_3.json",
+      "to": "流量指标对比.xlsx"
+    },
+    {
+      "from": "post_4.json",
+      "to": "流量指标对比.xlsx"
+    },
+    {
+      "from": "post_5.json",
+      "to": "流量指标对比.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "post_1.json",
+      "stored_relpath": "data/3825dafd3a9bc749_post_1.json"
+    },
+    {
+      "filename": "post_2.json",
+      "stored_relpath": "data/985fc3aff156f333_post_2.json"
+    },
+    {
+      "filename": "post_3.json",
+      "stored_relpath": "data/c89a22f515fac84a_post_3.json"
+    },
+    {
+      "filename": "post_4.json",
+      "stored_relpath": "data/d185c2595b30590b_post_4.json"
+    },
+    {
+      "filename": "post_5.json",
+      "stored_relpath": "data/ec5401fc796822dd_post_5.json"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding"
+  ]
+}

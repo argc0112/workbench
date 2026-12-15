@@ -1,0 +1,91 @@
+{
+  "absolute_id": 284,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Please extract the_8_items of work_that have been completed this week from the work_plan and organize them into a plain text list_output as weekly_completed_work_checklist.txt.",
+  "task_diff": "medium",
+  "output_files": [
+    "weekly_completed_work_checklist.txt"
+  ],
+  "rubrics": [
+    "Generate weekly_completed_work_checklist.txt successfully?",
+    "Does the output file contain exactly 8 pieces of work that have been completed this week?",
+    "Article 1 Is the work content accurately \"website homepage content update and maintenance\"?",
+    "Article 2 Is the work content accurate for \"Completing and publishing 3 industry soft articles\"?",
+    "Article 3 Is the content of the work accurately \"forum promotion post publishing and interactive maintenance (5 forums)\"?",
+    "Article 4 Is the work content accurately \"QQ group user operation and demand collection\"?",
+    "Article 5 Is the content of the work accurately \"friendly link exchange (3 new ones)\"?",
+    "Article 6 Is the work content accurate as \"website data statistics and analysis this week\"?",
+    "Article 7 Is the content of the work accurately \"planning the first draft of the promotion next week\"?",
+    "Article 8 Is the work content accurate for \"Taobao U station activity platform free registration\"?",
+    "Is the output file in plain text format, with each piece of work on a separate line?",
+    "Whether the output file uses the format of digits plus English dots (1.2....) for each job number?",
+    "Does the output list not contain any work from next week's work plan?",
+    "Are all work contents exactly the same as the description in the \"This Week's Work Content\" area in general_weekly_work_plan.xls?",
+    "Does each piece of work retain all of the information (including brackets) in the original description in its entirety?",
+    "Is there an extra blank line or irrelevant caption in the document?",
+    "Are all 8 jobs extracted from this week's work content area and not mixed into next week's work plan?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "work_plan_taobao_quarterly_operations_plan_template.xlsx",
+      "to": "general_weekly_work_plan.xlsx"
+    },
+    {
+      "from": "monthly_mandatory_metrics.xlsx",
+      "to": "general_weekly_work_plan.xlsx"
+    },
+    {
+      "from": "general_weekly_work_plan.xlsx",
+      "to": "detailed_weekly_report.xlsx"
+    },
+    {
+      "from": "general_weekly_work_plan.xlsx",
+      "to": "weekly_promotion_collaboration_plan_name.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "_work_plan_taobao_quarterly_operations_plan_template.xlsx",
+      "stored_relpath": "data/e72c938c76a6a63a__work_plan_taobao_quarterly_operations_plan_template.xlsx"
+    },
+    {
+      "filename": "general_weekly_work_plan.xlsx",
+      "stored_relpath": "data/c082e63cc314a7bc_general_weekly_work_plan.xlsx"
+    },
+    {
+      "filename": "detailed_weekly_report.xlsx",
+      "stored_relpath": "data/8c12ec042709334a_detailed_weekly_report.xlsx"
+    },
+    {
+      "filename": "monthly_mandatory_metrics.xlsx",
+      "stored_relpath": "data/7bb4b62f79e736a5_monthly_mandatory_metrics.xlsx"
+    },
+    {
+      "filename": "weekly_promotion_collaboration_plan_name.xlsx",
+      "stored_relpath": "data/a8d2d60cd580d363_weekly_promotion_collaboration_plan_name.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration"
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "absolute_id": 334,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "For investor operations content related to the company's B-share sector, summarize the core 2021 operating information of four B-share listed companies into a comparative analysis briefing, highlighting differences in profit distribution and key operating takeaways for investor outreach and sector promotion. Output it as a Markdown briefing centered on tables.",
+  "task_diff": "medium",
+  "output_files": [
+    "B-company-2021-annual-comparisonanalysisbriefing.md"
+  ],
+  "rubrics": [
+    "Is the top-level Markdown heading `Comparison of Core Operating Information of Four B-share Listed Companies in 2021`?",
+    "Does the output file contain a core financial indicators and profit distribution comparison table with at least 8 columns such as stock code, company name, and 2021 net profit?",
+    "Does the core comparison table include data rows for the four companies Huili B (900939), Yitai B Share (900948), Kaima B (900953), and Lingyun B Share (900957)?",
+    "Does the comparison table include a dedicated `Profit Distribution Plan` column clearly showing whether each company paid dividends?",
+    "Does it contain a profit distribution difference analysis section distinguishing between companies that paid cash dividends and those that did not?",
+    "Does it include a summary section of reasons for non-distribution, listing the specific reasons for the three companies that did not distribute profits?",
+    "Does it include a major risk warning table extracting each company's risk content from `Important Notes - Section 10`?",
+    "Does the risk warning table contain the two columns of company name and core content of major risk warnings?",
+    "Does the output file contain a summary section on common risks and individual differences?",
+    "Does it separately summarize the common risks of the B-share sector in 2021 and the individual differences of each company?",
+    "Does the analytical briefing contain the three core parts of overall core indicator comparison, profit distribution difference analysis, and risk warning summary?",
+    "In the comparison table, are financial indicator columns of the same dimension aligned horizontally, with all company data arranged neatly without misalignment?",
+    "Does the Huili B row include the two financial data fields of 2021 net profit and accumulated undistributed profit?",
+    "Does the Yitai B Share row include the four data fields of net profit attributable to parent company owners, total share capital, cash per 10 shares, and total dividend distribution amount?",
+    "For Yitai B Share, are both the cash amount per 10 shares and the total dividend distribution amount explicitly recorded?",
+    "Is the briefing mainly presented in table form, meeting investors' need for quick review?",
+    "Does it conduct a comparative analysis of the four companies' profit distribution policy differences rather than merely listing the data?",
+    "Is the output file in Markdown format, with clear hierarchy and correct heading levels?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "900939_2021_huili-b_-company-2021-annual-report_2022-04-28.pdf",
+      "to": "900948_2021_yitai-b-share_inner-mongolia-yitai-coal-co-ltd-2021-annual-report_2022-03-30.pdf"
+    },
+    {
+      "from": "900939_2021_huili-b_-company-2021-annual-report_2022-04-28.pdf",
+      "to": "900953_2021_kaima-b_2021-annualannual-report-full-text_2022-04-27.pdf"
+    },
+    {
+      "from": "900939_2021_huili-b_-company-2021-annual-report_2022-04-28.pdf",
+      "to": "900957_2021_lingyun-b-share_lingyun-b-share-2021-annual-report_2022-04-20.pdf"
+    },
+    {
+      "from": "900948_2021_yitai-b-share_inner-mongolia-yitai-coal-co-ltd-2021-annual-report_2022-03-30.pdf",
+      "to": "900953_2021_kaima-b_2021-annualannual-report-full-text_2022-04-27.pdf"
+    },
+    {
+      "from": "900948_2021_yitai-b-share_inner-mongolia-yitai-coal-co-ltd-2021-annual-report_2022-03-30.pdf",
+      "to": "900957_2021_lingyun-b-share_lingyun-b-share-2021-annual-report_2022-04-20.pdf"
+    },
+    {
+      "from": "900953_2021_kaima-b_2021-annualannual-report-full-text_2022-04-27.pdf",
+      "to": "900957_2021_lingyun-b-share_lingyun-b-share-2021-annual-report_2022-04-20.pdf"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "900939_2021_huili-b_-company-2021-annual-report_2022-04-28.pdf",
+      "stored_relpath": "data/d6b106aa297a84fa_900939_2021_huili-b_-company-2021-annual-report_2022-04-28.pdf"
+    },
+    {
+      "filename": "900948_2021_yitai-b-share_inner-mongolia-yitai-coal-co-ltd-2021-annual-report_2022-03-30.pdf",
+      "stored_relpath": "data/ae748aa40459fc68_900948_2021_yitai-b-share_inner-mongolia-yitai-coal-co-ltd-2021-annual-report_2022-03-30.pdf"
+    },
+    {
+      "filename": "900953_2021_kaima-b_2021-annualannual-report-full-text_2022-04-27.pdf",
+      "stored_relpath": "data/9477728cd366aed5_900953_2021_kaima-b_2021-annualannual-report-full-text_2022-04-27.pdf"
+    },
+    {
+      "filename": "900957_2021_lingyun-b-share_lingyun-b-share-2021-annual-report_2022-04-20.pdf",
+      "stored_relpath": "data/74c2caf1d14fb45e_900957_2021_lingyun-b-share_lingyun-b-share-2021-annual-report_2022-04-20.pdf"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Semantic Content Relations Understanding"
+  ]
+}

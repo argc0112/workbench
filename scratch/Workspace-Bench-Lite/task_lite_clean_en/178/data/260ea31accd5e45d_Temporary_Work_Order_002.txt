@@ -1,0 +1,34 @@
+Temporary Work Task Order
+Task ID: TEMP-TASK-002
+Release Date: 2024-02-17
+Publisher: Administrator 3
+Task Type: Procurement Request
+
+Task Content:
+Procure 0 office chairs
+
+Task Details:
+Task Objective: Complete the related work on time
+Task Scope: Involves 3 departments
+Budget: ¥18731
+Staff Required: 3 people
+Workload: 18 hours
+
+Execution Requirements:
+□ Follow process guidelines
+□ Keep proper records
+□ Provide timely feedback
+□ Ensure quality
+
+Execution Plan:
+- Start Time: 2024-02-05
+- Completion Deadline: 2024-02-07
+- Inspection and Acceptance: 2024-02-11
+
+Assigned Lead: Employee 3
+Assigned Execution Team Members:
+  - Member 1: Employee 8
+  - Member 2: Employee 26
+  - Member 3: Employee 21
+
+Completion Status: Not Started)

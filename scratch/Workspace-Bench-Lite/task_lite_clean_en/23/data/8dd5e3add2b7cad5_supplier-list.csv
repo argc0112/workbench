@@ -1,0 +1,6 @@
+Supplier ID,Supplier Name,Representative,Phone,Email,Main Products,Years of Cooperation,Rating,Account Bank,Account Number,Remarks
+SUP-001,Furniture Supplier A,Wang Yun,010-6666-1001,supplier_a@company.com,Office furniture,5 years,Grade A,Industrial and Commercial Bank of China,6222-xxxx-xxxx,Mainly supplies office chairs and desks
+SUP-002,Electronics Supplier B,Li Ming,010-6666-1002,supplier_b@company.com,Electronic products,3 years,Grade A,China Construction Bank,6227-xxxx-xxxx,Mainly supplies computers and monitors
+SUP-003,Stationery Supplier C,Zhang Hong,010-6666-1003,supplier_c@company.com,Paper and stationery,4 years,Grade B,Agricultural Bank of China,6228-xxxx-xxxx,Mainly supplies A4 paper and pens
+SUP-004,Lighting Supplier D,Zhao Min,010-6666-1004,supplier_d@company.com,Lighting products,2 years,Grade B,Bank of China,6013-xxxx-xxxx,Mainly supplies office lamps
+SUP-005,Accessories Supplier E,Sun Jun,010-6666-1005,supplier_e@company.com,Electronic accessories,3 years,Grade A,China Merchants Bank,6225-xxxx-xxxx,Mainly supplies ink cartridges and toner cartridges

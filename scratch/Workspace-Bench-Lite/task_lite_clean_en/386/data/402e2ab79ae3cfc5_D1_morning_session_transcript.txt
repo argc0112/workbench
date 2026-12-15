@@ -1,0 +1,73 @@
+=================================================================
+Meeting Transcript | STRAT-2026-D1-AM
+Filename: D1_Morning Session_2026-03-10_09-00.m4a
+ASR Engine: Alibaba Cloud Real-time Speech Recognition v3.2 | Confidence: 0.94
+Speaker Identification: 7people | Total Duration: 3h30min | Generated At: 2026-03-10 13:15:22
+Related File: meeting_recording_metadata.json → sessions[0]
+=================================================================
+
+[00:00:00] Lin Xiaofeng(CEO): Hao，over these two days we only need to answer one core question-
+           「Zhi Xue」what should we do in the next three years? Let me pull up the background data first,
+           everyone, take a look. There is a very clear signal in last month's user behavior logs.
+           [Yin Yong: raw/analytics/DAU_behavior_logs_2025Q4-2026Q1.xlsx → Yu Nan TiChurnedJie Dian]
+
+[00:04:22] Zhang Yuan(CPO): let me add something. This data comes directly from Event Tracking-
+           when users encounter difficult questions while practicing, You43%HuiExit DirectlyApp，
+           this is our largest single churn point, about 18 percentage points higher than competitors.
+
+[00:08:55] Li Ming(CTO): let me first comment on our current technical status, Dang Qian Jia GouP95Yan Chi Shi8.3Miao，
+           this is the figure from last week's performance report.
+           [Yin Yong: raw/analytics/technical_performance_logs_2026-02.csv → P95_latency=8.3s]
+           Ru Guo Yao ZuoAIQ and A，users definitely will not tolerate this latency.
+
+[00:12:18] Wang Lei(CFO): Yu Suan Zhe Kuai，let me first describe the current state-
+           AIR and Dthis year's budget is RMB 15 million, Yuan Lai Ding De，
+           but for the direction we are discussing today, it is definitely not enough.
+
+[00:23:14] Lin Xiaofeng(CEO): [DECISION-TRIGGER] Hao，let me share my judgment.
+           the core choice we face now is whether to keep scaling a content platform,
+           or go deep on vertical AI.my conclusion is-we should build vertical AI,
+           focus on K12 math, physics, and chemistry, and make these three subjects exceptional.
+           on the broad-content path, competitors have already spent too much money, we do not have the resources to compete head-on.
+           [Jue Ce Bian Hao: DEC-01 | Zhuang Tai: Pending written confirmation after the meeting]
+
+[00:26:05] Chen Bo(Strategy Advisor): I strongly agree with President Lin's judgment.
+           Wo Zhe Bian YouCompetitorupdates here, Yuanfudao released another AI feature last week,
+           [Yin Yong: raw/competitor/competitor_monitoring_weekly_report_W01-W12.xlsx → W12Xing]
+           their AI iteration speed over the last 12 weeks averaged one release every 2.3 weeks,
+           at that pace, we are already too late if we simply follow.
+           differentiation is the only way out.
+
+[01:05:33] Li Ming(CTO): [RISK-TRIGGER] Shuo Dao Ji Shu，there is one issue I must raise-
+           if we switch the architecture to large-model APIs,
+           I estimate the migration will take at least 5 months.
+           starting from today, the earliest completion would be October, so a Q3 launch is risky.
+           [Feng Xian Bian Hao: RISK-01 | Linked: DEC-02Dai Tao Lun]
+
+[01:32:45] Zhou Yan(CMO): I also brought the user research data, 
+           [Yin Yong: raw/survey/NPS_survey_data_2026-02.xlsx → Kai Fang TiCluster]
+           in the NPS open-ended responses, 147 entries mentioned that Q&A is hard to use,
+           and another 156 said our pricing is higher than Zuoyebang while our features are weaker,
+           those are the two densest clusters of negative feedback.
+
+[01:48:22] Chen Bo(Strategy Advisor): [COMPETITOR-ALERT] Bu Chong Yi Dian，
+           the latest information I have is that Yuanfudao's B-side BD team has already reached 80 people,
+           [Yin Yong: raw/competitor/competitor_monitoring_weekly_report_W01-W12.xlsx → BDuanBDpeopleLi Dui Bi]
+           and they are already running school whitelisting procurement processes.
+           if we do not move quickly on the B-side, the window is at most 9 months.
+
+[02:15:08] Zhao Fang(CHO): Wo Shuo Yi Ju，from the organizational perspective-
+           if we decide on the vertical-AI direction today, I need advance visibility
+           into how budget and headcount will shift, because hiring AI engineers is already very hard,
+           the talent in the market has already been taken by major tech companies.
+
+[02:48:30] Lin Xiaofeng(CEO): Hao, let me summarize the core conclusions from the morning:
+           Fang Xiang Ding Le，Chui ZhiAIShen GengK12Shu Li Hua。
+           we will continue discussing the technical architecture this afternoon; Li Ming, prepare a proposal.
+           Wang Lei, bring the budget plan this afternoon. Meeting adjourned; we continue at 14:00 after lunch.
+
+=================================================================
+[ASR Note] The following terms had recognition confidence below 0.85 and were manually corrected:
+  [00:04:22] "Bai Fen Dian" Yuan Shi Bie Wei "Bai Fen Bi"（Yi Xiu Zheng）
+  [01:05:33] "Qian YiPeriod" Yuan Shi Bie Wei "Qian Yi Zhou Qi"（Yi Xiu Zheng）
+=================================================================

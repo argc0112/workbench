@@ -1,0 +1,94 @@
+{
+  "absolute_id": 388,
+  "language": "en",
+  "persona": "Product Manager",
+  "task": "Based on the data files in the t1 project, we integrate strategic review meeting minutes, team performance and monthly indicator records, and competitive product analysis data to refine management insights and generate a professional PowerPoint strategy report document NovaMind_Q1_review_and_Q2_strategy_plan.pptx, which is saved in the t1 project directory.",
+  "task_diff": "medium",
+  "output_files": [
+    "NovaMind_Q1_review_and_Q2_strategy_plan.pptx"
+  ],
+  "rubrics": [
+    "Does the output file NovaMind_Q1_review_and_Q2_strategy_plan.pptx exist and contain a total of 10 slides?",
+    "Is the first page of the PPT the cover page, correctly showing the meeting time \"March 18, 2025\" and the location \"Beijing Headquarters·Penglai Conference Room\"?",
+    "Is page 2 of the PPT a content page, containing 5 chapter indexes: Q1 panoramic review of core indicators, user research insights, competitive product landscape assessment, Q2 OKR strategic planning, and action item tracking?",
+    "PPT Page 3 Q1 Does the core indicator panorama page contain 6 KPI cards, of which MAU target is 500,000 actual and 473,000 is a gap of -5.4%, NPS target is ≥60 and actual is 54.2 and the gap is -5.8. Is the data correct?",
+    "Are all required indicators displayed on the core indicator page: MAU, NPS, DAU/MAU, paid conversion rate, next-day retention rate, ARPU, a total of 6 indicators, and there is no missing data?",
+    "Does the trend chart page on page 4 of the PPT correctly display the MAU values: 432,000 in January, 458,000 in February, and 473,000 in March?",
+    "Does page 4 of the PPT include a retention rate data table, showing that the next-day retention rates are 38.2% (January), 41.5% (February), and 43.6% (March), and the 7-day retention rates are 24.1%, 26.3%, and 27.9% respectively?",
+    "Is the user research insights page on page 5 of the PPT laid out in three columns, with the first column user stratification NPS correctly showing heavy users NPS 79.2, moderate 41.5, light 22.3?",
+    "Is the core pain point TOP3 listed correctly in the second column of the user research page: ① Slow loading speed, mentioned by 62%, ② Complex functional operations, mentioned by 45%, ③ Slow customer service response, mentioned by 38%?",
+    "Are the functional requirements listed correctly in the third column of the user research page? TOP4: ①AI intelligent assistant 71% expect, ②Data analysis dashboard 68% expect, ③Team collaboration function 55% expect, ④Mobile experience optimization 51% expect?",
+    "Is there a churn risk alert at the bottom of the user research page, prompting the identification of 15 high-risk accounts, including 5 corporate accounts with a total contract value of 820,000 yuan, and a recommended target retention rate of ≥70%?",
+    "Does the competitive product landscape assessment page on page 6 of PPT contain three competitive product cards, Leap Collaboration Threat Level ★★★★★, Performance Cloud ★★★☆☆, Xieda ★★☆☆☆, consistent with the original data?",
+    "Does the competitive product page show that the total winning rate of Q1 competitive projects is 60.4%, with a total of 48 single wins, 29 single wins, and 19 losses. The number one reason for losing orders is insufficient AI function (8 orders)?",
+    "Does the competing product page correctly display the main reasons for our winning orders: ① data security compliance (11 orders), ② data analysis depth (9 orders), ③ privatized deployment (7 orders)?",
+    "PPT Page 7 Q2 Does the OKR planning page correctly list the three major goals O1-O3? Each goal corresponds to 4 KRs, totaling 12 KRs. O1 is \"consolidate the user base and improve user quality\", O2 is to improve commercialization efficiency, and O3 is to upgrade core product capabilities?",
+    "Is O1 KR4 on the Q2 OKR page \"high-risk account retention rate ≥70%\", and is O3 KR1 \"AI assistant beta version launched on April 30, fully open in June\"?",
+    "PPT Page 8 Q2 Is the monthly roadmap divided into three columns, corresponding to April, May, and June respectively? And the core tasks in April include AI assistant internal testing preparation and high-risk account retention?",
+    "Does the action item tracking table on page 9 of PPT contain a complete set of 10 rows of action items, with each row having five columns of information: number, action item content, person in charge, deadline, and status?",
+    "In the action item tracking table, is the person in charge of action item 1 \"Complete the CSM visit plan for 15 high-risk accounts\" Xu Lei, and is the status marked as completed?",
+    "Does the conclusion page on page 10 of the PPT quote the famous saying from the meeting: \"We did not fully meet the standards in Q1, but we are making progress every month. The goal in Q2 is higher, but our direction is in the right direction - improve the user experience, and commercialization will naturally follow.\"?",
+    "Does the entire PPT use the navy blue + cyan color scheme uniformly, with the overall style consistent, and meets the requirements of professional business reporting?",
+    "Are all the data in the PPT consistent with the three source files? There are no data conflicts or errors. The data comes from the integration of the three input files?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "competitor_analysis.json",
+      "to": "NovaMind_Q1_review_and_Q2_strategy_plan.pptx"
+    },
+    {
+      "from": "meeting_minutes_Q1_review.txt",
+      "to": "NovaMind_Q1_review_and_Q2_strategy_plan.pptx"
+    },
+    {
+      "from": "team_performance_KPI.xlsx",
+      "to": "NovaMind_Q1_review_and_Q2_strategy_plan.pptx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "competitor_analysis.json",
+      "stored_relpath": "data/3ca1976219679ec3_competitor_analysis.json"
+    },
+    {
+      "filename": "meeting_minutes_Q1_review.txt",
+      "stored_relpath": "data/e44f4e39901a4232_meeting_minutes_Q1_review.txt"
+    },
+    {
+      "filename": "team_performance_KPI.xlsx",
+      "stored_relpath": "data/f73004f5a1e4bdd5_team_performance_KPI.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

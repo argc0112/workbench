@@ -1,0 +1,210 @@
+{
+  "absolute_id": 386,
+  "language": "en",
+  "persona": "Product Manager",
+  "task": "Based on content related to strategic transformation, heterogeneous raw data generated from a 2-day strategic closed-door meeting - 4 meeting recordings (.m4a), ASR transcribed text (.txt), NPS questionnaire (N=2,847), 5-month DAU behavior log, B-end CRM (214 customers), competitive product monitoring weekly report (4 companies × 12 weeks).\nRequirements: The system automatically completes modal conversion (audio → text → structured decision table), aligns cross-file associations using timestamps/locations/participants as anchor points, and generates new knowledge that cannot be derived from any single source through multi-source cross-inference (3 risk warnings, 8 OKR revisions).\nOutput: A 9-page strategic decision-making report PPT and complete file relationship map JSON. Each conclusion can be traced to the specific original document field.",
+  "task_diff": "hard",
+  "output_files": [
+    "file_relationship_graph.json",
+    "strategic_transformation_decision_report.pptx",
+    "decision_confirmation_table.xlsx"
+  ],
+  "rubrics": [
+    "Whether the decision confirmation form contains a total of 6 decisions from DEC-01 to DEC-06, and the content of DEC-01 is \"determination of strategic direction: abandon the expansion of pan-content platforms, focus on vertical AI cultivation in the three subjects of K12 mathematics, physics and chemistry\"",
+    "Whether the three risk warnings RISK-01 to RISK-03 are clearly recorded in the decision confirmation form. RISK-02 is \"The main reason for the loss of B-side customers is the lack of AI functions. If they are not launched quickly, the loss will be aggravated.\"",
+    "Whether the decision confirmation form contains 8 OKR revisions, covering the four OKR target adjustments O1-O4 and the corresponding KR key results",
+    "Whether each row of decision/risk/OKR in the decision confirmation table is marked with the proposer and source session information",
+    "Whether each conclusion in the decision confirmation table can be traced back to the specific original file name",
+    "Whether file_relationship_graph.json contains 10 nodes (7 source files + 3 output files)",
+    "Whether file_relationship_graph.json contains at least 19 edges, recording the contribution, support and kinship between files",
+    "Whether the traceability part of the file relationship map is RISK-01 to RISK-03. Each risk lists the original document for traceability.",
+    "Does the traceability section of the document relationship map list traceability sources for each OKR revision?",
+    "Whether the conclusions recorded in the summary part of the file relationship map include decisions:6, risks:3, okr_revisions:8",
+    "Is strategic_transformation_decision_report.pptx exactly 9 pages?",
+    "Whether page 1 is the cover and titled \"Zhixue 2026-2028 Strategic Transformation Decision Report\"",
+    "Are the three risk warnings listed on page 4 in full? Each item includes risk content and traceability information.",
+    "Does page 5 contain the key finding that the problem exit rate in DAU data is 43%, 18 percentage points higher than competing products?",
+    "Does page 5 contain NPS data? 147 open feedback items mentioned \"AI Q&A is not easy to use\" and 156 items mentioned \"low pricing and cost performance\".",
+    "On page 6, is it analyzed that the growth rate of 214 B-side customers is only 23% and the main reason for loss is the lack of AI function?",
+    "Does page 6 indicate that Yuanfudao AI’s monthly activity exceeded 3 million and that the B-side BD team has expanded to 80 people?",
+    "Are all 8 OKR revisions listed on page 7, with OKR-01-KR3 requiring the problem exit rate to be reduced from 43% to less than 25%?",
+    "Is it clear on page 7 that O3 (original goal is to maintain existing R&D investment) is revised to \"double AI R&D investment\"",
+    "Does page 8 contain a 90-day action plan, listing key actions and corresponding responsible persons for Q2 and Q3?",
+    "Is the total output of 6 confirmed decisions + 3 risk warnings + 8 OKR revisions summarized on page 9?",
+    "Does page 9 state that all conclusions can be traced back to the original data fields through the file relationship map?",
+    "Whether the traceability original file column in the decision confirmation table correctly references D1_morning_session_transcript.txt as the source of DEC-01",
+    "Whether the cross-reference relationship between original data files is correctly established in file_relationship_graph.json",
+    "Does the core strategic decision on page 3 of the Strategic Transformation Decision Report indicate that DEC-06 is the establishment of a competitive product rapid response team, led by Zhang Yuan"
+  ],
+  "rubric_types": [
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "D1_morning_session_transcript.txt",
+      "to": "D2_afternoon_session_transcript.txt"
+    },
+    {
+      "from": "D1_morning_session_transcript.txt",
+      "to": "meeting_recording_metadata.json"
+    },
+    {
+      "from": "D2_afternoon_session_transcript.txt",
+      "to": "meeting_recording_metadata.json"
+    },
+    {
+      "from": "D1_morning_session_transcript.txt",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "D2_afternoon_session_transcript.txt",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "meeting_recording_metadata.json",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "NPS_survey_data_2026-02.xlsx",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "DAU_behavior_logs_2025Q4-2026Q1.xlsx",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "enterprise_customer_CRM_2026Q1.xlsx",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "competitor_monitoring_weekly_report_W01-W12.xlsx",
+      "to": "decision_confirmation_table.xlsx"
+    },
+    {
+      "from": "D1_morning_session_transcript.txt",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "D2_afternoon_session_transcript.txt",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "DAU_behavior_logs_2025Q4-2026Q1.xlsx",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "NPS_survey_data_2026-02.xlsx",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "meeting_recording_metadata.json",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "competitor_monitoring_weekly_report_W01-W12.xlsx",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "enterprise_customer_CRM_2026Q1.xlsx",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "decision_confirmation_table.xlsx",
+      "to": "file_relationship_graph.json"
+    },
+    {
+      "from": "D1_morning_session_transcript.txt",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "D2_afternoon_session_transcript.txt",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "DAU_behavior_logs_2025Q4-2026Q1.xlsx",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "NPS_survey_data_2026-02.xlsx",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "enterprise_customer_CRM_2026Q1.xlsx",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "competitor_monitoring_weekly_report_W01-W12.xlsx",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "decision_confirmation_table.xlsx",
+      "to": "strategic_transformation_decision_report.pptx"
+    },
+    {
+      "from": "file_relationship_graph.json",
+      "to": "strategic_transformation_decision_report.pptx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "D1_morning_session_transcript.txt",
+      "stored_relpath": "data/402e2ab79ae3cfc5_D1_morning_session_transcript.txt"
+    },
+    {
+      "filename": "D2_afternoon_session_transcript.txt",
+      "stored_relpath": "data/4d737be138c96a52_D2_afternoon_session_transcript.txt"
+    },
+    {
+      "filename": "DAU_behavior_logs_2025Q4-2026Q1.xlsx",
+      "stored_relpath": "data/e17d19459053da21_DAU_behavior_logs_2025Q4-2026Q1.xlsx"
+    },
+    {
+      "filename": "NPS_survey_data_2026-02.xlsx",
+      "stored_relpath": "data/450e123dfc7c538d_NPS_survey_data_2026-02.xlsx"
+    },
+    {
+      "filename": "meeting_recording_metadata.json",
+      "stored_relpath": "data/041790098406a596_meeting_recording_metadata.json"
+    },
+    {
+      "filename": "competitor_monitoring_weekly_report_W01-W12.xlsx",
+      "stored_relpath": "data/693c2f54cc60bdee_competitor_monitoring_weekly_report_W01-W12.xlsx"
+    },
+    {
+      "filename": "enterprise_customer_CRM_2026Q1.xlsx",
+      "stored_relpath": "data/add8ac072aeb1bdc_enterprise_customer_CRM_2026Q1.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

@@ -1,0 +1,21 @@
+Serial No.,Date,Department,Personnel,Item,Status,Remarks
+1,2026-01-22,Logistics Department,Wu Jiu,Approval,Completed,Remark Info 356
+2,2026-01-31,Production Department,Huang Huan,Report,In Progress,Remark Info 480
+3,2026-01-14,General Manager Office,Zhao Liu,Maintenance,Pending Processing,Remark Info 780
+4,2026-02-01,Sales Department,Liu Lin,Inspection,Pending Processing,Remark Info 821
+5,2026-01-16,Sales Department,Liu Lin,Meeting,Pending Processing,Remark Info 885
+6,2026-01-26,Finance Department,Wang Jun,Inspection,Completed,Remark Info 181
+7,2026-02-06,Procurement Department,Zhang Li,Inspection,In Progress,Remark Info 833
+8,2026-01-31,Logistics Department,Zhao Liu,Maintenance,Completed,Remark Info 541
+9,2026-01-28,Procurement Department,Zhao Liu,Meeting,Approved,Remark Info 726
+10,2026-02-07,Logistics Department,Zhou Ba,Report,Pending Processing,Remark Info 798
+11,2026-02-02,Human Resources Department,Zhou Ba,Meeting,Completed,Remark Info 869
+12,2026-01-21,Human Resources Department,Li Si,Approval,Approved,Remark Info 975
+13,2026-01-31,Production Department,Chen Fang,Approval,Pending Processing,Remark Info 643
+14,2026-01-22,Finance Department,Zhang Li,Maintenance,Pending Processing,Remark Info 584
+15,2026-01-31,Sales Department,Chen Fang,Report,Approved,Remark Info 521
+16,2026-01-21,Sales Department,Liu Tao,Inspection,Completed,Remark Info 589
+17,2026-01-11,Human Resources Department,Wang Jun,Approval,In Progress,Remark Info 981
+18,2026-02-04,General Manager Office,Zhang Li,Meeting,In Progress,Remark Info 712
+19,2026-01-27,Sales Department,Chen Fang,Inspection,Approved,Remark Info 375
+20,2026-01-26,Logistics Department,Li Ming,Approval,In Progress,Remark Info 285

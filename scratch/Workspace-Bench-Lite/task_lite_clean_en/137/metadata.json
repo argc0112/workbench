@@ -1,0 +1,390 @@
+{
+  "absolute_id": 137,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Please find the folder where my partner information is stored, organize the partner information into a spreadsheet named `partner_agreement_summary.xlsx` in the same directory, and make sure to record the key differences.",
+  "task_diff": "medium",
+  "output_files": [
+    "partner_agreement_summary.xlsx"
+  ],
+  "rubrics": [
+    "Does the partner_agreement_summary.xlsx file contain data records from 40 partners?",
+    "Is the partner_agreement_summary.xlsx form sorted consecutively from 1 to 40 by partner number?",
+    "Does the form contain a total of 12 columns for 'Partner Number', 'Partner Company Name', 'Agreement Date', 'Agreement Term (Month)', 'Referral Commission Percentage (%)', 'Minimum Order Value ($)', 'Annual Commitment Amount ($)', 'Target New Customers', 'Revenue Target ($)', 'Joint Event Participants', 'Content Quantity', and 'Signature Status'?",
+    "Does Partner 1 have a referral commission rate of 24% and a minimum order value of $2,526,000?",
+    "Does Partner 2 have a referral commission ratio of 38% and an annual commitment of $177,030,000?",
+    "Does Partner 3 have a revenue target of $2,595,000,000 and a target new customer of 119,300?",
+    "Does Partner 5 have an annual commitment of $290,200,000 and a referral commission rate of 21%?",
+    "Does Partner 10 have 2,327,300 joint event attendees, 140,930 content, and 25% referral commissions?",
+    "Is Partner 15 targeting 450,700 new customers and revenue targeting $1,098,600,000?",
+    "Does Partner 20 have an annual commitment of $121,120,000, revenue target of $462,200,000, and joint event attendance of 421,300?",
+    "Does Partner 25 have a minimum order value of $1,950,300 and a referral commission rate of 12%?",
+    "Does Partner 30 have a referral commission ratio of 27% and target new customers of 1,234,000?",
+    "Does Partner 35 have an annual commitment of $189,030,000 and a content quantity of 70,935?",
+    "Does Partner 40 have a referral commission rate of 37% and a minimum order value of $42,900?",
+    "For all partners, is the agreement date `2024-02-10`, and is the agreement term consistently 12 months?",
+    "Is the signature status for all partners `Pending Signature`?",
+    "In the table, are all partner company names in the format `Partner_X_Company`, where X is the partner number?",
+    "Is the range of referral commission rates between 20% and 40%, with each partner having a different commission rate?",
+    "Are all minimum order values integers, distributed between $40,000 and $3,200,000?",
+    "Within the annual commitment amounts, is the value for Partner 10 `$62,490,000`, which is below one hundred million dollars?",
+    "Is the range of target new-customer counts between 100,000 and 3,000,000, and are they all integers?",
+    "Are all key numeric fields, such as commission rate, order value, commitment amount, customer target, and revenue target, numeric and free of missing values?",
+    "Are all text fields, such as partner company name, agreement date, and signature status, text fields with no missing values?",
+    "Does the generated table clearly distinguish each partner's key differentiating data, reflecting the numerical differences among the agreements?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "partner_agreement_1.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_2.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_3.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_4.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_5.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_6.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_7.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_8.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_9.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_10.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_11.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_12.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_13.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_14.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_15.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_16.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_17.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_18.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_19.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_20.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_21.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_22.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_23.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_24.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_25.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_26.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_27.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_28.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_29.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_30.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_31.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_32.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_33.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_34.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_35.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_36.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_37.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_38.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_39.md",
+      "to": "partner_agreement_summary.xlsx"
+    },
+    {
+      "from": "partner_agreement_40.md",
+      "to": "partner_agreement_summary.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "partner_agreement_1.md",
+      "stored_relpath": "data/1f8b8e0288981e0e_partner_agreement_1.md"
+    },
+    {
+      "filename": "partner_agreement_2.md",
+      "stored_relpath": "data/4d9fd08d93ecf9ab_partner_agreement_2.md"
+    },
+    {
+      "filename": "partner_agreement_3.md",
+      "stored_relpath": "data/bbb234f3111a8d86_partner_agreement_3.md"
+    },
+    {
+      "filename": "partner_agreement_4.md",
+      "stored_relpath": "data/6d3964147034e061_partner_agreement_4.md"
+    },
+    {
+      "filename": "partner_agreement_5.md",
+      "stored_relpath": "data/21b3dbd10a9dd113_partner_agreement_5.md"
+    },
+    {
+      "filename": "partner_agreement_6.md",
+      "stored_relpath": "data/ccf5c3db3cdad0d5_partner_agreement_6.md"
+    },
+    {
+      "filename": "partner_agreement_7.md",
+      "stored_relpath": "data/839f209cae2078e3_partner_agreement_7.md"
+    },
+    {
+      "filename": "partner_agreement_8.md",
+      "stored_relpath": "data/a7d7deaaa98bcc33_partner_agreement_8.md"
+    },
+    {
+      "filename": "partner_agreement_9.md",
+      "stored_relpath": "data/29d8ca374910caa9_partner_agreement_9.md"
+    },
+    {
+      "filename": "partner_agreement_10.md",
+      "stored_relpath": "data/39f483798dbd83b0_partner_agreement_10.md"
+    },
+    {
+      "filename": "partner_agreement_11.md",
+      "stored_relpath": "data/09a274ad7cfae9c3_partner_agreement_11.md"
+    },
+    {
+      "filename": "partner_agreement_12.md",
+      "stored_relpath": "data/c55c4d4cbd1b37cf_partner_agreement_12.md"
+    },
+    {
+      "filename": "partner_agreement_13.md",
+      "stored_relpath": "data/40610751e8cb0b48_partner_agreement_13.md"
+    },
+    {
+      "filename": "partner_agreement_14.md",
+      "stored_relpath": "data/ad24c085ce84b065_partner_agreement_14.md"
+    },
+    {
+      "filename": "partner_agreement_15.md",
+      "stored_relpath": "data/c0414d9fd9a06a57_partner_agreement_15.md"
+    },
+    {
+      "filename": "partner_agreement_16.md",
+      "stored_relpath": "data/3b0e5b97f008f6b2_partner_agreement_16.md"
+    },
+    {
+      "filename": "partner_agreement_17.md",
+      "stored_relpath": "data/3ec55937c8259e91_partner_agreement_17.md"
+    },
+    {
+      "filename": "partner_agreement_18.md",
+      "stored_relpath": "data/68b876aae3e7e24d_partner_agreement_18.md"
+    },
+    {
+      "filename": "partner_agreement_19.md",
+      "stored_relpath": "data/d0e662a470c5bea1_partner_agreement_19.md"
+    },
+    {
+      "filename": "partner_agreement_20.md",
+      "stored_relpath": "data/e5eef5a57d41c5ac_partner_agreement_20.md"
+    },
+    {
+      "filename": "partner_agreement_21.md",
+      "stored_relpath": "data/462a96565e9f1dc5_partner_agreement_21.md"
+    },
+    {
+      "filename": "partner_agreement_22.md",
+      "stored_relpath": "data/dc1121ad2f1e7555_partner_agreement_22.md"
+    },
+    {
+      "filename": "partner_agreement_23.md",
+      "stored_relpath": "data/b44d03a82f8925fb_partner_agreement_23.md"
+    },
+    {
+      "filename": "partner_agreement_24.md",
+      "stored_relpath": "data/2b1d56d9e4856dfb_partner_agreement_24.md"
+    },
+    {
+      "filename": "partner_agreement_25.md",
+      "stored_relpath": "data/7f874bf177202dde_partner_agreement_25.md"
+    },
+    {
+      "filename": "partner_agreement_26.md",
+      "stored_relpath": "data/2560b8d48c056b5c_partner_agreement_26.md"
+    },
+    {
+      "filename": "partner_agreement_27.md",
+      "stored_relpath": "data/a83e53597b2ec86c_partner_agreement_27.md"
+    },
+    {
+      "filename": "partner_agreement_28.md",
+      "stored_relpath": "data/af7cb1c7a0bd461f_partner_agreement_28.md"
+    },
+    {
+      "filename": "partner_agreement_29.md",
+      "stored_relpath": "data/f7b3c5ec7d89cd31_partner_agreement_29.md"
+    },
+    {
+      "filename": "partner_agreement_30.md",
+      "stored_relpath": "data/2853e788018489eb_partner_agreement_30.md"
+    },
+    {
+      "filename": "partner_agreement_31.md",
+      "stored_relpath": "data/a28bca19d0b161a6_partner_agreement_31.md"
+    },
+    {
+      "filename": "partner_agreement_32.md",
+      "stored_relpath": "data/4efd60f204d82b83_partner_agreement_32.md"
+    },
+    {
+      "filename": "partner_agreement_33.md",
+      "stored_relpath": "data/2238f8e0c2c4b611_partner_agreement_33.md"
+    },
+    {
+      "filename": "partner_agreement_34.md",
+      "stored_relpath": "data/f653932972bc2281_partner_agreement_34.md"
+    },
+    {
+      "filename": "partner_agreement_35.md",
+      "stored_relpath": "data/6b4ba4a5fe29f028_partner_agreement_35.md"
+    },
+    {
+      "filename": "partner_agreement_36.md",
+      "stored_relpath": "data/cba8f9c1c9cc48b6_partner_agreement_36.md"
+    },
+    {
+      "filename": "partner_agreement_37.md",
+      "stored_relpath": "data/7a52f20365d2c04f_partner_agreement_37.md"
+    },
+    {
+      "filename": "partner_agreement_38.md",
+      "stored_relpath": "data/e49cb9a433a2b70a_partner_agreement_38.md"
+    },
+    {
+      "filename": "partner_agreement_39.md",
+      "stored_relpath": "data/38019b00b18106fa_partner_agreement_39.md"
+    },
+    {
+      "filename": "partner_agreement_40.md",
+      "stored_relpath": "data/9142f913d613be79_partner_agreement_40.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Semantic Content Relations Understanding"
+  ]
+}

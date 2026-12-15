@@ -1,0 +1,98 @@
+{
+  "absolute_id": 388,
+  "language": "cn",
+  "persona": "Product Manager",
+  "task": "基于t1项目中的数据文件，整合战略复盘会议纪要、团队绩效与月度指标记录、竞品分析数据，提炼管理洞察、生成一份专业的 PowerPoint 战略汇报文件 NovaMind_Q1复盘与Q2战略规划.pptx，保存到t1的项目目录下。",
+  "task_diff": "中等（步骤不超过10步且包含协同类型2）",
+  "output_files": [
+    "NovaMind_Q1复盘与Q2战略规划.pptx"
+  ],
+  "rubrics": [
+    "输出文件 NovaMind_Q1复盘与Q2战略规划.pptx 是否存在，且共包含 10 页幻灯片？",
+    "PPT 第 1 页是否为封面页，正确显示会议时间「2025年3月18日」、地点「北京总部 · 蓬莱会议室」？",
+    "PPT 第 2 页是否为目录页，包含 5 个章节索引：Q1 核心指标全景回顾、用户研究洞察、竞品格局评估、Q2 OKR 战略规划、行动项追踪？",
+    "PPT 第 3 页 Q1 核心指标全景页是否包含 6 个 KPI 卡片，其中 MAU 目标 50.0万实际 47.3万差距 -5.4%，NPS 目标 ≥60 实际 54.2 差距 -5.8，数据是否正确？",
+    "是否在核心指标页展示了所有要求指标：MAU、NPS、DAU/MAU、付费转化率、次日留存率、ARPU，共6项指标且数据无缺失？",
+    "PPT 第 4 页趋势图页是否正确展示 MAU 数值：1月 43.2万、2月 45.8万、3月 47.3万？",
+    "PPT 第 4 页是否包含留存率数据表，显示次日留存率分别为 38.2%（1月）、41.5%（2月）、43.6%（3月），7日留存率分别为 24.1%、26.3%、27.9%？",
+    "PPT 第 5 页用户研究洞察页是否按三栏布局，第一栏用户分层 NPS 正确显示重度用户 NPS 79.2、中度 41.5、轻度 22.3？",
+    "用户研究页第二栏是否正确列出核心痛点 TOP3：①加载速度慢 62%提及、②功能操作复杂 45%提及、③客服响应慢 38%提及？",
+    "用户研究页第三栏是否正确列出功能需求 TOP4：①AI智能助手 71%期望、②数据分析看板 68%期望、③团队协作功能 55%期望、④移动端体验优化 51%期望？",
+    "用户研究页底部是否包含流失风险警报，提示识别 15 个高风险账户，其中企业账户 5 个合同总额 82 万元，建议目标挽留率 ≥70%？",
+    "PPT 第 6 页竞品格局评估页是否包含三个竞品卡片，飞跃协作威胁等级 ★★★★★，效能云 ★★★☆☆，协达 ★★☆☆☆，与原始数据一致？",
+    "竞品页是否显示 Q1 竞争项目总胜率 60.4%，共 48 单赢 29 输 19，输单原因第一是 AI功能不足（8单）？",
+    "竞品页是否正确显示我方赢单主要原因：①数据安全合规（11单）、②数据分析深度（9单）、③私有化部署（7单）？",
+    "PPT 第 7 页 Q2 OKR 规划页是否正确列出三大目标 O1-O3，每个目标对应 4 个 KR 共 12 个 KR，O1 是「巩固用户基础，提升用户质量」O2 提升商业化效率、O3 核心产品能力升级？",
+    "Q2 OKR 页中 O1 KR4 是否为「高风险账户挽留率 ≥70%」，O3 KR1 是否为「AI助手 Beta版 4月30日上线，6月全量开放」？",
+    "PPT 第 8 页 Q2 月度路线图是否分为三栏，分别对应 4月、5月、6月，且 4月核心任务包含 AI助手内测准备和高风险账户挽留？",
+    "PPT 第 9 页行动项追踪表是否包含完整的 10 行行动项，每行都有编号、行动项内容、负责人、截止日期、状态五列信息？",
+    "行动项追踪表中，行动项 1「完成15个高风险账户CSM拜访计划」负责人是否为徐磊，状态是否标记为已完成？",
+    "PPT 第 10 页结语页是否引用会议金句：「Q1我们没有完全达标，但每个月都在进步。Q2的目标更高，但我们的方向是对的——把用户体验做好，商业化自然跟上来。」？",
+    "整个 PPT 是否统一使用海军蓝 + 青色调配色方案，整体风格一致，符合专业商务汇报要求？",
+    "PPT 中所有数据是否与三个源文件保持一致，没有出现数据矛盾或错误，数据均来源于三个输入文件的整合？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "过程评估",
+    "过程评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "结果评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "competitor_analysis.json",
+      "to": "NovaMind_Q1复盘与Q2战略规划.pptx"
+    },
+    {
+      "from": "meeting_minutes_Q1_review.txt",
+      "to": "NovaMind_Q1复盘与Q2战略规划.pptx"
+    },
+    {
+      "from": "team_performance_KPI.xlsx",
+      "to": "NovaMind_Q1复盘与Q2战略规划.pptx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "competitor_analysis.json",
+      "stored_relpath": "data/3ca1976219679ec3_competitor_analysis.json"
+    },
+    {
+      "filename": "meeting_minutes_Q1_review.txt",
+      "stored_relpath": "data/e44f4e39901a4232_meeting_minutes_Q1_review.txt"
+    },
+    {
+      "filename": "team_performance_KPI.xlsx",
+      "stored_relpath": "data/f73004f5a1e4bdd5_team_performance_KPI.xlsx"
+    },
+    {
+      "filename": "generate_pptx.py",
+      "stored_relpath": "data/generate_pptx.py"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

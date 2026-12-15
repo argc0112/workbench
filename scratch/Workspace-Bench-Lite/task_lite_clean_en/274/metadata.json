@@ -1,0 +1,71 @@
+{
+  "absolute_id": 274,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Generate a monthly employee salary accounting and production quality analysis report based on the basic employee information, process records, and nonconforming product data in the manufacturing enterprise piece-rate wage management system. Link multi-dimensional data such as employee personal information, process details, and nonconforming records; calculate the actual salary payable for each employee after deducting the impact of nonconforming products; analyze the production efficiency and quality level of each department; and generate a Word (.docx) report containing data tables and statistical conclusions, saved to the /production_management/payroll/ directory.",
+  "task_diff": "medium",
+  "output_files": [
+    "monthly_employee_salary_and_production_quality_analysis_report.docx"
+  ],
+  "rubrics": [
+    "Was the report file monthly_employee_salary_and_production_quality_analysis_report.docx generated successfully and can it be opened normally?",
+    "Does the report include complete personal payroll calculation results for all 8 employees?",
+    "Does the employee salary calculation table contain these 12 columns: employee number, employee name, department, position, total completed quantity, total completed amount, total nonconforming quantity, nonconforming rate, actual amount (yuan), commission rate, actual commission (yuan), and actual payable (yuan)?",
+    "Is Zhang San (employee number 1) calculated with a nonconforming rate of 1.61% and an actual payable amount of 4352.95 yuan?",
+    "Is Li Si (employee number 2) calculated with a nonconforming rate of 2.94% and an actual payable amount of 9321.84 yuan?",
+    "Is Qian Qi (employee number 5) calculated with a total nonconforming quantity of 2, a nonconforming rate of 0.33%, and an actual payable amount of 10467.27 yuan?",
+    "Does the report contain summary statistics for 3 departments: Production Department 1, Production Department 2, and Production Department 3?",
+    "Is Production Department 2 total output 1292 pieces, total output value 18278.1 yuan, and is it the department with the highest total output value among the three departments?",
+    "Is Production Department 2 pass rate 98.30%, and is it the department with the highest pass rate among the three departments?",
+    "Is Production Department 1 pass rate 96.91%, is Production Department 3 pass rate 96.12%, and is Production Department 3 the department with the lowest pass rate among the three departments?",
+    "Is the company-wide total number of nonconforming products 63?",
+    "Is the company-wide average pass rate 97.51%?",
+    "Does the report include a statistical table for the distribution of nonconformity reasons, listing the nonconforming quantity for each reason?",
+    "Is the main nonconformity reason missing parts, with 21 nonconforming pieces and a share of 33.3%?",
+    "Does the report clearly state the salary calculation logic: actual amount = total completed amount × (1 - nonconforming rate/100), and actual commission = actual amount × commission rate (%)?",
+    "Does the report link the employee information table, process record detail table, nonconformity detail table, and employee commission summary table through employee numbers?",
+    "Does the report provide clear analytical conclusions, including both production efficiency analysis and quality level analysis?",
+    "Does the report provide recommendations to strengthen quality control for the department with the lowest pass rate?",
+    "Does the report provide process optimization and training recommendations for the main nonconformity reason?",
+    "Is the department total output in the calculation results consistent with the production statistics analysis table: Production Department 1 has 905 pieces, Production Department 2 has 1292 pieces, and Production Department 3 has 335 pieces?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "manufacturing_enterprise_piece_rate_wage_management_system_complete_data.xlsx",
+      "to": "monthly_employee_salary_and_production_quality_analysis_report.docx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "manufacturing_enterprise_piece_rate_wage_management_system_complete_data.xlsx",
+      "stored_relpath": "data/41f286f4197a036f_manufacturing_enterprise_piece_rate_wage_management_system_complete_data.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization"
+  ]
+}

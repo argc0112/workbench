@@ -1,0 +1,26 @@
+[Release Notes]
+Version: V8.10
+Release Date: 2024-06-21
+Release Owner: Product Manager 5
+
+Version Highlights:
+New Features:
+1. Feature A: Improved user experience) about 35%
+2. Feature B: Simplified operations) about 10%
+
+Bug Fixes:
+- Fixed ) defects
+- Resolved 15 user complaints
+- Performance improved by 62%
+
+Optimizations and Improvements:
+- User interface optimization
+- Performance improvement
+- Enhanced security
+- Compatibility improvements
+
+Known Limitations:
+- Not yet supported)
+
+Upgrade Recommendation:
+All users are recommended to upgrade, especially those with higher requirements for performance and security

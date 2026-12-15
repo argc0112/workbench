@@ -1,0 +1,102 @@
+{
+  "absolute_id": 129,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "I downloaded five BibTeX files for papers from different paper websites to my Desktop. Please organize and merge them into one consolidated BibTeX document, outputting `bibtex.txt`.",
+  "task_diff": "easy",
+  "output_files": [
+    "bibtex.txt"
+  ],
+  "rubrics": [
+    "Does the output file `bibtex.txt` exist and have a size greater than 2000 bytes?",
+    "Does the `Bae2023earlyexit` record in `bibtex.txt` include the entry from `bibtex(1).txt`?",
+    "Does the `Hsieh2023distillstepbystep` record in `bibtex.txt` include the entry from `bibtex(2).txt`?",
+    "Does the `Wang2022selfconsistency` record in `bibtex.txt` include the entry from `bibtex(3).txt`?",
+    "Does the `Zeng2025asap` record in `bibtex.txt` include the entry from `bibtex(4).txt`?",
+    "Does the `Shen2025codi` record in `bibtex.txt` include the entry from `bibtex(4).txt`?",
+    "Does the `FaithfulnessofCOT` record in `bibtex.txt` include the entry from `bibtex(5).txt`?",
+    "Does the output file `bibtex.txt` contain exactly 6 bibtex citation records in total?",
+    "Does the output file retain complete information for each bibtex entry including the title, author, year fields?",
+    "Is it true that the value of the bae2023earlyentryear field is 2023 in the output file?",
+    "Is it true that the booktitle of wang2022selfconsistency is left in the output file as International Conference on Learning Representations (ICLR)?",
+    "Is the `eprint` field of `zeng2025asap` in the output file `2508.05988`?",
+    "Is the `primaryClass` of `shen2025codi` in the output file `cs.CL`?",
+    "Is the volume of FaithfulnessofCOT in the output file 36?",
+    "Is the year of FaithfulnessofCOT in the output file 2023?",
+    "Does each bibtex record in the output file start with an @ and end with a}, formatted correctly?",
+    "Are there no duplicate bibtex entries in the output file?",
+    "Is all of the original field information preserved in the output file?",
+    "Did you successfully read the contents of all 5 input txt files?",
+    "Do you want to consolidate everything into a single output file with no content loss?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "bibtex(1).txt",
+      "to": "bibtex.txt"
+    },
+    {
+      "from": "bibtex(2).txt",
+      "to": "bibtex.txt"
+    },
+    {
+      "from": "bibtex(3).txt",
+      "to": "bibtex.txt"
+    },
+    {
+      "from": "bibtex(4).txt",
+      "to": "bibtex.txt"
+    },
+    {
+      "from": "bibtex(5).txt",
+      "to": "bibtex.txt"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "bibtex(1).txt",
+      "stored_relpath": "data/c2b27937d04cc6b8_bibtex(1).txt"
+    },
+    {
+      "filename": "bibtex(2).txt",
+      "stored_relpath": "data/24fff395b0707cb1_bibtex(2).txt"
+    },
+    {
+      "filename": "bibtex(3).txt",
+      "stored_relpath": "data/7a51fb5e68286bea_bibtex(3).txt"
+    },
+    {
+      "filename": "bibtex(4).txt",
+      "stored_relpath": "data/ad842d953ce83b64_bibtex(4).txt"
+    },
+    {
+      "filename": "bibtex(5).txt",
+      "stored_relpath": "data/d09909a8f2a31b72_bibtex(5).txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Result-Providing Files Utilization"
+  ]
+}

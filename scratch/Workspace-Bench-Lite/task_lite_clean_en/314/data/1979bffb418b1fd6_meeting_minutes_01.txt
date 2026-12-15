@@ -1,0 +1,33 @@
+[Logistics Work Meeting Minutes]
+Meeting Time: 2024-01-10 14:00
+Meeting Location: Conference Room A
+Chair: Director Li (Logistics Department Manager)
+Attendees: Wang Fang (Procurement), Li Jun (Inventory), Zhang Hua (Assets), Zhao Min (Safety), Sun Chao (Dormitory)
+
+Meeting Agenda:
+1. Summary of logistics work in January
+   - Procurement execution rate: 98%
+   - Inventory turnover rate: 4.2 times
+   - Equipment failure rate: 0.3%
+   
+2. Work plan for February
+   - Complete material procurement for the Spring Festival holiday
+   - Carry out preventive maintenance on equipment
+
+3. Current issues
+   - Insufficient stock of some materials
+   - Excessive fuel consumption in the vehicle fleet
+   - Warehouse temperature fluctuations
+   
+4. Improvement measures
+   - Adjust the procurement plan
+   - Optimize route planning
+   - Upgrade the temperature control system
+
+Meeting Resolutions:
+□ Wang Fang: Responsible for launching the new round of procurement planning
+□ Li Jun: Strengthen inventory early warning management
+□ Zhang Hua: Organize the inventory count of fixed assets
+
+Next meeting time: 2024-02-10
+Minutes recorded by: Wang Fang

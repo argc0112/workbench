@@ -1,0 +1,97 @@
+{
+  "absolute_id": 75,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "Based on the downloaded mini-game activity information and the icebreaker game plans in the four files, design a complete activity flow sheet aimed at helping new employees break the ice and get to know one another quickly. Specify the sequence of each step, duration, venue and materials, and precautions, and generate the directly actionable `new_employee_icebreaker_team_building_execution_manual.doc`.",
+  "task_diff": "medium",
+  "output_files": [
+    "new_employee_icebreaker_team_building_execution_manual.doc"
+  ],
+  "rubrics": [
+    "In new_employee_icebreaker_team_building_execution_manual.doc, do the rules of the mystery character game fully include the core rules of 'secretly designating mystery characters', 'shaking hands to get a dollar'?",
+    "In new_employee_icebreaker_team_building_execution_manual.doc, is the goal of the mystery character game explicitly written to encourage new hires to get to know each other and bring learners together?",
+    "Does new_employee_icebreaker_team_building_execution_manual.doc set the mystery character as the first link and mark the expected length as 15 minutes?",
+    "In new_employee_icebreaker_team_building_execution_manual.doc, does the complete password process of the gale blowing game include the fixed question and answer format of 'gale→→ blowing what blowing X'?",
+    "Does new_employee_icebreaker_team_building_execution_manual.doc set the gale blowing as the second link and mark the expected duration as 10 minutes?",
+    "In `new_employee_icebreaker_team_building_execution_manual.doc`, does the Pairing Game clearly state that after the `person-to-person` command is given, participants must scramble to find a new partner and the unpaired person becomes the next caller?",
+    "In `new_employee_icebreaker_team_building_execution_manual.doc`, does the Pairing Game clearly require that body parts already used in a prior pairing cannot be reused?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` place the Pairing Game as the third activity and label its expected duration as 12 minutes?",
+    "In `new_employee_icebreaker_team_building_execution_manual.doc`, does the Treasure Hunt require teams of 5 people and clearly list 10 treasure-hunt items, including a paper clip, a red ballpoint pen, a handful of soil, a newspaper, and soap?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` place the Treasure Hunt as the fourth activity and label its expected duration as 10 minutes?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` include a sharing and recap session with a marked duration of 5 minutes?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` contain a complete process table with six columns: sequence, game name, activity objective, estimated duration, venue requirements, and required materials?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` include a separate precautions section covering both general precautions and game-specific precautions?",
+    "In the Pairing Game precautions in `new_employee_icebreaker_team_building_execution_manual.doc`, is it clearly stated that contact involving sensitive body parts is prohibited?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` include a complete materials preparation checklist listing all items that must be prepared in advance?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` include an overall time-control table clearly listing the activity content for each time block?",
+    "Is the total activity duration in `new_employee_icebreaker_team_building_execution_manual.doc` controlled within the range of 60 to 65 minutes?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` clearly require extra attention to introverted new employees and appropriate encouragement to help them participate?",
+    "Do the discussion questions for the Treasure Hunt include `Did every team member participate?` and `Did the team make a plan before acting?`?",
+    "Does the Mystery Character game retain the variant rule stating that `you earn 5 yuan for every 10 people you shake hands with`?",
+    "Does `new_employee_icebreaker_team_building_execution_manual.doc` preserve the original information for the Pairing Game in full, with no content missing?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "various_minigames_1.txt",
+      "to": "new_employee_icebreaker_team_building_execution_manual.doc"
+    },
+    {
+      "from": "various_minigames_2.txt",
+      "to": "new_employee_icebreaker_team_building_execution_manual.doc"
+    },
+    {
+      "from": "various_minigames_3.txt",
+      "to": "new_employee_icebreaker_team_building_execution_manual.doc"
+    },
+    {
+      "from": "various_minigames_4.txt",
+      "to": "new_employee_icebreaker_team_building_execution_manual.doc"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "various_minigames_1.txt",
+      "stored_relpath": "data/d31fa0dd2bc82063_various_minigames_1.txt"
+    },
+    {
+      "filename": "various_minigames_2.txt",
+      "stored_relpath": "data/cb79b90ee3fa8a3b_various_minigames_2.txt"
+    },
+    {
+      "filename": "various_minigames_3.txt",
+      "stored_relpath": "data/d21ac4ab08eaed5f_various_minigames_3.txt"
+    },
+    {
+      "filename": "various_minigames_4.txt",
+      "stored_relpath": "data/41f29c2a2f6f991f_various_minigames_4.txt"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization"
+  ]
+}

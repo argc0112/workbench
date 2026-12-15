@@ -1,0 +1,97 @@
+{
+  "absolute_id": 192,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Based on the analysis of the financial reports in the report on the desktop, analyze the business conditions of each company, identify the existing problems, and list the reasons for these problems. At the same time, according to these financial reports, analyze the industry prospects and problems, generate industry analysis report documents, and put them on the desktop (__ PH_16 __)",
+  "task_diff": "hard",
+  "output_files": [
+    "Industry_Analysis_Report.md"
+  ],
+  "rubrics": [
+    "Whether to accurately locate and fully read the 5 annual report PDF files of Shengye Electric, Stargraph Measurement and Control, Juxing Technology, Taihu Yuanda, and Honghai Technology. No one of them has been missed, and no irrelevant documents have been read.",
+    "Whether to accurately extract the 2024 operating income of 1001592,100 yuan from the annual report of Juxing Technology, an increase of 66.17% year-on-year, and the net profit attributable to shareholders of listed companies of 11.5996 million yuan, an increase of 51.12% year-on-year, this set of core data.",
+    "Whether the 2024 operating income of 1,594,275,100 yuan was accurately extracted from the Taihu Yuanda Annual Report, an increase of 4.64% year-on-year, and the net profit attributable to shareholders of listed companies was 70,510,500 yuan, a decrease of 8.97% year-on-year.",
+    "Whether to accurately extract the three groups of R&D investment data: the R&D expenses of Juxing Technology increased by 74.58% year-on-year, the R&D expenses of star map measurement and control increased by 44.39%, and the R&D expenses of Taihu Yuanda increased by 36.06%.",
+    "Whether the industry analysis report contains a complete comparison table of the core operating data of the five companies, including the name of the company, operating income, year-on-year growth, net profit, year-on-year growth, and six columns of core characteristics.",
+    "Whether the five common problems of raw material price fluctuation risk, customer concentration and dependence risk, intensified market competition, international trade risk, and research and development uncertainty are identified in the industry analysis report.",
+    "Whether the analysis of raw material price fluctuations clearly points out the specific case of Taihu Lake's 8.97% decline in net profit due to rising raw material costs.",
+    "Whether the four major reasons for the fluctuation of raw material prices are analyzed: the high proportion of raw material costs, dependence on petrochemical products, limited downstream pass-through capacity, and geopolitical fluctuations.",
+    "Whether the industry prospect analysis section lists the five development opportunities for new energy and dual-carbon policies, domestic substitution acceleration, resuscitation of the home appliance industry, opportunities for going to sea, and technological upgrading.",
+    "Whether the industry prospect analysis section lists the three major development challenges of macroeconomic fluctuations, persistent cost pressures, and accelerated technology iteration.",
+    "Whether it is clearly pointed out that enterprises with the four characteristics of continuous R&D investment, active overseas layout, binding high-quality customers, and expanding the new energy track will win in the future competition.",
+    "Whether the generated industry analysis report includes five core chapters: industry overview, enterprise operation analysis, industry common problems and reasons analysis, industry prospect analysis, conclusions and recommendations.",
+    "Whether five enterprises were evaluated separately in the business analysis section, and the evaluation content was consistent with the information in the annual report.",
+    "Whether to clearly summarize in the conclusion that the industry as a whole will maintain growth in 2024, but it faces common problems such as fluctuating raw material prices and intensifying competition.",
+    "At the enterprise level, there are four specific suggestions for whether to replace R&D with raw materials, optimize customer structure, speed up the layout of the sea, and increase R&D investment.",
+    "Whether the content of the report is detailed (including information on all five core chapters), the logic is clear, and the language meets the formal industry analysis report specifications.",
+    "Whether the generated industry analysis report can be opened normally, the title hierarchy is clear, and the table is displayed normally."
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "920116_2024_Satellite_Map_Measurement_And_Control_2024_Annual_Report_2025_03_03.pdf",
+      "to": "Industry_Analysis_Report.md"
+    },
+    {
+      "from": "920111_2024_Juxing_Technology_2024_Annual_Report_2025_04_24.pdf",
+      "to": "Industry_Analysis_Report.md"
+    },
+    {
+      "from": "920118_2024_Taihu_Broad_2024_Annual_Report_2025_04_25.pdf",
+      "to": "Industry_Analysis_Report.md"
+    },
+    {
+      "from": "920108_2024_Honghai_Technology_2024_Annual_Report_2025_04_24.pdf",
+      "to": "Industry_Analysis_Report.md"
+    },
+    {
+      "from": "920128_2024_Shengye_Electric_2024_Annual_Report_2025_04_21.pdf",
+      "to": "Industry_Analysis_Report.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "920116_2024_Satellite_Map_Measurement_And_Control_2024_Annual_Report_2025_03_03.pdf",
+      "stored_relpath": "data/61f8883a8dd050d6_920116_2024_Satellite_Map_Measurement_And_Control_2024_Annual_Report_2025_03_03.pdf"
+    },
+    {
+      "filename": "920111_2024_Juxing_Technology_2024_Annual_Report_2025_04_24.pdf",
+      "stored_relpath": "data/9e27bc91629a0791_920111_2024_Juxing_Technology_2024_Annual_Report_2025_04_24.pdf"
+    },
+    {
+      "filename": "920118_2024_Taihu_Broad_2024_Annual_Report_2025_04_25.pdf",
+      "stored_relpath": "data/5ddd81edd2e30a74_920118_2024_Taihu_Broad_2024_Annual_Report_2025_04_25.pdf"
+    },
+    {
+      "filename": "920108_2024_Honghai_Technology_2024_Annual_Report_2025_04_24.pdf",
+      "stored_relpath": "data/0bfbf1a71c9480de_920108_2024_Honghai_Technology_2024_Annual_Report_2025_04_24.pdf"
+    },
+    {
+      "filename": "920128_2024_Shengye_Electric_2024_Annual_Report_2025_04_21.pdf",
+      "stored_relpath": "data/d21775057f9e714f_920128_2024_Shengye_Electric_2024_Annual_Report_2025_04_21.pdf"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding"
+  ]
+}

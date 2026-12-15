@@ -1,0 +1,137 @@
+{
+  "absolute_id": 115,
+  "language": "cn",
+  "persona": "Researcher",
+  "task": "我现在想读一下论文，帮我整理一下下载文件夹，把其中重复的论文筛选出来，将结果用md文件记录放在该文件夹内",
+  "task_diff": "简单（步骤不超过5步且包含协同类型1）",
+  "output_files": [
+    "output2.md"
+  ],
+  "rubrics": [
+    "output2.md中是否包含总体统计信息，且总论文文件数为17篇",
+    "output2.md中是否正确统计不重复论文数为14篇",
+    "output2.md中是否正确统计重复论文数为3篇",
+    "output2.md中是否正确统计重复分组数为2组",
+    "output2.md中是否包含重复论文分组1：2601.09974v1的信息",
+    "output2.md中是否正确列出2601.09974v1的3个重复文件完整名称",
+    "output2.md中是否正确给出2601.09974v1的文件大小为1498825字节",
+    "output2.md中是否正确给出2601.09974v1的哈希值为2fb4e69405425c6c",
+    "output2.md中是否包含重复论文分组2：2601.12234v1的信息",
+    "output2.md中是否正确列出2601.12234v1的2个重复文件完整名称",
+    "output2.md中是否正确给出2601.12234v1的文件大小为8348227字节",
+    "output2.md中是否正确给出2601.12234v1的哈希值为c756075753d2d8e5",
+    "output2.md中是否包含完整的无重复论文列表",
+    "无重复论文列表中是否包含4d55a9a5ad5d429b_2512.21898v2.pdf",
+    "无重复论文列表中是否包含a58ccd58d76c162d_2601.10349v1.pdf",
+    "无重复论文列表中是否包含668925b8fcc8a479_2601.12951v1.pdf",
+    "output2.md是否使用清晰的Markdown标题层级结构",
+    "output2.md是否区分了重复论文分组和无重复论文两个部分"
+  ],
+  "rubric_types": [
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "基础评估",
+    "过程评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "2601.09974v1 (1).pdf",
+      "to": "2601.09974v1.pdf"
+    },
+    {
+      "from": "2601.09974v1 (2).pdf",
+      "to": "2601.09974v1.pdf"
+    },
+    {
+      "from": "2601.12234v1 (1).pdf",
+      "to": "2601.12234v1.pdf"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "2601.12667v1.pdf",
+      "stored_relpath": "data/05e6b235bf86f078_2601.12667v1.pdf"
+    },
+    {
+      "filename": "2601.12904v1.pdf",
+      "stored_relpath": "data/2384b05a2bdfe9e3_2601.12904v1.pdf"
+    },
+    {
+      "filename": "2601.09974v1 (1).pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1 (1).pdf"
+    },
+    {
+      "filename": "2601.09974v1 (2).pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1 (2).pdf"
+    },
+    {
+      "filename": "2601.09974v1.pdf",
+      "stored_relpath": "data/2fb4e69405425c6c_2601.09974v1.pdf"
+    },
+    {
+      "filename": "2601.11147v1.pdf",
+      "stored_relpath": "data/4394aba76aa12493_2601.11147v1.pdf"
+    },
+    {
+      "filename": "2601.12141v1.pdf",
+      "stored_relpath": "data/4ac847aca5fb961f_2601.12141v1.pdf"
+    },
+    {
+      "filename": "2512.21898v2.pdf",
+      "stored_relpath": "data/4d55a9a5ad5d429b_2512.21898v2.pdf"
+    },
+    {
+      "filename": "2601.12099v1.pdf",
+      "stored_relpath": "data/55a7cff1c9538fe8_2601.12099v1.pdf"
+    },
+    {
+      "filename": "2601.10651v1.pdf",
+      "stored_relpath": "data/61494f62324fdec4_2601.10651v1.pdf"
+    },
+    {
+      "filename": "2601.12951v1.pdf",
+      "stored_relpath": "data/668925b8fcc8a479_2601.12951v1.pdf"
+    },
+    {
+      "filename": "2601.10349v1.pdf",
+      "stored_relpath": "data/a58ccd58d76c162d_2601.10349v1.pdf"
+    },
+    {
+      "filename": "2601.12234v1 (1).pdf",
+      "stored_relpath": "data/c756075753d2d8e5_2601.12234v1 (1).pdf"
+    },
+    {
+      "filename": "2601.12234v1.pdf",
+      "stored_relpath": "data/c756075753d2d8e5_2601.12234v1.pdf"
+    },
+    {
+      "filename": "2601.11421v1.pdf",
+      "stored_relpath": "data/cf489e92b48d567d_2601.11421v1.pdf"
+    },
+    {
+      "filename": "2601.11969v2.pdf",
+      "stored_relpath": "data/dcad73f1f174b991_2601.11969v2.pdf"
+    },
+    {
+      "filename": "2601.12049v1.pdf",
+      "stored_relpath": "data/fd9376ab1e995350_2601.12049v1.pdf"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration"
+  ]
+}

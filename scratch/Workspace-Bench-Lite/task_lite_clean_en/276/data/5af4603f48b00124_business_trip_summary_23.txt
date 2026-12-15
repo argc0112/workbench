@@ -1,0 +1,15 @@
+[Business trip summary report]
+Report Number: SR-023
+Business traveler: Employee 4
+Business trip location: City 4
+Business trip date: 2024-01-22
+Number of days of trip: 4 days
+Business trip expenses: ¥85000
+Fee details:
+  - Transportation fee: ¥42000
+  - Accommodation fee: ¥39000
+  - Catering fee: ¥22000
+  - Other fees: ¥9000
+Business trip results: 3 sales opportunities
+2 cooperation intentions
+Information collection 6

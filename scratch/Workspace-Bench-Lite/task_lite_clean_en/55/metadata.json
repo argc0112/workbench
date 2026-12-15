@@ -1,0 +1,96 @@
+{
+  "absolute_id": 55,
+  "language": "en",
+  "persona": "Product Manager",
+  "task": "Based on `technical_solution_feature_compatibility.md` and `technical_solution_message_handling_rules.md`, identify the product requirement implementation risks associated with the technical solutions in the current files. Then use `technical_solution_key_handling_optimization.md` and `technical_solution_process_optimization.md` to align the business-goal delivery path for each solution, and output a pre-launch product-side validation checklist together with a summary of pending action items to ensure the feature launch does not create conflicts in the business experience.",
+  "task_diff": "hard",
+  "output_files": [
+    "product_side_validation_checklist_and_todo_summary.doc"
+  ],
+  "rubrics": [
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly extract the business background of the feature-pinning compatibility scenario, namely that new users may be confused when two features are pinned simultaneously on first login?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly document the business objectives of the feature-pinning compatibility scenario: avoiding simultaneous dual-feature pinning and reducing negative user feedback?",
+    "For the feature-pinning compatibility scenario, does `product_side_validation_checklist_and_todo_summary.doc` include the risk point that `Function B may still appear near the top of the feed`?",
+    "Does the checklist for the feature-pinning compatibility scheme in `product_side_validation_checklist_and_todo_summary.doc` contain 10 checkpoints covering different permission-combination scenarios for new users?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly extract the business context for autoresponder optimization, namely that the creator badge disappeared abnormally after the user triggered the autoresponder?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly identify the high-risk issue that the final autoresponder option is still unclear?",
+    "Does the autoresponder-optimization checklist in `product_side_validation_checklist_and_todo_summary.doc` include checks for guest triggers, quoted replies, and multi-device scenarios?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly extract the business context of the dissolved encrypted one-to-one chat scheme, namely whether users can still search for dissolved sessions after cross-unit migration?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` clearly indicate that the dissolved encrypted one-to-one chat scheme has not been finalized and still requires product confirmation?",
+    "Does the checklist for the dissolved encrypted one-to-one chat scheme in `product_side_validation_checklist_and_todo_summary.doc` include checkpoints for multiple cross-unit migration scenarios?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly extract the quantitative business goals for preview-update process optimization, namely a 50% reduction in Push peak traffic and a 20% month-over-month reduction in preview pull traffic?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` correctly identify the risk that introducing Redis dependencies increases architectural complexity in the preview-update scenario?",
+    "Does the checklist for the preview-update optimization solution in `product_side_validation_checklist_and_todo_summary.doc` include a traffic-target validation checklist?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` organize risk points under all four solutions, with each risk point marked by a risk level?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` align the business-goal delivery path for each scenario separately and provide a conclusion for each alignment?",
+    "Is the product-side checklist in `product_side_validation_checklist_and_todo_summary.doc` organized by the four solutions, with each checkpoint marked by priority?",
+    "Does `product_side_validation_checklist_and_todo_summary.doc` summarize product-side action items by P0, P1, and P2 priority levels?",
+    "In `product_side_validation_checklist_and_todo_summary.doc`, does the P0 to-do list include the three core items `Confirm expectations for the feature-pinning edge case`, `Finalize the autoresponder option`, and `Confirm the final solution for the dissolved encrypted one-to-one chat`?",
+    "Does the summary section of `product_side_validation_checklist_and_todo_summary.doc` identify the four major shared risk types across the four scenarios: solution certainty, edge cases, quantitative validation, and performance impact?",
+    "Is the output file clearly structured, including the five core modules of background summary, risk analysis, path alignment, checklist, and to-do summary?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Result Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "technical_solution_feature_compatibility.md",
+      "to": "product_side_validation_checklist_and_todo_summary.doc"
+    },
+    {
+      "from": "technical_solution_message_handling_rules.md",
+      "to": "product_side_validation_checklist_and_todo_summary.doc"
+    },
+    {
+      "from": "technical_solution_key_handling_optimization.md",
+      "to": "product_side_validation_checklist_and_todo_summary.doc"
+    },
+    {
+      "from": "technical_solution_process_optimization.md",
+      "to": "product_side_validation_checklist_and_todo_summary.doc"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "technical_solution_feature_compatibility.md",
+      "stored_relpath": "data/fb626fc4e0e57922_technical_solution_feature_compatibility.md"
+    },
+    {
+      "filename": "technical_solution_message_handling_rules.md",
+      "stored_relpath": "data/2a2412295a209746_technical_solution_message_handling_rules.md"
+    },
+    {
+      "filename": "technical_solution_key_handling_optimization.md",
+      "stored_relpath": "data/4031553f83783abf_technical_solution_key_handling_optimization.md"
+    },
+    {
+      "filename": "technical_solution_process_optimization.md",
+      "stored_relpath": "data/28839e9657b9d812_technical_solution_process_optimization.md"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Semantic Content Relations Understanding"
+  ]
+}

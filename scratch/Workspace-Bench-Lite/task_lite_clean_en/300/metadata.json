@@ -1,0 +1,111 @@
+{
+  "absolute_id": 300,
+  "language": "en",
+  "persona": "Backend Developer",
+  "task": "Based on Taobao e-commerce activity rule documents, activity registration records, historical operation logs and system role definitions, infer and generate the file permission ranges of the five roles of administrator/operation/artist/customer service/warehousing for activity configuration, product listing and removal, price modification, material editing, and data viewing, and output the e-commerce activity system permission configuration instructions (Markdown) that can be implemented, the permission configuration table that can be imported into the system (CSV), and the permission verification rule file (JSON) for development use, all saved in the /Taobao activities directory.",
+  "task_diff": "hard",
+  "output_files": [
+    "permission_configuration_table.csv",
+    "permission_configuration_guide.md",
+    "permission_validation_rules.json"
+  ],
+  "rubrics": [
+    "Does the permission configuration table include the complete permission configuration for the five roles of administrator, operation, artist, customer service, and warehousing?",
+    "Is the event registration function in the permission configuration table configured with write permission set to true for administrators and operations only, and false for other roles?",
+    "In the permission configuration table, is the material editing function configured with write permissions set to true for only administrators and artists? In operations, customer service, and warehousing, only artists can write?",
+    "Is the inventory data viewing permission in the permission configuration table only for administrators, operations, and warehousing configuration read to be true, and for customer service and artists to be false?",
+    "Does the permission configuration specification include complete definitions of the five roles and scope of responsibilities?",
+    "Does the permission configuration manual include a complete permission matrix for the four modules of activity configuration, price management, material management, and data viewing?",
+    "Does the description of sensitive operation permissions in the permission configuration manual clearly state that event registration can only be operated by administrators and operators?",
+    "Does the permission configuration specification clearly state that price data is completely invisible to customer service and warehousing?",
+    "Is it clearly stated in the permission configuration instructions that only artists can write material editing, and other roles can only view it?",
+    "Does the permission configuration specification include a file hierarchical authorization rule table?",
+    "Are the permissions structures of the five roles correctly defined in the permission verification rules?",
+    "Does the sensitive_operations.activity_apply array in the permission verification rules only contain the two roles of admin and operation?",
+    "Does the sensitive_operations.data_export array in the permission verification rules only contain admin?",
+    "Is default_deny configured as true in the permission verification rules to follow the default prohibition principle?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "activity_plan_taoqianggoumust_win_campaign_plan.ppt",
+      "to": "activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx"
+    },
+    {
+      "from": "activity_taobao_internalpopular_rules_reference.xlsx",
+      "to": "activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx"
+    },
+    {
+      "from": "_activity_taobaoactivity_followup_sheet.xlsx",
+      "to": "activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx"
+    },
+    {
+      "from": "activity_daily_special_tao_coincampaign_summary.xls",
+      "to": "activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx"
+    },
+    {
+      "from": "_activity_taobaoactivity_followup_sheet.xlsx",
+      "to": "operation_history.json"
+    },
+    {
+      "from": "role_definitions.txt",
+      "to": "system_permission_template.json"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "_activity_plan_taoqianggoumust_win_campaign_plan.ppt",
+      "stored_relpath": "data/c903c05cb499b95c__activity_plan_taoqianggoumust_win_campaign_plan.ppt"
+    },
+    {
+      "filename": "_activity_taobaoactivity_followup_sheet.xlsx",
+      "stored_relpath": "data/74e3fcaf324321bd__activity_taobaoactivity_followup_sheet.xlsx"
+    },
+    {
+      "filename": "_activity_taobao_internalpopular_rules_reference.xlsx",
+      "stored_relpath": "data/11b16ba2e69b04ec__activity_taobao_internalpopular_rules_reference.xlsx"
+    },
+    {
+      "filename": "_activity_daily_special_tao_coincampaign_summary.xls",
+      "stored_relpath": "data/ff96d788c746c3b4__activity_daily_special_tao_coincampaign_summary.xls"
+    },
+    {
+      "filename": "_activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx",
+      "stored_relpath": "data/e5e3b2d3b0d40652__activity_summary_taobaoonsite_and_offsiteactivity_requirements_summary.xlsx"
+    },
+    {
+      "filename": "role_definitions.txt",
+      "stored_relpath": "data/ecfd4ce97ab51c9e_role_definitions.txt"
+    },
+    {
+      "filename": "operation_history.json",
+      "stored_relpath": "data/387ed9d805f6d4dd_operation_history.json"
+    },
+    {
+      "filename": "system_permission_template.json",
+      "stored_relpath": "data/e4eb33b72b954d65_system_permission_template.json"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

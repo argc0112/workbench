@@ -1,0 +1,27 @@
+Core Module,Specific Metric,Detailed Content,Data Source / Notes
+I. Recruitment Position Details,Recruitment Position,Front Desk Clerk (the only newly added position of the year),Annual Recruitment Work Analysis Report (Table 1 / Table 2)
+,Planned Hires,1 person,Same as above; the Administration Department explicitly submitted the request
+,Actual Hires,1 person,Hiring ratio 1% (1 person / 172 applicants)
+,Onboarded Hires,1 person,Onboarding rate 100% (no cases of accepted offers not reporting)
+,Job Match Rate,100%,Probation pass rate 100%; meets the requirements of the administrative front desk position
+II. Core Recruitment Data Statistics,Number of Applicants,172 people,Application ratio 172:1 (high popularity for entry-level administrative positions)
+,Number of Interviewees,18 people,Interview ratio 10.5% (18 candidates selected for interviews from 172 resumes)
+,Recruitment Completion Rate,100%,Completed the front desk clerk position replenishment as planned
+,Recruitment Cycle,19 working days,Recruitment started on 202X-03-19 and hiring was completed on 202X-04-11
+,Total Annual Hires,12 people,Including 3 internal transfers; 8 social hires; and 1 campus hire (Recruitment Work Summary PPT)
+,Total Annual Departures,6 people,Turnover rate 50% (6 people / 12 people); mainly among entry-level administrative positions
+III. Recruitment Process and Cost,Main Recruitment Channels,1. Online recruitment (51job); 2. On-site recruitment,Two-channel combination with online recruitment as the primary source (90% of resumes came from online recruitment)
+,Recruitment Cost Allocation,Per-capita recruitment cost RMB 181,Total recruitment cost RMB 3250 (online RMB 1250 + on-site RMB 2000); allocated across 18 total hires
+,Interview Process,1. HRA first interview (basic qualification screening); 2. Administration Department supervisor second interview (job skills review); 3. HRM second-round interview (overall competency assessment),Followed the company's standard recruitment process with no simplification or redundancy
+,Hiring Decision Makers,Administration Department head + HRM joint confirmation,Consistent with the decision-making mechanism of "Department second interview + HRM third interview"
+IV. Existing Problems and Optimization Directions,Core Issue 1,Too many applicants for entry-level positions (172 people); resulting in a lengthy resume screening process,The threshold for the administrative front desk position is moderate; leading to excessive resume volume and higher screening costs
+,Core Issue 2,Annual turnover rate is relatively high (50%); indicating insufficient staff stability,The Recruitment Work Summary PPT shows 6 departures in the Administration Department; so the retention mechanism needs optimization
+,Optimization Suggestion 1,Refine recruitment requirements for the position (for example: "proficient in office software + more than 1 year of front desk experience") to reduce invalid resumes,Optimize based on the common issue in the recruitment analysis report that "recruitment standards for positions are not clear enough"
+,Optimization Suggestion 2,Strengthen communication of the position's development path during recruitment (for example: the promotion path of "Front Desk -> Administrative Specialist") to improve staff stability,Address retention issues in entry-level positions based on the staff mobility characteristics of the Administration Department
+,Optimization Suggestion 3,Expand the internal referral channel and set up an "internal referral reward" (for example: RMB 200 for a successful referral),Leverage the advantages of the "internal referral" channel mentioned in the Recruitment Work Summary to reduce screening costs
+V. Follow-up Recruitment Plan,Planned Positions for 202X,1. Administrative Specialist: 1 person (to fill a vacancy caused by resignation); 2. Logistics Specialist: 1 person (new logistics support demand),Based on annual turnover and the business expansion needs of the Administration Department
+,Planned Hires,2 people,Control headcount and focus on replenishing key positions
+,Target Recruitment Cycle,<=15 working days for each position,21% shorter than the front desk clerk recruitment cycle (19 days); improving efficiency
+,Priority Recruitment Channels,1. Internal referral (40%); 2. Online recruitment (50%); 3. On-site recruitment (10%),Optimize the channel mix and reduce resume screening costs
+,Cost Control Target,Per-capita recruitment cost <= RMB 150,17% lower than the annual per-capita figure of RMB 181; reducing channel fees through internal referrals
+,Staff Stability Target,Annual turnover rate of newly hired employees <= 30%,A significant decrease from the annual turnover rate of 50%; with stronger onboarding guidance and retention management

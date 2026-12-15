@@ -1,0 +1,100 @@
+{
+  "absolute_id": 340,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Integrate the existing files related to the March employee birthday party and complete the preparation and execution of a well-organized and thoughtful March birthday event, ensuring the activity meets the planning requirements while conveying the company's care for employees. Output it in tabular form.",
+  "task_diff": "medium",
+  "output_files": [
+    "employee-birthday-event-end-to-end-preparation-and-execution-sheet.csv"
+  ],
+  "rubrics": [
+    "Does the table fully cover the three core phases of pre-event preparation, on-site execution, and post-event wrap-up across 20 items, including all key links such as budget approval, birthday-star preference collection, on-site safety control, and event review archiving?",
+    "Does the table integrate the core information from the 4 original documents, including the event goals from the original planning proposal of improving employee communication, strengthening cohesion, and conveying company care, as well as a budget of RMB 200 per person and RMB 1000 total?",
+    "Does the table correctly extract the information of the 4 March birthday employees from the Finance Department shown in the PPT, and incorporate birthday-star entrance, performance appreciation, gift distribution, birthday-star remarks, game session, and group photo into the event flow?",
+    "Does the table include the three core items from the event notice poster: customized sweet cake, mystery birthday gifts, and fun interactive games?",
+    "Does the output table have a clear standardized structure with the 9 columns of serial number, event phase, time node, core item, execution details, owner, required materials, warm-care design, and risk contingency plan?",
+    "Is the full event process arranged in chronological order from 1 week before the event to 5 days after the event, following the standard logic of plan approval -> requirement collection -> preparation landing -> on-site execution -> wrap-up review, with smooth connections between links?",
+    "On March 22, is the event sequence correctly arranged in time order as assemble and depart -> arrive at cinema -> watch movie -> move to restaurant -> birthday-star entrance -> performance appreciation -> gift distribution -> birthday-star remarks -> game session -> birthday dinner -> group photo -> return trip, without any inversion?",
+    "Are all links clearly assigned to responsible persons, with administration/logistics mainly responsible for pre-event preparation and the team leader mainly responsible for on-site execution, consistent with the original requirement of unified team leader management?",
+    "Does it clearly require a dedicated birthday blessing card for each birthday employee, and does the card content include the core caring phrase `thank you for the effort you have contributed to the company`?",
+    "Does it clearly specify that the event time is March 22, 2034, from 16:30 to 20:00, and that the event format is nearby cinema viewing plus birthday dinner, consistent with the planning proposal?",
+    "Does it clearly define the team leader's four responsibilities: 1. photographing and recording the event process; 2. organizing and planning event content; 3. ensuring safe and orderly event execution; 4. handling post-event report, summary, and reimbursement?",
+    "Does the warm-care design column provide corresponding care designs for every link, reflecting the company's warmth toward employees, such as confirming dietary restrictions in advance, preparing personalized cards, and sending commemorative photos?",
+    "Is each link equipped with a corresponding contingency plan to handle possible incidents such as vehicle failure, approval delay, or birthday employee absence?",
+    "After the event ends, does it clearly require the team leader to complete the event summary report within 3 days and submit it to the labor union for archiving, in line with the planning proposal?",
+    "Does it clearly require completion of the reimbursement process within 5 days after the event, including organizing receipts and expense details?",
+    "Is the table structure highly reusable and directly adaptable to other monthly employee birthday events by only adjusting the event theme, time, birthday list, and booking details, without reconstructing the overall structure?",
+    "Does it leave sufficient room for optimization and adjustment so that event sequence, format, and budget allocation can be flexibly adjusted according to employee feedback, company budget changes, and event scale?",
+    "Does the materials list include the essential items of customized cake, mystery birthday gifts, birthday blessing cards, snacks, and drinks, without missing key supplies?",
+    "Does the venue booking include the three parts of business vehicle, cinema session, and 5th-floor restaurant, with confirmation requirements specified for each part?",
+    "Does the game session clearly specify the rule that the birthday employee draws a prompt to perform and everyone else guesses, consistent with the PPT template?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "7-birthday-event-planning-proposal.xlsx",
+      "to": "4-employee-PPTtemplate.pptx"
+    },
+    {
+      "from": "7-birthday-event-planning-proposal.xlsx",
+      "to": "1-employee-birthday-event-notice-poster.docx"
+    },
+    {
+      "from": "7-birthday-event-planning-proposal.xlsx",
+      "to": "2-employee-birthday-greeting-card.docx"
+    },
+    {
+      "from": "4-employee-PPTtemplate.pptx",
+      "to": "1-employee-birthday-event-notice-poster.docx"
+    },
+    {
+      "from": "4-employee-PPTtemplate.pptx",
+      "to": "2-employee-birthday-greeting-card.docx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "1-employee-birthday-event-notice-poster.docx",
+      "stored_relpath": "data/9451326c33d2b795_1-employee-birthday-event-notice-poster.docx"
+    },
+    {
+      "filename": "2-employee-birthday-greeting-card.docx",
+      "stored_relpath": "data/eaf13a2474eb0e69_2-employee-birthday-greeting-card.docx"
+    },
+    {
+      "filename": "7-birthday-event-planning-proposal.xlsx",
+      "stored_relpath": "data/f416310ce9f65fdb_7-birthday-event-planning-proposal.xlsx"
+    },
+    {
+      "filename": "4-employee-PPTtemplate.pptx",
+      "stored_relpath": "data/283aeb476bf35176_4-employee-PPTtemplate.pptx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Task-Providing File Utilization",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

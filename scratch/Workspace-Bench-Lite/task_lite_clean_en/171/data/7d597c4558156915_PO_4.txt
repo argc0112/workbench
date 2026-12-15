@@ -1,0 +1,7 @@
+Purchase Order #1004
+Date: 2024-08-01
+Supplier: Supplier 4
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥45000
+Status: Stocked In
+Remarks: Supplementary daily office needs

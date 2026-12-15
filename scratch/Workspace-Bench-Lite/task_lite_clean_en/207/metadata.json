@@ -1,0 +1,95 @@
+{
+  "absolute_id": 207,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Using the General Talent Profile Model workbook, evaluate the four resumes and generate Talent_Evaluation.xlsx on the desktop.",
+  "task_diff": "medium",
+  "output_files": [
+    "Talent_Evaluation.xlsx"
+  ],
+  "rubrics": [
+    "Does Talent_Evaluation.xlsx contain two worksheets named \"Talent Evaluation Results\" and \"Evaluation Criteria Description\"?",
+    "Does the talent evaluation results table include 8 columns: name, educational background, professional skills, practical experience, comprehensive quality, job fit, comprehensive score, and overall evaluation?",
+    "Does the talent evaluation results table contain 4 rows of candidate data for Zhao Siyuan, Zhang Haoran, Wang Jianing, and Li Yuchen?",
+    "Is Zhao Siyuan's overall score 88, and is the graduating school listed as the Oriental College of Beijing University of Chinese Medicine?",
+    "Is Zhang Haoran's overall score 82, and has he won the Excellence Award in the Hospital Ward Rounds Skills Competition?",
+    "Does Wang Jianing have an overall score of 85, is her gender female, and does she hold a Mandarin Level 2-B certificate?",
+    "Is Li Yuchen's overall score 92, is he rated as an \"outstanding intern\", and did he participate in two student societies at the same time?",
+    "In Li Yuchen's education background, is the study period recorded as 2013.09-2018.07?",
+    "Do Zhao Siyuan's internship institutions include Tangshan Second Hospital and Baoding Hospital of Traditional Chinese Medicine?",
+    "Does the evaluation criteria description table list five evaluation dimensions: educational background, professional skills, practical experience, comprehensive quality, and job fit?",
+    "In the evaluation criteria description, are the weights of the five dimensions 20% for educational background, 25% for professional skills, 25% for practical experience, 15% for comprehensive quality, and 15% for job fit?",
+    "Does the comprehensive scoring standard clearly define 85 and above as excellent, and are all four candidates rated excellent at 85 or above?",
+    "Are all four candidates majoring in Traditional Chinese Medicine (Orthopedic TCM Direction)?",
+    "Do all four candidates hold an intermediate vocational qualification in health massage?",
+    "Have all four candidates completed and graduated from a full five-year undergraduate program?",
+    "Does Li Yuchen hold both a Mandarin Level 2-A certificate and a C1 motor vehicle driver's license?",
+    "Is Zhao Siyuan familiar with basic DR, CT, and MRI reading, so as to assist with imaging diagnosis?",
+    "Did Wang Jianing participate in the \"Sanfu Patch\" project for treating winter diseases in summer, taking responsibility for acupoint matching, plaster application, and health education?",
+    "Did Zhang Haoran rotate through orthopedics, acupuncture and moxibustion, internal medicine, and emergency medicine, and is he proficient in dressing changes, suture removal, debridement, and wound dressing?",
+    "Is the Talent_Evaluation.xlsx file correctly formatted and able to open and be read normally?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "Zhao_Siyuan_Resume.docx",
+      "to": "Talent_Evaluation.xlsx"
+    },
+    {
+      "from": "Zhang_Haoran_Resume.docx",
+      "to": "Talent_Evaluation.xlsx"
+    },
+    {
+      "from": "Li_Yuchen_Resume.docx",
+      "to": "Talent_Evaluation.xlsx"
+    },
+    {
+      "from": "Wang_Jianing_Resume.docx",
+      "to": "Talent_Evaluation.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "Zhao_Siyuan_Resume.docx",
+      "stored_relpath": "data/b6587a043148382d_Zhao_Siyuan_Resume.docx"
+    },
+    {
+      "filename": "Zhang_Haoran_Resume.docx",
+      "stored_relpath": "data/5c6df2b2a45aad70_Zhang_Haoran_Resume.docx"
+    },
+    {
+      "filename": "Li_Yuchen_Resume.docx",
+      "stored_relpath": "data/f73d2057470dd5f4_Li_Yuchen_Resume.docx"
+    },
+    {
+      "filename": "Wang_Jianing_Resume.docx",
+      "stored_relpath": "data/aa1e07f51052d198_Wang_Jianing_Resume.docx"
+    }
+  ],
+  "tested_capabilities": [
+    "Workspace Exploration",
+    "Result-Providing Files Utilization",
+    "Semantic Content Relations Understanding"
+  ]
+}

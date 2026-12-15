@@ -1,0 +1,121 @@
+{
+  "absolute_id": 23,
+  "language": "en",
+  "persona": "Logistics Manager",
+  "task": "Conduct a monthly stocktaking exception analysis and optimization for the inventory management module. Create `Inventory_Optimization_Report.txt` by correlating the stocktaking report, the current inventory list, and the inbound/outbound logs, analyzing the causes of inventory anomalies, and proposing improvement recommendations. Save it in the inventory optimization folder under `/budget-management/`.",
+  "task_diff": "hard",
+  "output_files": [
+    "Inventory_Optimization_Report.txt"
+  ],
+  "rubrics": [
+    "Was Inventory_Optimization_Report.txt successfully generated and saved under the /budget-management/inventory-optimization/ directory?",
+    "Does the report state that there are 8 negative-variance items, specifically item 1, item 2, item 4, item 7, item 8, item 9, item 13, and item 14?",
+    "Does the report state that there are 6 positive-variance items, specifically item 3, item 5, item 10, item 11, item 12, and item 15?",
+    "Does the report count the inbound and outbound records from January to February 2024 and clearly state that the total number of records is 20?",
+    "Is the sample proportion in the report within the range of 35%-45%, specifically 40%?",
+    "Does the report clearly count 27 purchase orders pending approval?",
+    "Does the report count 6 approved purchase orders, namely PO #1013, #1006, #1007, #1012, #1005, and #1011?",
+    "Does the report clearly count 3 inbound purchase orders, namely PO #1004, #1001, and #1002?",
+    "Does the report include inventory change amount data for each month from February through December 2024, with specific values for each month?",
+    "Is the inventory change amount for February 2024 clearly marked as ¥7,025,491?",
+    "Does the report clearly identify and describe the specific issue of confusion between inbound and outbound dates?",
+    "Does the report identify procurement management issues caused by the excessive number of pending purchase orders, and explain their impact?",
+    "Does the report identify inventory management deficiencies caused by unclear item codes identified only as \"item X\"?",
+    "Does the report provide at least 10 specific improvement suggestions, each with a clear description?",
+    "Does the report include specific recommendations for establishing a safe-stock early warning mechanism and describe its key elements?",
+    "Does the report include specific recommendations for optimizing the procurement approval process, such as tiered approval or electronic approval?",
+    "Does the report include specific recommendations for recounting or repeated stocktaking mechanisms, and specify the frequency or conditions for recounting?",
+    "Does the report include specific recommendations for optimizing supplier management and mention management measures for the 5 existing suppliers?",
+    "Does the report include specific recommendations for turnover analysis or ABC classification management, and describe the classification criteria or analytical method?",
+    "Does the report include a phased implementation plan with at least 3 stages, clearly distinguishing emergency rectification, system building, and continuous optimization?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "stocktaking-report.txt",
+      "to": "supplier-list.csv"
+    },
+    {
+      "from": "stocktaking-report.txt",
+      "to": "2024.txt"
+    },
+    {
+      "from": "stocktaking-report.txt",
+      "to": "purchase-order.txt"
+    },
+    {
+      "from": "stocktaking-report.txt",
+      "to": "logistics-statistics-table.csv"
+    },
+    {
+      "from": "stocktaking-report.txt",
+      "to": "Inventory_Optimization_Report.txt"
+    },
+    {
+      "from": "logistics-statistics-table.csv",
+      "to": "Inventory_Optimization_Report.txt"
+    },
+    {
+      "from": "purchase-order.txt",
+      "to": "Inventory_Optimization_Report.txt"
+    },
+    {
+      "from": "2024.txt",
+      "to": "Inventory_Optimization_Report.txt"
+    },
+    {
+      "from": "supplier-list.csv",
+      "to": "Inventory_Optimization_Report.txt"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "supplier-list.csv",
+      "stored_relpath": "data/8dd5e3add2b7cad5_supplier-list.csv"
+    },
+    {
+      "filename": "stocktaking-report.txt",
+      "stored_relpath": "data/2b05ab1a8b43e77c_stocktaking-report.txt"
+    },
+    {
+      "filename": "2024.txt",
+      "stored_relpath": "data/f31cc84953d1eed2_2024.txt"
+    },
+    {
+      "filename": "purchase-order.txt",
+      "stored_relpath": "data/fea8fcdaba98657f_purchase-order.txt"
+    },
+    {
+      "filename": "logistics-statistics-table.csv",
+      "stored_relpath": "data/f16f6c980f1defbe_logistics-statistics-table.csv"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}

@@ -1,0 +1,42 @@
+================================================================================
+                        Logistics Position File Management System
+================================================================================
+
+[System Overview]
+This file management directory simulates the file system of a real corporate logistics department, containing 448 files distributed across
+18 major work areas, fully demonstrating the diversity and complexity of logistics work.
+
+[Main Functional Areas]
+
+8. Fleet Management (37 files)
+   - Vehicle Information: Detailed information on company fleet vehicles
+   - Fuel Records: Vehicle refueling expense records
+   - Maintenance: Vehicle maintenance and repair records
+   - Dispatch Orders: Vehicle usage and dispatch records
+   Objective: Standardize fleet management and reduce operating costs
+
+9. Warehouse Management (56 files)
+   - Warehouse Distribution: Warehouse layout and storage location descriptions
+   - Storage Location Management: Storage location allocation and coding
+   - Temperature and Humidity Monitoring: Warehouse environment monitoring data
+   - Safety Inspections: Warehouse safety inspection records
+   Objective: Ensure safe and standardized warehouse operations
+
+10. Contract Management (15 files)
+    - Supplier Contracts: Procurement contracts
+    - Service Contracts: Various service contracts
+    - Framework Agreements: Long-term framework agreements
+    - Contract Archive: Completed contract archives
+    Objective: Standardize contract management and protect corporate interests
+
+11. Supplier Management (39 files)
+    - Supplier Profiles: Detailed supplier information repository
+    - Evaluation Records: Supplier performance evaluations
+    - Settlement Documents: Settlement vouchers with suppliers
+    Objective: Optimize the supplier system and ensure stable supply
+
+12. Material Requests (35 files)
+    - Pending Approval: Material requests awaiting approval
+    - Approved: Approved request forms
+    - Issued: Materials that have been distributed
+    Objective: Standardize the material request process

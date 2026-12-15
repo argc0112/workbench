@@ -1,0 +1,73 @@
+{
+  "absolute_id": 281,
+  "language": "en",
+  "persona": "Researcher",
+  "task": "From the full text of Kaima's 2021 annual statement, locate discrete chapters such as \"Operational Discussion and Analysis\", \"Consolidated Income Statement and Notes\", \"Subsidiary Operational Information\", \"Risk Alerts\", \"Production and Marketing Data Disclosure\" (need to identify chapter relevance through semantic correlation, rather than relying on explicit catalogues), complete the following analysis and generate a report: Revenue Structure Analysis: Extract the revenue proportion of each product/business line, regional revenue distribution, Cite the income statement data and the notes, embed the business line description text; interpret the production and marketing data: collate the production, sales, and inventory data of the main products, combine the analysis of the matching degree of production and marketing in the \"business discussion\", and verify the production and marketing logic through contextual correlation (corresponding to time and product model); profit and loss of subsidiaries: extract the revenue and net profit of the core subsidiaries from the \"long-term equity investment\" and \"subsidiary situation\" chapters, and analyze the profit/loss of subsidiaries to the parent company as a whole. Impact of performance; Risk assessment: classify and sort out market risk, operational risk, financial risk, related revenue decline, cash flow shortage and other data to form risk conduction analysis; Comprehensive conclusion generation: derive new knowledge based on the above analysis (such as \"revenue depends on heavy-duty vehicle business, and the decline in sales of this business causes overall revenue pressure\"), and finally form a structured and fully supported Markdown format analysis report, which is archived on the designated desktop.",
+  "task_diff": "medium",
+  "output_files": [
+    "kaima_b2021annualoperations_in_depthanalysisreport.md.md"
+  ],
+  "rubrics": [
+    "Is the report file saved in Markdown format with a clear multi-level header structure (at least 5 + first-level headers)?",
+    "Is the total operating income disclosed in the report for 2021 3987,968,708.00 yuan (about 3.988 billion yuan), and is the attributable net profit - 178,151,998.89 yuan?",
+    "Does the report accurately list the operating income of trucks, internal combustion engines, trade and other three major products as 3.109 billion yuan, 718 million yuan and 205 million yuan, respectively?",
+    "Does the report accurately calculate that truck revenue accounts for 80.73% and internal combustion engine accounts for 18.62%?",
+    "Does the production and sales data section accurately list the output of trucks: 69,619 units, sales: 68,729 units, inventory: 4,783 units, the output of internal combustion engines: 265,839 units, sales: 253,277 units, and inventory: 56,129 units?",
+    "Does the production and marketing analysis part calculate that the production and sales rate of trucks is 98.72%, and the production and sales rate of internal combustion engines is 95.27%?",
+    "In the overall vehicle sales structure, is it accurate to list 640 units (-57.30% year-on-year), 26855 units of light trucks (-21.48% year-on-year), and 41234 units of micro cards (+51.43% year-on-year)?",
+    "Does the subsidiary part accurately list the net profit of Shandong Kaima Automobile - 83.43 million yuan, Huayuan Laidong - 73.5 million yuan, Wuxi Kaima + 10.6 million yuan, Nanchang Kaima - 33.27 million yuan?",
+    "Does the subsidiary analysis section point out that 3 of the four core subsidiaries have losses, with a total loss of 19.02 million yuan, and only 1 is profitable?",
+    "Does the subsidiary analysis part indicate that the net loss of the core subsidiary is about 180 million yuan, which is basically consistent with the parent company's attributable net profit of -178 million yuan?",
+    "Is the risk classification part clearly divided into three categories: market risk, operational risk, and financial risk?",
+    "Did the risk assessment mention the risk of an inventory backlog of 56,129 internal combustion engines at the end of the period, accounting for 22.16% of annual sales?",
+    "Was it mentioned in the risk assessment that the net operating cash flow in 2021 was 251 million yuan, and monetary funds decreased by 288 million yuan from the previous year, a decrease of 35.21%?",
+    "Does the risk conduction analysis tease out a complete conduction path from downward market demand to operating losses to cash flow constraints?",
+    "Does the comprehensive conclusion section point out that the company's revenue is 80.73% dependent on the trucking business, and the single product structure has a weak ability to resist risks?",
+    "Does the report include a data traceability section at the end of the report to clarify each data source?",
+    "Does the report show revenue data by quarter, indicating that revenue in the fourth quarter was only 57% of the second quarter, indicating weak demand in the second half of the year?",
+    "Does the report state that Nanchang Kaima has a net asset of -12.2 million yuan, is insolvent, and is a non-performing asset?",
+    "Does the report mention a total of 997 million yuan in restricted assets, including 386 million yuan in financing margin and 48 million yuan in frozen funds?",
+    "Is the analysis logic consistent, such as the mismatch between the production and sales of internal combustion engines and the logic of the loss of the subsidiary Huayuanlai Dynamics?",
+    "Does the report fully cover the five required modules of revenue structure analysis, production and marketing data interpretation, profit and loss combing of subsidiaries, risk assessment, and comprehensive conclusion generation?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Outcome Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "kaima_b_2021_annualannual_report.xlsx",
+      "to": "kaima_b2021annualoperations_in_depthanalysisreport.md.md"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "kaima_b_2021_annualannual_report.xlsx",
+      "stored_relpath": "data/5def9abaa38d55b8_kaima_b_2021_annualannual_report.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Lineage Tracing",
+    "Semantic Content Relations Understanding"
+  ]
+}

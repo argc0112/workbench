@@ -1,0 +1,295 @@
+# Purchase Order Summary
+Purchase Order No.: PO-2024-019
+Date: 2024-01-14
+Supplier: Supplier 5
+Items: Mixed office supplies
+Amount: ¥29000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-017
+Date: 2024-01-01
+Supplier: Supplier 3
+Items: Mixed office supplies
+Amount: ¥27000
+Status: Pending Approval
+
+Purchase Order #1013
+Date: 2024-01-28
+Supplier: Supplier 4
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥32000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1004
+Date: 2024-08-01
+Supplier: Supplier 4
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥45000
+Status: Stocked In
+Remarks: Supplement for routine office needs
+
+Purchase Order #1008
+Date: 2024-07-05
+Supplier: Supplier 15
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥55000
+Status: Pending Approval
+Remarks: Supplement for routine office needs
+
+Purchase Order No.: PO-2024-036
+Date: 2024-01-28
+Supplier: Supplier 7
+Items: Mixed office supplies
+Amount: ¥46000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-020
+Date: 2024-01-17
+Supplier: Supplier 6
+Items: Mixed office supplies
+Amount: ¥30000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-038
+Date: 2024-01-27
+Supplier: Supplier 9
+Items: Mixed office supplies
+Amount: ¥48000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-024
+Date: 2024-01-17
+Supplier: Supplier 10
+Items: Mixed office supplies
+Amount: ¥34000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-026
+Date: 2024-01-21
+Supplier: Supplier 12
+Items: Mixed office supplies
+Amount: ¥36000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-023
+Date: 2024-01-09
+Supplier: Supplier 9
+Items: Mixed office supplies
+Amount: ¥33000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-037
+Date: 2024-01-01
+Supplier: Supplier 8
+Items: Mixed office supplies
+Amount: ¥47000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-025
+Date: 2024-01-08
+Supplier: Supplier 11
+Items: Mixed office supplies
+Amount: ¥35000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-030
+Date: 2024-01-26
+Supplier: Supplier 1
+Items: Mixed office supplies
+Amount: ¥40000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-016
+Date: 2024-01-21
+Supplier: Supplier 2
+Items: Mixed office supplies
+Amount: ¥26000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-029
+Date: 2024-01-08
+Supplier: Supplier 15
+Items: Mixed office supplies
+Amount: ¥39000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-033
+Date: 2024-01-13
+Supplier: Supplier 4
+Items: Mixed office supplies
+Amount: ¥43000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-028
+Date: 2024-01-06
+Supplier: Supplier 14
+Items: Mixed office supplies
+Amount: ¥38000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-034
+Date: 2024-01-05
+Supplier: Supplier 5
+Items: Mixed office supplies
+Amount: ¥44000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-035
+Date: 2024-01-16
+Supplier: Supplier 6
+Items: Mixed office supplies
+Amount: ¥45000
+Status: Pending Approval
+
+Purchase Order #1003
+Date: 2024-03-18
+Supplier: Supplier 11
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥45000
+Status: Pending Approval
+Remarks: Supplement for routine office needs
+
+Purchase Order #1009
+Date: 2024-11-10
+Supplier: Supplier 12
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥27000
+Status: Pending Approval
+Remarks: Supplement for routine office needs
+
+Purchase Order No.: PO-2024-032
+Date: 2024-01-10
+Supplier: Supplier 3
+Items: Mixed office supplies
+Amount: ¥42000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-039
+Date: 2024-01-11
+Supplier: Supplier 10
+Items: Mixed office supplies
+Amount: ¥49000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-040
+Date: 2024-01-11
+Supplier: Supplier 11
+Items: Mixed office supplies
+Amount: ¥50000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-022
+Date: 2024-01-11
+Supplier: Supplier 8
+Items: Mixed office supplies
+Amount: ¥32000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-021
+Date: 2024-01-25
+Supplier: Supplier 7
+Items: Mixed office supplies
+Amount: ¥31000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-031
+Date: 2024-01-19
+Supplier: Supplier 2
+Items: Mixed office supplies
+Amount: ¥41000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-027
+Date: 2024-01-09
+Supplier: Supplier 13
+Items: Mixed office supplies
+Amount: ¥37000
+Status: Pending Approval
+
+Purchase Order No.: PO-2024-018
+Date: 2024-01-03
+Supplier: Supplier 4
+Items: Mixed office supplies
+Amount: ¥28000
+Status: Pending Approval
+
+Purchase Order #1006
+Date: 2024-10-28
+Supplier: Supplier 9
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥20000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1014
+Date: 2024-06-12
+Supplier: Supplier 17
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥56000
+Status: Pending Approval
+Remarks: Supplement for routine office needs
+
+Purchase Order #1010
+Date: 2024-10-05
+Supplier: Supplier 8
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥20000
+Status: Procured
+Remarks: Supplement for routine office needs
+
+Purchase Order #1001
+Date: 2024-05-22
+Supplier: Supplier 7
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥37000
+Status: Stocked In
+Remarks: Supplement for routine office needs
+
+Purchase Order #1007
+Date: 2024-08-26
+Supplier: Supplier 17
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥20000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1012
+Date: 2024-08-21
+Supplier: Supplier 12
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥38000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1005
+Date: 2024-10-12
+Supplier: Supplier 19
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥10000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1011
+Date: 2024-01-22
+Supplier: Supplier 13
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥11000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1015
+Date: 2024-05-03
+Supplier: Supplier 4
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥58000
+Status: Approved
+Remarks: Supplement for routine office needs
+
+Purchase Order #1002
+Date: 2024-04-10
+Supplier: Supplier 2
+Items: Office equipment, furniture, tools, etc.
+Amount: ¥16000
+Status: Stocked In
+Remarks: Supplement for routine office needs

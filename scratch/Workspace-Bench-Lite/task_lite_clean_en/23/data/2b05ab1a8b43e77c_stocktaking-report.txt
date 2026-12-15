@@ -1,0 +1,125 @@
+Stocktaking Report #14
+Date: 2024-01-14
+Stocktaking Area: Area A-14
+Item Name: Item 14
+Stock Quantity: 537
+Book Quantity: 374
+Variance: -17
+Stocktaker: Employee 5
+
+Stocktaking Report #4
+Date: 2024-01-04
+Stocktaking Area: Area A-4
+Item Name: Item 4
+Stock Quantity: 570
+Book Quantity: 202
+Variance: -13
+Stocktaker: Employee 5
+
+Stocktaking Report #10
+Date: 2024-01-10
+Stocktaking Area: Area A-10
+Item Name: Item 10
+Stock Quantity: 520
+Book Quantity: 444
+Variance: 8
+Stocktaker: Employee 1
+
+Stocktaking Report #9
+Date: 2024-01-09
+Stocktaking Area: Area A-9
+Item Name: Item 9
+Stock Quantity: 340
+Book Quantity: 341
+Variance: -13
+Stocktaker: Employee 10
+
+Stocktaking Report #2
+Date: 2024-01-02
+Stocktaking Area: Area A-2
+Item Name: Item 2
+Stock Quantity: 419
+Book Quantity: 500
+Variance: -22
+Stocktaker: Employee 3
+
+Stocktaking Report #3
+Date: 2024-01-03
+Stocktaking Area: Area A-3
+Item Name: Item 3
+Stock Quantity: 389
+Book Quantity: 369
+Variance: 15
+Stocktaker: Employee 4
+
+Stocktaking Report #15
+Date: 2024-01-15
+Stocktaking Area: Area A-15
+Item Name: Item 15
+Stock Quantity: 310
+Book Quantity: 125
+Variance: 7
+Stocktaker: Employee 6
+
+Stocktaking Report #13
+Date: 2024-01-13
+Stocktaking Area: Area A-13
+Item Name: Item 13
+Stock Quantity: 293
+Book Quantity: 212
+Variance: -4
+Stocktaker: Employee 4
+
+Stocktaking Report #8
+Date: 2024-01-08
+Stocktaking Area: Area A-8
+Item Name: Item 8
+Stock Quantity: 404
+Book Quantity: 212
+Variance: -7
+Stocktaker: Employee 9
+
+Stocktaking Report #5
+Date: 2024-01-05
+Stocktaking Area: Area A-5
+Item Name: Item 5
+Stock Quantity: 223
+Book Quantity: 588
+Variance: 7
+Stocktaker: Employee 6
+
+Stocktaking Report #12
+Date: 2024-01-12
+Stocktaking Area: Area A-12
+Item Name: Item 12
+Stock Quantity: 102
+Book Quantity: 277
+Variance: 20
+Stocktaker: Employee 3
+
+Stocktaking Report #11
+Date: 2024-01-11
+Stocktaking Area: Area A-11
+Item Name: Item 11
+Stock Quantity: 101
+Book Quantity: 170
+Variance: 13
+Stocktaker: Employee 2
+
+Stocktaking Report #7
+Date: 2024-01-07
+Stocktaking Area: Area A-7
+Item Name: Item 7
+Stock Quantity: 368
+Book Quantity: 167
+Variance: -20
+Stocktaker: Employee 8
+
+Stocktaking Report #1
+Date: 2024-01-01
+Stocktaking Area: Area A-1
+Item Name: Item 1
+Stock Quantity: 277
+Book Quantity: 335
+Variance: -13
+Stocktaker: Employee 2

@@ -1,0 +1,114 @@
+{
+  "absolute_id": 380,
+  "language": "cn",
+  "persona": "Operations Manager",
+  "task": "任务描述：编制“志愿者协会年度效益分析与未来规划”演示文稿。给出以下文件：\n• 年度活动照片集（activity_photos/）：包含各场次活动代表性照片（用于展示现场）\n• 效益趋势表格（impact_chart.csv）：显示年度服务总时长、受众人数等关键指标的变化\n• 志愿者反馈词云图（feedback_wordcloud.png）：展示高频建议关键词\n• 未来规划草案（future_plan.md）：含重点项目、预期目标、资源需求\n• 招新岗位示意图（recruitment_poster.png）：含岗位名称、拟招人数、技能要求\n从上述文件中提取关键信息，整合生成PPT演示文稿 Volunteer_Annual_Review.pptx，内容需包含年度活动风采展示、效益分析（配趋势图）、未来规划、招新方向（配招新图）。并储存到 /志愿者活动/ 目录下，要求图片精美，重点突出年度成果和招募吸引力。",
+  "task_diff": "中等（步骤不超过10步且包含协同类型2）",
+  "output_files": [
+    "Volunteer_Annual_Review.pptx"
+  ],
+  "rubrics": [
+    "Volunteer_Annual_Review.pptx文件是否可正常打开且不损坏？",
+    "PPT文件是否包含标题幻灯片且标题为\"志愿者协会 年度效益分析与未来规划\"？",
+    "PPT是否包含\"年度活动风采展示\"章节幻灯片？",
+    "年度活动风采展示幻灯片是否包含总覆盖人群、总互动量、新增关注、互动率这四项关键数据？",
+    "总覆盖人群数值是否为87,170,000？",
+    "新增关注数值是否为2,070,100？",
+    "互动率是否显示为3.51%？",
+    "PPT是否包含\"年度效益分析\"章节幻灯片？",
+    "年度效益分析幻灯片是否包含市场规模318990B、年增长率6%、复合年增长率11%这三个核心指标？",
+    "PPT是否包含\"志愿者反馈分析\"章节幻灯片？",
+    "志愿者反馈分析中是否显示总反馈数为1,234，且产品特征占比28.8%、用户体验占比22.5%？",
+    "志愿者反馈分析是否列出三条主要改进建议：优先开发暗色模式(Q2 2026)、优化页面加载速度、增加更多支付选项？",
+    "PPT是否包含\"未来规划\"章节幻灯片？",
+    "未来规划幻灯片是否包含市场扩张、产品创新、客户成功、团队发展这四个战略目标？",
+    "未来规划是否列出财务目标：2024年$10M、2025年$15M、2026年$25M？",
+    "未来规划是否说明规划周期为2024-2026？",
+    "PPT是否包含\"招新方向与培训体系\"章节幻灯片？",
+    "招新方向幻灯片是否说明课程时长为4小时，格式为在线互动课程？",
+    "招新方向幻灯片是否列出四个学习目标：理解现代营销运营、实施最佳实践、有效使用营销工具、衡量和优化绩效？",
+    "招新方向幻灯片是否列出四节课的时间分配：每节课均为60分钟？",
+    "PPT是否包含结束幻灯片显示\"感谢您的关注\"？",
+    "PPT总页数是否不少于6页？",
+    "PPT中文字排版是否清晰，各级标题字号区分合理？",
+    "是否从所有5个数据源中正确提取了关键信息？",
+    "PPT内容是否重点突出年度成果和招募吸引力？"
+  ],
+  "rubric_types": [
+    "基础评估",
+    "基础评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "结果评估",
+    "基础评估",
+    "结果评估",
+    "过程评估",
+    "结果评估",
+    "过程评估",
+    "基础评估",
+    "基础评估",
+    "过程评估",
+    "过程评估",
+    "结果评估"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "strategic_plan_1.md",
+      "to": "Volunteer_Annual_Review.pptx"
+    },
+    {
+      "from": "training_module_1.md",
+      "to": "Volunteer_Annual_Review.pptx"
+    },
+    {
+      "from": "post_1.json",
+      "to": "Volunteer_Annual_Review.pptx"
+    },
+    {
+      "from": "user_feedback_category_202601.md",
+      "to": "Volunteer_Annual_Review.pptx"
+    },
+    {
+      "from": "market_analysis_1.json",
+      "to": "Volunteer_Annual_Review.pptx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "strategic_plan_1.md",
+      "stored_relpath": "data/00b4f7ef3a273082_strategic_plan_1.md"
+    },
+    {
+      "filename": "training_module_1.md",
+      "stored_relpath": "data/209560f4d4ea2256_training_module_1.md"
+    },
+    {
+      "filename": "post_1.json",
+      "stored_relpath": "data/3825dafd3a9bc749_post_1.json"
+    },
+    {
+      "filename": "user_feedback_category_202601.md",
+      "stored_relpath": "data/7184739240b75897_user_feedback_category_202601.md"
+    },
+    {
+      "filename": "market_analysis_1.json",
+      "stored_relpath": "data/cf30e910daa0e03b_market_analysis_1.json"
+    }
+  ],
+  "tested_capabilities": [
+    "Task-Providing File Utilization",
+    "Result-Providing Files Utilization",
+    "Lineage Tracing",
+    "Heterogeneous File Understanding"
+  ]
+}

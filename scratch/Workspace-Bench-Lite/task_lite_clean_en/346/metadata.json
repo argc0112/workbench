@@ -1,0 +1,95 @@
+{
+  "absolute_id": 346,
+  "language": "en",
+  "persona": "Operations Manager",
+  "task": "Based on the existing fixed-asset management files, complete the application process for scrapping fixed assets, update the fixed-asset ledger, and sort out expired items to produce a summary reminder, then consolidate everything into a table file.",
+  "task_diff": "medium",
+  "output_files": [
+    "fixed-assets-end-to-end-management-closed-loop-table.csv"
+  ],
+  "rubrics": [
+    "Does the output table contain all 3 scrap-asset records, namely asset 01 (XZ**04), asset 06 (XZ**09), and asset 12 (XZ**15)?",
+    "For scrap asset 01 (XZ**04), is the owning department Sales Department, the quantity 5, the unit price RMB 420, and the total price RMB 2100?",
+    "For all scrap assets in the output table, is the scrap reason uniformly filled in as \"reached the end of its service life and can no longer meet office-performance needs\"?",
+    "Are the applicant departments for the scrap assets respectively Sales Department, Production Department, and General Affairs Department, consistent with the original owning-department information?",
+    "Is the application date for the scrap assets filled in as the current date (2026-04-07)?",
+    "Does the output table contain 5 expired-item reminder records, namely item 1 through item 5?",
+    "For item 1, is the expiration date marked as 2024-11-07, with the reminder note \"expired, please handle promptly\"?",
+    "For items 2-5, are all four items marked with the note \"stock-in date and production date are missing, expiration date cannot be determined, please follow up\"?",
+    "In the ledger update information, is the updated quantity of scrap assets shown as 3?",
+    "Is the updated total net value of the scrap assets calculated correctly as RMB 4767 (2100+372+2295)?",
+    "Does the output table contain both an independent section for fixed-asset scrap application and another for expired-item reminders, with a clear distinguishable structure?",
+    "Does every data row in the output table contain all required fields, with no blank fields missing critical information?",
+    "Is the output table grouped by category so that administrative staff can browse and process the information quickly?",
+    "Does the output table clearly mark the storage locations of expired items so that administrative staff can quickly find and verify them?",
+    "Does the output table simultaneously satisfy both task requirements of closed-loop scrap-application processing and summarized expired-item reminders, without omissions?",
+    "Is the output table saved in CSV format with all fields correctly separated so that it can be opened and edited directly in Excel?"
+  ],
+  "rubric_types": [
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Outcome Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Process Evaluation",
+    "Basic Evaluation",
+    "Outcome Evaluation",
+    "Basic Evaluation"
+  ],
+  "file_dep_graph": [
+    {
+      "from": "1-administrative-fixed-assets-management-table.xlsx",
+      "to": "fixed-assets-scrap-and-damage-application-approval-form.docx"
+    },
+    {
+      "from": "1-administrative-fixed-assets-management-table.xlsx",
+      "to": "fixed-assets-ledger_filtered-summary_.xlsx"
+    },
+    {
+      "from": "1-administrative-fixed-assets-management-table.xlsx",
+      "to": "register_-_.xlsx"
+    },
+    {
+      "from": "fixed-assets-scrap-and-damage-application-approval-form.docx",
+      "to": "fixed-assets-ledger_filtered-summary_.xlsx"
+    },
+    {
+      "from": "fixed-assets-scrap-and-damage-application-approval-form.docx",
+      "to": "register_-_.xlsx"
+    },
+    {
+      "from": "fixed-assets-ledger_filtered-summary_.xlsx",
+      "to": "register_-_.xlsx"
+    }
+  ],
+  "data_manifest": [
+    {
+      "filename": "1-administrative-fixed-assets-management-table.xlsx",
+      "stored_relpath": "data/72d4a5142f6ba742_1-administrative-fixed-assets-management-table.xlsx"
+    },
+    {
+      "filename": "fixed-assets-scrap-and-damage-application-approval-form.docx",
+      "stored_relpath": "data/3923dbbcbbc52dfb_fixed-assets-scrap-and-damage-application-approval-form.docx"
+    },
+    {
+      "filename": "fixed-assets-ledger_filtered-summary_.xlsx",
+      "stored_relpath": "data/44208444c2a1baf3_fixed-assets-ledger_filtered-summary_.xlsx"
+    },
+    {
+      "filename": "register_-_.xlsx",
+      "stored_relpath": "data/9c7046858acc330d_register_-_.xlsx"
+    }
+  ],
+  "tested_capabilities": [
+    "Result-Providing Files Utilization",
+    "Semantic Content Relations Understanding",
+    "Heterogeneous File Understanding"
+  ]
+}
