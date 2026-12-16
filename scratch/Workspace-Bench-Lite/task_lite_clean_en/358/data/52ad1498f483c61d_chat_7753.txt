@@ -1,5 +1,0 @@
-[09:11:30] Chen Lin: Everyone, today's stand-up has been moved to 3 PM. Any issues?
-[09:13:30] He Min: No problem, see you this afternoon.
-[09:16:30] Zheng Peng: @all payment-service API documentation has been updated. Please review it.
-[09:19:30] He Min: Has the code review been finished?
-[09:21:30] Liu Tao: Still working on it. It should be done in about half an hour.
