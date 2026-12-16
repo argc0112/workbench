@@ -1,9 +1,0 @@
-# Role Definitions for the E-commerce Campaign System
-# Format: Role Name | Department | Basic Permissions | Sensitive Permissions | Forbidden Permissions
-# Used for permission inference, interface control, and file access scope
-
-admin | Management | Full access view | Campaign approval, price modification, data export, user management | None
-operation | E-commerce Operations Department | Campaign viewing, product viewing, order viewing | Campaign application, product listing/delisting, price setting, marketing configuration | Log viewing, user management
-designer | Design Department | Campaign viewing, asset viewing | Image upload, page design, asset editing | Price modification, campaign application
-service | Customer Service Department | Order viewing, campaign viewing, customer inquiries | Order notes, after-sales processing | Any modification, data export, price viewing
-stock | Warehouse Department | Inventory viewing, shipping order viewing, allocation viewing | Shipment confirmation, inventory counting | Price viewing, campaign configuration, data export
