@@ -1,5 +1,0 @@
-[09:11:25] Li Qiang: Everyone, today's stand-up has been moved to 3 PM. Any issues?
-[09:13:25] Hu Jun: No problem, see you this afternoon.
-[09:16:25] Zheng Peng: @all inventory-service API documentation has been updated. Please review it.
-[09:19:25] Li Qiang: Has the code review been finished?
-[09:21:25] Wu Hao: Still working on it. It should be done in about half an hour.

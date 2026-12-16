@@ -1,5 +1,0 @@
-[09:11:25] Sun Wei: Everyone, today's stand-up has been moved to 3 PM. Any issues?
-[09:13:25] Huang Jun: No problem, see you this afternoon.
-[09:16:25] Wang Jie: @all api-gateway API documentation has been updated. Please review it.
-[09:19:25] Chen Lin: Has the code review been finished?
-[09:21:25] Li Qiang: Still working on it. It should be done in about half an hour.

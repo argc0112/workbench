@@ -1,5 +1,0 @@
-[09:11:25] Zhao Liang: Everyone, today's stand-up has been moved to 3 PM. Any issues?
-[09:13:25] Wang Jie: No problem, see you this afternoon.
-[09:16:25] Zhou Jian: @all message-broker API documentation has been updated. Please review it.
-[09:19:25] Hu Jun: Has the code review been finished?
-[09:21:25] Zhou Jian: Still working on it. It should be done in about half an hour.

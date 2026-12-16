@@ -1,5 +1,0 @@
-[09:11:25] Li Qiang: Everyone, today's stand-up has been moved to 3 PM. Any issues?
-[09:13:25] Zheng Peng: No problem, see you this afternoon.
-[09:16:25] Zhou Jian: @all notification-service API documentation has been updated. Please review it.
-[09:19:25] Zhao Liang: Has the code review been finished?
-[09:21:25] Zheng Peng: Still working on it. It should be done in about half an hour.
