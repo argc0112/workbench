@@ -1,7 +1,0 @@
-Purchase Order #1008
-Date: 2024-07-05
-Supplier: Supplier 15
-Items: Office equipment, furniture, tools, etc.
-Amount: ¥55000
-Status: Pending Approval
-Remarks: Supplementary daily office needs
