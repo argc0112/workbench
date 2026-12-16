@@ -2,114 +2,99 @@
 configs:
 - config_name: default
   data_files:
-  - split: lite
+  - split: selected20
     path: "task_lite_clean_en_metadata_table.csv"
 size_categories:
 - n<1K
 ---
 
-<div align="center">
-  <h1>Workspace-Bench-Lite</h1>
-  <h3>A Lightweight Subset of Workspace-Bench for Fast and Cost-Efficient Evaluation</h3>
-</div>
+# Workspace-Bench-Lite: Custom 20-Task English Subset
 
-[![Homepage](https://img.shields.io/badge/Homepage-Workspace--Bench-blue?logo=googlechrome&logoColor=white)](https://workspace-bench.github.io/)
-[![GitHub](https://img.shields.io/badge/GitHub-OpenDataBox%2FWorkspace--Bench-181717?logo=github&logoColor=white)](https://github.com/OpenDataBox/Workspace-Bench)
-[![Dataset](https://img.shields.io/badge/HuggingFace-Workspace--Bench-orange?logo=huggingface&logoColor=white)](https://huggingface.co/datasets/Workspace-Bench/Workspace-Bench)
-[![Lite Dataset](https://img.shields.io/badge/HuggingFace-Workspace--Bench--Lite-yellow?logo=huggingface&logoColor=black)](https://huggingface.co/datasets/Workspace-Bench/Workspace-Bench-Lite)
-[![Paper](https://img.shields.io/badge/arXiv-2605.03596-b31b1b?logo=arxiv&logoColor=white)](https://arxiv.org/abs/2605.03596)
+This repository retains **20 selected English tasks** from the official 100-task Workspace-Bench-Lite release. It is intended for practical workflow and agent-harness experiments with lower evaluation cost.
 
-<div align="center">
-  <a href="#overview">Overview</a> •
-  <a href="#leaderboard">LeaderBoard</a> •
-  <a href="#distribution">Distribution</a> •
-  <a href="#quick-start">Quick Start</a> •
-  <a href="#changelog">Changelog</a> •
-  <a href="#citation">Citation</a>
-</div>
+This is a **custom subset**, not the official Lite split. Report results as the custom 20-task subset; its scores should not be compared directly with the official 100-task leaderboard.
 
-## Overview
+## Selection approach
 
-Workspace-Bench-Lite is the **Lite split of Workspace-Bench 1.0**, designed for fast iteration and lower-cost benchmarking while preserving the core evaluation setting of the full benchmark.
+Tasks were selected manually to preserve approximate role and difficulty coverage while spanning diverse workflows, all six metadata capability labels and all 11 output file extensions present in the original 100 tasks. This is a coverage-oriented selection, not a random sample. Original task IDs, prompts, rubrics and task files are preserved.
 
-It contains **100 tasks** selected from the full Workspace-Bench and is intended to maintain distributional fidelity across:
+Difficulty mix: **3 easy, 11 medium and 6 hard**. The selected tasks span 1 to 100 input files per task.
 
-- workspace roles
-- task difficulty levels
-- workspace-learning capabilities
-- file dependency patterns
+## Role coverage
 
-Workspace-Bench-Lite keeps the central benchmark objective unchanged: evaluating whether AI agents can perform **Workspace Learning**, namely identifying, reasoning over, and acting on explicit and implicit dependencies among heterogeneous files in realistic workspaces.
+| Metadata role | Original 100 | Selected 20 |
+|---|---:|---:|
+| Backend Developer | 11 | 2 |
+| Researcher | 17 | 4 |
+| Product Manager | 10 | 2 |
+| Logistics Manager | 30 | 6 |
+| Operations Manager | 32 | 6 |
 
-Compared with the full benchmark, Workspace-Bench-Lite is more suitable for:
+## Difficulty coverage
 
-- rapid prototyping of agent systems
-- low-cost model and harness comparison
-- regression testing during agent development
-- lightweight public leaderboard evaluation
+| Difficulty | Original 100 | Selected 20 |
+|---|---:|---:|
+| Easy | 14 | 3 |
+| Medium | 54 | 11 |
+| Hard | 32 | 6 |
 
-<div align="center">
-  <img src="assets/Framework.png" alt="Workspace-Bench-Lite framework overview" width="980" />
-</div>
+## Retained tasks
 
-The figure above summarizes the overall Workspace-Bench framework that Lite inherits from the full benchmark: role-specific workspaces, cross-file dependent tasks, and capability-oriented rubric evaluation. Workspace-Bench-Lite keeps this same evaluation setting while offering a more lightweight split for faster experimentation.
+| ID | Task | Role | Difficulty | Selection reason |
+|---:|---|---|---|---|
+| [3](task_lite_clean_en/3/metadata.json) | Dependency inventory | Backend Developer | medium | Extract and deduplicate dependencies across 37 JSON, XML and Markdown files. |
+| [23](task_lite_clean_en/23/metadata.json) | Inventory anomaly analysis | Logistics Manager | hard | Join stocktaking, inventory and movement logs; explain discrepancies. |
+| [44](task_lite_clean_en/44/metadata.json) | Development dashboard | Product Manager | medium | Combine 120 development tasks from spreadsheets into an HTML dashboard. |
+| [83](task_lite_clean_en/83/metadata.json) | Employee conduct handbook | Logistics Manager | easy | Combine policy fragments into a complete legacy Word document. |
+| [108](task_lite_clean_en/108/metadata.json) | Regional sales analysis | Operations Manager | medium | Join regional CSV data with JSON catalogs; calculate grouped sales and profit. |
+| [115](task_lite_clean_en/115/metadata.json) | Paper deduplication | Researcher | easy | Organize PDF papers and document duplicate removal. |
+| [124](task_lite_clean_en/124/metadata.json) | Screenshot-to-paper lookup | Researcher | hard | Use screenshots to identify a PDF paper and extract its abstract. |
+| [137](task_lite_clean_en/137/metadata.json) | Partner agreement extraction | Operations Manager | medium | Find and compare structured information across 40 partner documents. |
+| [143](task_lite_clean_en/143/metadata.json) | Social media performance | Operations Manager | hard | Analyze a large collection of JSON records and compare platforms and content. |
+| [152](task_lite_clean_en/152/metadata.json) | Visual icon organization | Researcher | hard | Recognize image contents, rename the files and organize PNG assets. |
+| [154](task_lite_clean_en/154/metadata.json) | Workspace template organization | Operations Manager | easy | Classify and move files into six workflow folders with an operation log. |
+| [159](task_lite_clean_en/159/metadata.json) | Spreadsheet repair | Operations Manager | hard | Reconcile a spreadsheet against 60 source plans and correct missing or wrong values. |
+| [274](task_lite_clean_en/274/metadata.json) | Manufacturing payroll and quality | Logistics Manager | medium | Join multi-sheet production, quality and employee data; calculate pay and write DOCX. |
+| [286](task_lite_clean_en/286/metadata.json) | Integration-test refactoring | Backend Developer | medium | Refactor five Java test files into a base class and differentiated test suites. |
+| [314](task_lite_clean_en/314/metadata.json) | Meeting-action traceability | Logistics Manager | medium | Trace chronological metrics, corrective actions and decisions into two PDFs. |
+| [328](task_lite_clean_en/328/metadata.json) | Recruitment briefing | Logistics Manager | medium | Combine PPTX and DOCX sources into a department-specific CSV briefing. |
+| [337](task_lite_clean_en/337/metadata.json) | Attendance and performance reconciliation | Logistics Manager | medium | Link legacy DOC/XLS and XLSX sources with attendance and payroll rules. |
+| [346](task_lite_clean_en/346/metadata.json) | Asset lifecycle management | Operations Manager | medium | Reconcile asset disposal, update the ledger and summarize overdue items. |
+| [363](task_lite_clean_en/363/metadata.json) | LLM memory literature review | Researcher | medium | Read four research PDFs, compare their findings and produce a cited PDF review. |
+| [386](task_lite_clean_en/386/metadata.json) | Strategic decision package | Product Manager | hard | Combine transcripts, surveys and business data into PPTX, XLSX and a lineage JSON graph. |
 
-In the Workspace-Bench paper, the Lite split is described as a **100-task subset** that preserves the benchmark distribution while reducing evaluation costs by about **70%**. This makes it a practical entry point for researchers and developers who want to evaluate workspace agents without running the full 388-task benchmark.
+## Capability coverage
 
-The Lite split remains grounded in the same benchmark philosophy as the full version:
+A task may carry multiple capability labels.
 
-- realistic workspace tasks rather than isolated QA
-- heterogeneous files rather than single-format inputs
-- dependency-aware task solving rather than direct prompt lookup
-- rubric-based evaluation rather than only final-answer matching
+| Capability label | Tasks |
+|---|---:|
+| Heterogeneous File Understanding | 10 |
+| Lineage Tracing | 7 |
+| Result-Providing Files Utilization | 10 |
+| Semantic Content Relations Understanding | 15 |
+| Task-Providing File Utilization | 14 |
+| Workspace Exploration | 12 |
 
-## LeaderBoard
+## Files and evaluation
 
-<div align="center">
-  <img src="assets/rubrics_success.png" alt="Workspace-Bench-Lite leaderboard snapshot" width="980" />
-</div>
+- `task_lite_clean_en/<original_id>/metadata.json`: original English task and scoring rubrics.
+- `task_lite_clean_en/<original_id>/data/`: retained task input files.
+- `task_lite_clean_en_metadata_table.csv`: exactly the same 20 tasks, with the original columns.
+- `assets/`: illustrations from the upstream release; these describe the original benchmark.
 
-The figure above shows a leaderboard snapshot of rubric pass rates on Workspace-Bench-Lite across different agent harnesses and backbone models. It highlights the same central takeaway as the full benchmark: current agents still show a clear gap from human-level performance, and both the foundation model and the harness design materially affect final results.
+Output extensions covered: `.csv`, `.doc`, `.docx`, `.html`, `.json`, `.md`, `.pdf`, `.png`, `.pptx`, `.txt`, `.xlsx`.
 
-## Distribution
+Use each task's `data_manifest` to map stored filenames to the filenames referenced by its prompt. Treat `task_diff` and `tested_capabilities` as upstream annotations. Task 386 includes ASR transcripts in the supplied files; the retained snapshot does not include the audio recordings mentioned in its prompt.
 
-<div align="center">
-  <img src="assets/Distribution.png" alt="Workspace-Bench-Lite distribution overview" width="980" />
-</div>
+Setup and evaluation guidance: [official Workspace-Bench repository](https://github.com/OpenDataBox/Workspace-Bench).
 
-The distribution figure provides a compact overview of the Lite split, including file types, task abilities, task difficulty, workspace allocation, rubric counts, required files per task, and dependency structure. Although lighter than the full benchmark, Workspace-Bench-Lite is designed to preserve the key distributional characteristics of Workspace-Bench.
+## Source and history
 
-## Repository Contents
-
-This repository provides the cleaned task metadata release for Workspace-Bench-Lite. It is paired with the workspace filesystem archives in [Workspace-Bench-Workspaces](https://huggingface.co/datasets/Workspace-Bench/Workspace-Bench-Workspaces), rather than storing the large raw workspace contents in this repository.
-
-Current contents include:
-
-- `task_lite_clean_en/`: cleaned English Lite task metadata organized by `absolute_id`
-- `task_lite_clean_en_metadata_table.csv`: a flat English Lite metadata table for analysis and filtering
-
-This copy retains the **English version only: 100 tasks**, one folder per task ID. Task metadata files include a `language` field set to `"en"`.
-
-## Quick Start
-
-Please refer to the official GitHub repository for benchmark setup, evaluation instructions, and updates:
-
-- GitHub repository: https://github.com/OpenDataBox/Workspace-Bench
-
-More Lite-specific usage notes will be added in future updates.
-
-## Changelog
-
-### 2026-12-16
-
-- Removed the Chinese task split and its metadata table from this copy, retaining all 100 English tasks and their input files.
-
-### 2026-07-02
-
-- Added a `language` field to task `metadata.json` files and metadata table CSV files. The value is `"en"` for English tasks and `"cn"` for Chinese tasks.
-- Tasks `95`, `328`, and `388`: placed the required input files explicitly under their designated paths in the workspace filesystem, so agents can find the files from the workspace context.
-- Tasks `288`, `289`, and `258`: replaced corrupted input files with readable workspace files.
-- Tasks `289`, `274`, `334`, and `108`: refined selected rubrics to make the evaluation criteria more precise, self-consistent, and aligned with the expected output format.
+- Source dataset: [Workspace-Bench-Lite](https://huggingface.co/datasets/Workspace-Bench/Workspace-Bench-Lite).
+- Original benchmark: [Workspace-Bench](https://github.com/OpenDataBox/Workspace-Bench).
+- Source snapshot before this reduction: [`638aa483aabbf57384d4f4bab634e60cba87df92`](https://github.com/argc0112/workbench/tree/638aa483aabbf57384d4f4bab634e60cba87df92/scratch/Workspace-Bench-Lite).
+- 2026-12-16: retained the selected 20 English tasks; removed the other 80 task folders and filtered the metadata table. The Chinese split was removed earlier.
 
 ## Citation
 
