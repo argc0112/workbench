@@ -86,11 +86,9 @@ This repository provides the cleaned task metadata release for Workspace-Bench-L
 Current contents include:
 
 - `task_lite_clean_en/`: cleaned English Lite task metadata organized by `absolute_id`
-- `task_lite_clean_cn/`: cleaned Chinese Lite task metadata organized by `absolute_id`
 - `task_lite_clean_en_metadata_table.csv`: a flat English Lite metadata table for analysis and filtering
-- `task_lite_clean_cn_metadata_table.csv`: a flat Chinese Lite metadata table for analysis and filtering
 
-At the time of writing, each language split contains **100 tasks**, one folder per task ID. Task metadata files include a `language` field: `"en"` for English tasks and `"cn"` for Chinese tasks.
+This copy retains the **English version only: 100 tasks**, one folder per task ID. Task metadata files include a `language` field set to `"en"`.
 
 ## Quick Start
 
@@ -101,6 +99,10 @@ Please refer to the official GitHub repository for benchmark setup, evaluation i
 More Lite-specific usage notes will be added in future updates.
 
 ## Changelog
+
+### 2026-12-16
+
+- Removed the Chinese task split and its metadata table from this copy, retaining all 100 English tasks and their input files.
 
 ### 2026-07-02
 
